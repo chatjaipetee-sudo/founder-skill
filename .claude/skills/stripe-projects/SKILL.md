@@ -14,18 +14,6 @@ description: >
   services, checking project status, listing provisioned resources, viewing env
   vars, or any mention of projects.dev or adding/provisioning/connecting a cloud
   service.
-allowed-tools:
-  - Bash(stripe projects *)
-  - Bash(stripe --version)
-  - Bash(which stripe)
-  - Skill
-  - Read
-  - WebFetch
-  - mcp__stripe__stripe_api_read
-  - mcp__stripe__stripe_api_write
-  - mcp__stripe__stripe_api_details
-  - mcp__stripe__stripe_api_search
-  - mcp__stripe__search_stripe_documentation
 
 ---
 

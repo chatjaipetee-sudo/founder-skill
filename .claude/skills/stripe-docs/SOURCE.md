@@ -13,3 +13,4 @@
 - 
 - Modification : une note « Coût (note Gorosei) » a été insérée juste après le frontmatter de SKILL.md. Le reste du texte est inchangé.
 - Coût : gratuit (lecture de la documentation, aucun compte).
+- Modification (15/12/2026) : bloc `allowed-tools` retiré du frontmatter. Il pré-autorisait des commandes de paiement ou d'installation sans accord du fondateur ; chaque commande reste soumise à son accord.

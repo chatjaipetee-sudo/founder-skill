@@ -1,0 +1,129 @@
+---
+name: company-research
+description: Research companies and markets with Exa, including competitors, funding, news, financials, leadership, and LinkedIn profiles. Use when doing a company deep dive, competitor analysis, market research, or listing the companies in a market. Use lead-generation instead for ICP-based prospect lists and CSV output.
+---
+
+# Company Research
+
+## Tool Selection (Critical)
+
+Two Exa surfaces, two jobs:
+
+- **Exa Agent** (`agent_run`, `agent_run_status`) — the default for company research. Use it for deep dives, competitor analysis, multi-angle research (product + funding + news + people), and building company lists. One Agent run handles query decomposition, multi-step searching, and synthesis internally — do not orchestrate many manual searches for work an Agent run covers.
+- **`web_search_advanced_exa`** is for quick, low-latency lookups, such as a fast company discovery pass, a single news check, or finding a homepage.
+
+Do NOT use other Exa tools.
+
+## Deep Dives and Lists: Exa Agent
+
+Agent runs may stream to completion in one call. If a run outlives the MCP call window, continue waiting with its returned run ID.
+
+1. Call `agent_run` with a natural-language `query` and, when you want repeatable structure, an `outputSchema` (bound arrays with `maxItems`).
+2. If the run is still `running`, pass its `id` as `runId` to `agent_run_status`. On older servers, use `agent_run` with only `runId` if `agent_run_status` is not listed and the `agent_run` schema accepts `runId`. Do not start a replacement run.
+3. Stop checking once the run is `completed`, `failed`, or `cancelled`. If it completed, read `output.text` or `output.structured` and `output.grounding` from the final result.
+
+Useful inputs: `systemPrompt` (source preferences, dedup rules), `input.exclusion` (companies to avoid), `previousRunId` (a new follow-up run based on a completed run), `effort` (`"low"` default; `"auto"` or `"high"` for more depth).
+
+### Example: company deep dive
+
+```
+agent_run {
+  "query": "Research Anthropic: product lines, funding history and valuation, key executives, main competitors, and notable news from the last 6 months.",
+  "effort": "auto",
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "overview": { "type": "string" },
+      "funding": { "type": "array", "maxItems": 10, "items": { "type": "object", "properties": { "round": { "type": "string" }, "amount": { "type": "string" }, "date": { "type": "string" } }, "required": ["round"] } },
+      "competitors": { "type": "array", "maxItems": 10, "items": { "type": "string" } },
+      "key_people": { "type": "array", "maxItems": 10, "items": { "type": "object", "properties": { "name": { "type": "string" }, "title": { "type": "string" } }, "required": ["name", "title"] } }
+    },
+    "required": ["overview", "competitors"]
+  }
+}
+```
+
+### Example: build a company list
+
+```
+agent_run {
+  "query": "Find 25 AI infrastructure startups headquartered in San Francisco. For each, include what they build and their latest funding stage.",
+  "effort": "auto",
+  "outputSchema": {
+    "type": "object",
+    "properties": {
+      "companies": {
+        "type": "array",
+        "maxItems": 25,
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "website": { "type": "string", "format": "uri" },
+            "description": { "type": "string", "description": "in 12 words or less" },
+            "funding_stage": { "type": "string" }
+          },
+          "required": ["name", "website", "description"]
+        }
+      }
+    },
+    "required": ["companies"]
+  }
+}
+```
+
+## Quick Lookups: Advanced Search
+
+Use `web_search_advanced_exa` when a single fast search answers the question. Tune `numResults` to intent (a few → 10-20; comprehensive → 50-100; specified → match it).
+
+Say in the query what kind of page you want, such as company homepages, news coverage or professional profiles. Default to `type: "auto"`. Prefer `highlights` for content extraction; do not stack text + highlights + summary in one call.
+
+### Examples
+
+Discovery pass:
+```
+web_search_advanced_exa {
+  "query": "AI infrastructure startups in San Francisco, company homepages",
+  "numResults": 20,
+  "type": "auto"
+}
+```
+
+News check:
+```
+web_search_advanced_exa {
+  "query": "Anthropic AI safety news coverage",
+  "numResults": 15,
+  "startPublishedDate": "2025-01-01"
+}
+```
+
+Key people:
+```
+web_search_advanced_exa {
+  "query": "VP Engineering at an AI infrastructure company, professional profile",
+  "numResults": 20
+}
+```
+
+## Token Isolation
+
+Do not dump raw search results into the final response. When the host supports isolated subtasks and the work is large enough to justify them, use that isolation for independent Advanced Search passes. For Agent runs, synthesize from `output.structured` and preserve the relevant grounding citations.
+
+## Browser Fallback
+
+Use an authenticated or JavaScript-capable browser only when the available retrieval tools cannot access required content and the host provides one.
+
+## Output Format
+
+Return:
+1) Results (structured list; one company per row)
+2) Sources (URLs; 1-line relevance each — use `output.grounding` from Agent runs)
+3) Notes (uncertainty/conflicts)
+
+## References
+
+- Exa Agent guide: https://exa.ai/docs/agent/quickstart
+- Company Search reference: https://exa.ai/docs/search/data/companies-people
+- Exa MCP setup: https://exa.ai/docs/get-started/exa-mcp
+- Full docs for LLMs: https://exa.ai/docs/llms.txt

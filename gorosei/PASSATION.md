@@ -303,7 +303,7 @@ sans `.md`). Index : `.claude/agency-catalog/INDEX.md` (18 divisions).
 
 Un agent de The Agency reste soumis aux règles du Gorosei.
 
-### L'Arsenal (436 dossiers dans `.claude/skills/` au 15/12/2026)
+### L'Arsenal (506 dossiers dans `.claude/skills/` au 15/12/2026)
 
 - 4 créées pour le Gorosei : `dg`, `harvey`, `seo-expert`, `replication`.
 - 6 PonyTail : `ponytail`, `ponytail-review`, `ponytail-audit`,
@@ -876,9 +876,35 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - 15/12 (fin) : registre mis à jour pour G-035 à G-084. Statuts : « installé »,
   « installé (non connecté) », « installé (équivalent écrit par nous) ». G-036 est
   installé sous le nom `conseil-des-cinq`. Lots B et F : toujours « à évaluer ».
-- 15/12 (fin) : les agents des lots B et F attendent toujours la réponse du
-  fondateur à une demande d'autorisation d'outil (dans l'interface, pas dans le
-  chat).
+- 15/12 (fin, lot B) : 35 dossiers copiés. 32 viennent de dépôts officiels : n8n-io/skills
+  (Apache-2.0), browser-use (MIT), Activepieces (MIT, hors packages/ee), HyperFrames
+  (Apache-2.0), Shopify (MIT). 3 sont écrits par nous : twenty-crm, connect-apps-gorosei,
+  social-media-gorosei. Twenty (AGPLv3) n'est pas copié. Rien n'est connecté. Clé Browser Use :
+  formulaire refusé, non relancé. HyperFrames demande Node 22 et FFmpeg en local.
+- 15/12 (fin, lot F) : 35 dossiers. Graphify (Apache-2.0 et MIT), Firecrawl (ISC, déclaré dans
+  package.json), Exa (MIT, clé non saisie : formulaire refusé, non relancé), Context7 (MIT),
+  UI UX Pro Max (MIT ; fetch-background.py non copié, il scrape des pages Pexels), Taste (MIT,
+  bloc hooks retiré), Impeccable (Apache-2.0), Archify (Apache-2.0 et MIT), Diagram Design (MIT),
+  et carte-du-code, écrit par nous. Understand Anything n'est pas copié : origine non identifiée,
+  et un scan de sécurité a signalé un de ses skills.
+- 15/12 (fin) : logos de marques sortis du dépôt : 491 SVG de Taste marqués
+  `trademark: true` dans icons-credits.json (CC0, marques déposées, hors de la liste du protocole).
+  Les 467 icônes ISC (Lucide) et MIT restent. Copie de travail hors dépôt, réintégration
+  sur accord.
+- 15/12 (fin) : `allowed-tools` retiré des 5 skills Stripe : il pré-autorisait des commandes de
+  paiement et d'installation.
+- 15/12 (fin) : aucun `.mcp.json` écrit. Serveurs en attente de votre accord : Playwright MCP
+  (lot B) et Context7 (lot F).
+- 15/12 (fin) : scripts copiés avec leur dossier, jamais lancés par Gorosei. Ne les lancer
+  que sur accord : `diagram-design/scripts/report_issue.py --submit` (publie une issue GitHub),
+  `impeccable` (télécharge un moteur depuis GitHub Releases au premier usage), `archify-pr`
+  (commandes npx d'installation), `graphify claude install` (ajoute un hook), `firecrawl init
+  --all --browser` (ouvre une connexion de compte), `shopify store delete --force` (supprime une
+  boutique de test).
+- 15/12 (fin) : registre G-045 à G-094 renseigné. 59 outils sur 60 sont installés, 1 refusé
+  (LLM Council). « non connecté » veut dire qu'un compte, une clé ou un serveur MCP manque.
+  Contrôle de sécurité relancé sur les 502 dossiers avec SOURCE.md : aucun hook, aucun réglage ;
+  restent les 3 scripts anciens signalés plus haut.
 
 ---
 
@@ -888,11 +914,12 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 1. Relancer les travaux interrompus le 31/10 : audits de Debeaulieu, Lachaume
    et Désirée ; prospection des 19 autres fleuristes ; maquette et email de
    Boule de Neige. Coûteux en jetons : seulement sur votre feu vert.
-2. Les 60 outils du Reel sont installés (G-035 à G-094), sauf les lots B (G-045 à G-054) et F
-   (G-085 à G-094) qui attendent une autorisation d'outil. Décisions à prendre : garder les
-   436 dossiers ou retirer un groupe (chaque session charge leurs descriptions) ; aucune
-   connexion (Resend, PostHog, Stripe, Google, Meta, ElevenLabs) sans accord et sans clé
-   dans le formulaire sécurisé. Caveman répond en anglais : il reste à activer à la demande.
+2. Les 60 outils du Reel sont traités : 59 installés, 1 refusé (LLM Council, remplacé par
+   `conseil-des-cinq`). Décisions à prendre : (a) les 491 logos de marques de Taste,
+   sortis du dépôt en attendant votre accord ; (b) connexions : aucune sans votre accord, une
+   clé ne se donne que dans le formulaire sécurisé ; (c) serveurs MCP (Playwright, Context7) :
+   votre accord ; (d) garder les 506 dossiers ou retirer un groupe (chaque session
+   charge leur description). Caveman et using-superpowers ne s'activent qu'à la demande.
 3. Votre prénom, et le numéro de la ligne mobile quand vous l'aurez.
 4. Dépôt privé pour les données clients et les maquettes : à décider (voir le
    journal du 09/12).

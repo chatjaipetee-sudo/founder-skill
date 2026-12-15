@@ -13,3 +13,4 @@
 - Peut toucher à de l'argent ou à des identifiants : accord explicite du fondateur et aucune clé collée dans le chat (CLAUDE.md règles 5 et 6).
 - Modification : une note « Coût (note Gorosei) » a été insérée juste après le frontmatter de SKILL.md. Le reste du texte est inchangé.
 - Coût : lecture gratuite ; frais Stripe par transaction réussie (https://stripe.com/pricing, en dollars américains : 2,9 % + 0,30 $ pour les cartes nationales), sans frais d'installation.
+- Modification (15/12/2026) : bloc `allowed-tools` retiré du frontmatter. Il pré-autorisait des commandes de paiement ou d'installation sans accord du fondateur ; chaque commande reste soumise à son accord.

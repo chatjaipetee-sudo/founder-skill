@@ -10,11 +10,6 @@ description: >-
   troubleshooting, narrow code changes, product explanations, PR review alone,
   unrelated implementation planning, or when the user explicitly asks to skip
   planning.
-allowed-tools:
-  - Bash(which stripe)
-  - Bash(stripe --version)
-  - Bash(stripe tools plan *)
-  - Bash(stripe sandbox create *)
 
 ---
 
