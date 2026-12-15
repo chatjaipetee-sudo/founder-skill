@@ -210,6 +210,7 @@ Chaque ligne : la demande, la raison, ce qui est permis à la place.
 | « Faire de la place, repartir de zéro » | Le disque n'était pas plein ; effacer le Gorosei serait irréversible | Rien effacé. Il voulait en fait une nouvelle session qui reprend tout : c'est cette passation |
 | Les 3 plugins SEO opérationnels tout de suite | GSC demande le compte Search Console du site ; OpenSEO des données payantes ; aucun site client encore | Skill `seo-expert` (méthode à la main). G-013 à G-015 en attente du premier client |
 | Installer les 38 skills de Matt Pocock | 11 sont marquées inachevées ou gelées par l'auteur ; `code-review` entrait en conflit de nom | 27 skills stables, `code-review` renommé `matt-code-review` |
+| Demander à chaque fois d'installer un skill officiel | Le fondateur ne veut plus être sollicité pour cela (15/12) | Installation permanente des skills de dépôts officiels sous licence libre, selon le protocole de la règle 6 de `CLAUDE.md`. Comptes, clés, paiements, envois, publications, serveurs MCP et hooks : accord au cas par cas |
 
 Décision du fondateur, à respecter : les **267 agents** de The Agency sont
 tous actifs (« Minimum x 250 »), malgré le coût en jetons signalé une fois. Un
@@ -803,6 +804,10 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   Skill, Impeccable, UI UX Pro Max, Humanizer, Context7, Playwright MCP.
 - Hook de passation : cette passation est mise à jour (date, journal, état,
   carte, registre).
+- 15/12 (suite) : le fondateur demande d'installer les 60 skills du Reel, sans
+  triage, et ne veut plus être sollicité pour installer des skills officiels.
+  Règle ajoutée dans `CLAUDE.md` (règle 6). Six équipes d'installation lancées
+  (lots A à F, 60 outils). Le tableau final suivra dans ce journal.
 
 ---
 
