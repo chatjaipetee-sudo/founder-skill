@@ -13,7 +13,8 @@ Generate natural speech from text - supports 90+ languages, multiple models for 
 > **Règles du Gorosei (adaptation locale, à respecter avant tout le reste) :**
 > - Ne jamais lancer `onboard init`, `auth login` ni une autre commande qui connecte un compte. Le fondateur ne donne pas son compte à Claude.
 > - Ne jamais demander la clé dans le chat. Si `ELEVENLABS_API_KEY` manque, demander au fondateur de la saisir dans le formulaire sécurisé (hôte `api.elevenlabs.io`, en-tête `xi-api-key`).
-> - Service payant : ne générer aucun audio sans l'accord explicite du fondateur, et seulement pour une voix de démonstration (registre G-058).
+> - Coût (tarifs en USD, https://elevenlabs.io/pricing) : plan gratuit de 10 000 crédits par mois, soit un crédit par caractère de synthèse vocale selon la page. Étape payante : au-delà de ce quota, et tout plan payant (Starter 6 $ par mois, Creator 22 $ par mois, Pro 99 $ par mois). Le skill indique aussi que les voix de la bibliothèque demandent un plan payant (erreur 402 sur le plan gratuit). La page tarifs ne confirme pas l'accès API sur le plan gratuit : à vérifier avant tout appel.
+> - Ne jamais souscrire à un plan sans accord explicite du fondateur. Ne générer qu'une voix de démonstration (registre G-058).
 > - Ne rien installer (CLI, paquets) sans accord du fondateur. Voir [Installation](references/installation.md) pour les commandes, à donner au fondateur et non à exécuter.
 >
 > For JavaScript, use `@elevenlabs/*` packages only.

@@ -5,6 +5,7 @@
 - Dépôt officiel : aucun identifié. Aucun dépôt portant ce nom n'a un propriétaire vérifiable.
 - Commit : sans objet
 - Licence : sans objet (texte original)
+- Coût : gratuit (skill écrit par nous, aucun service utilisé).
 - Date : 2026-12-15
 - Fichiers copiés : aucun
 - Inspiration : l'idée du Reel « 60 things you need to install in Claude right now » (fiche gorosei/fiches/2026-12-15-reel-60-outils.md) et la grille Accroche, Tournant, Preuve, Appel à l'action du registre G-027.

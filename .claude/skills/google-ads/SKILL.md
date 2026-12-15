@@ -24,6 +24,13 @@ description: Prépare et relit des campagnes Google Ads (recherche, mots-clés, 
 
 Objectif unique, zone, groupes de mots-clés proposés (à vérifier dans l'outil), budget journalier proposé comme hypothèse, trois annonces, critères d'arrêt. Le fondateur lance la campagne lui-même, après validation du client.
 
+## Coût et étape payante
+
+- Ce skill est gratuit : il ne se connecte à rien.
+- Serveur officiel googleads/google-ads-mcp : logiciel libre (Apache-2.0). À installer seulement avec accord.
+- API Google Ads : frais non précisés par la page officielle des niveaux d'accès (https://developers.google.com/google-ads/api/docs/access-levels), à vérifier. Volumes : 15 000 opérations par jour au niveau Basic, 2 880 par jour en production au niveau Explorer, illimité au niveau Standard (limites propres à chaque service).
+- Étape payante : la dépense publicitaire, jamais sans client et budget validés (registre G-061).
+
 ## Origine
 
 Écrit par le Gorosei. Référence fonctionnelle : le connecteur officiel googleads/google-ads-mcp (éditeur Google Ads Developer Relations selon PyPI). Aucun texte copié.

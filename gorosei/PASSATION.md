@@ -832,6 +832,13 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   §3). Wondel : identifiant d'affiliation Amazon à retirer des copies.
   Conséquence : avec plus de 150 skills, la liste automatique se tronque ;
   un skill s'invoque par son nom.
+- 15/12 (suite) : lot C terminé, coûts relevés sur les pages tarifs publiques
+  (sans compte, sans paiement). Remotion : gratuit jusqu'à 3 personnes, puis
+  25 $/mois par siège. Postiz : payant en cloud (29 $/mois), gratuit en
+  auto-hébergé pour le logiciel seul. ElevenLabs : 10 000 crédits gratuits par
+  mois, puis 6 à 99 $/mois. Google Analytics : gratuit en version standard.
+  Google Ads et Meta : l'API est à vérifier, la publicité est payante au budget.
+  Lot F en attente d'une permission d'outil MCP (réponse du fondateur attendue).
 
 ---
 

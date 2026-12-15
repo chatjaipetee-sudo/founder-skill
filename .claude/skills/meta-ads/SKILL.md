@@ -25,6 +25,12 @@ description: Prépare des campagnes Facebook et Instagram en brouillon (objectif
 
 Repérer les dépenses sans résultat, une fréquence élevée (repère de pratique à vérifier), les audiences qui se recouvrent et les créations épuisées. Chaque point cite la ligne de l'export.
 
+## Coût et étape payante
+
+- Ce skill est gratuit : il n'appelle aucun service payant.
+- Frais de l'API Meta : non précisés par la page officielle des accès (https://developers.facebook.com/docs/marketing-api/access). À vérifier avant toute connexion.
+- Étape payante : la dépense publicitaire elle-même. Le budget est fixé par le fondateur ou le client, après validation. Ce skill ne lance aucune dépense.
+
 ## Origine
 
 Écrit par le Gorosei d'après le besoin du registre (G-060). Aucun texte copié.

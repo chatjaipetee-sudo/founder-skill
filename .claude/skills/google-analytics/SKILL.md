@@ -23,6 +23,12 @@ description: Lit et explique des rapports GA4 exportés (trafic, pages, conversi
 
 Trois constats, chacun avec le chiffre de l'export, une action proposée et la donnée à vérifier avant d'agir.
 
+## Coût et étape payante
+
+- Ce skill est gratuit : il lit des exports, sans connexion.
+- Google Analytics standard : gratuit selon https://marketingplatform.google.com/about/analytics/.
+- Étape payante : Google Analytics 360. La source ne donne pas de prix. Ne pas y passer sans accord du fondateur.
+
 ## Origine
 
 Écrit par le Gorosei. Référence officielle : googleanalytics/google-analytics-mcp (licence Apache-2.0). Serveur non configuré, car il demande le compte du client. Aucun texte copié.

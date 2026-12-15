@@ -14,6 +14,12 @@ Ce skill prépare un calendrier. Il ne publie jamais. Il a été écrit par le G
 3. Le texte de chaque publication vient du fondateur ou du client, ou est écrit par Claude pour être relu. Aucun chiffre, avis ou résultat inventé. Un fait sans source est marqué « à vérifier ».
 4. Référence fonctionnelle : la planification de Postiz, projet open source sous licence AGPL-3.0 selon postiz.com. Le registre (G-056) refuse Postiz pour un usage qui publie à la place du fondateur. Ce skill reste dans l'usage « sans envoi ».
 
+## Coût et étape payante
+
+- Ce skill est gratuit : il n'utilise aucun service Postiz.
+- Postiz (outil) : version cloud payante à partir de 29 $ par mois (plan Standard, https://postiz.com/pricing, devise non indiquée), avec un essai gratuit de 7 jours. Version auto-hébergée : le logiciel est ouvert (AGPL-3.0) et seul le serveur est à payer (https://postiz.com).
+- Étape payante, interdite à ce skill : tout abonnement Postiz. Ne jamais en souscrire sans accord explicite du fondateur.
+
 ## Format de sortie
 
 Un tableau dans la conversation, une ligne par publication :
