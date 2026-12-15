@@ -808,6 +808,13 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   triage, et ne veut plus être sollicité pour installer des skills officiels.
   Règle ajoutée dans `CLAUDE.md` (règle 6). Six équipes d'installation lancées
   (lots A à F, 60 outils). Le tableau final suivra dans ce journal.
+- 15/12 (suite) : 73 dossiers de skills copiés dans `.claude/skills/` (surtout
+  Stripe, ventes, finance et frameworks de marketing). Contrôle de sécurité :
+  aucun script, hook, réglage ni caractère caché. Points d'attention : la doc
+  `stripe-directory` contient une commande `curl ... | sh` (non exécutée) ;
+  `stripe-pay` sert à envoyer de l'argent et `draft-outreach` à lancer des
+  séquences d'envoi : interdits d'usage sans votre accord (règle 1 et paiements).
+  `SOURCE.md` (origine, licence) en cours d'écriture par les équipes.
 
 ---
 
