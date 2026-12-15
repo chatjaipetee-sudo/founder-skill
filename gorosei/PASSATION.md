@@ -823,6 +823,15 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   installés sans connexion et sans copie (le registre les marquait « rejeté » :
   décision du fondateur, je les garde). Le coût de chaque outil sera dans le
   tableau final.
+- 15/12 (suite) : lot A terminé. 49 skills ventes, finance et support
+  (Anthropic, Apache-2.0), 10 Stripe (MIT), 12 playbooks Wondel (MIT), et des
+  équivalents écrits par nous (Hormozi, prospection à froid, audit d'entreprise).
+  LLM Council et Council Skill : rien de copié. Demande d'un équivalent
+  « conseil-des-cinq » joué uniquement par Claude, sans autre fournisseur d'IA
+  ni clé, pour ne pas rouvrir le refus de basculer vers d'autres IA (PASSATION
+  §3). Wondel : identifiant d'affiliation Amazon à retirer des copies.
+  Conséquence : avec plus de 150 skills, la liste automatique se tronque ;
+  un skill s'invoque par son nom.
 
 ---
 
