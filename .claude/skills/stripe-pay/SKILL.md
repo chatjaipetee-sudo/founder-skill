@@ -14,6 +14,8 @@ allowed-tools:
 
 ---
 
+> **Coût (note Gorosei)** : étape payante : envoyer des fonds déplace de l'argent réel, avec les frais Stripe (https://stripe.com/pricing). Accord explicite du fondateur obligatoire avant tout envoi (registre, G-042 : argent réel, accord explicite seulement). Chercher le destinataire est gratuit.
+
 # stripe pay
 
 Use `stripe pay` to send money from the authenticated Stripe business to another Stripe business identified by a [Stripe Profile](https://docs.stripe.com/get-started/account/profile.md) handle, for example `@recipient`.

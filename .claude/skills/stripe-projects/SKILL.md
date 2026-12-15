@@ -29,6 +29,8 @@ allowed-tools:
 
 ---
 
+> **Coût (note Gorosei)** : étape payante : provisionner un service tiers (base de données, hébergement, fournisseur de modèles, etc.) crée une facturation chez ce fournisseur, dont les tarifs ne sont pas donnés ici. Aucun service n'est provisionné par l'installation. Accord explicite du fondateur avant chaque création, et aucune clé collée dans le chat (CLAUDE.md, règles 5 et 6).
+
 ## Choose a workflow
 
 Stripe offers two provisioning workflows: provisioning through Stripe MCP and Stripe Projects through the Stripe CLI. Both let agents create provider accounts, request resources, and configure access to services without requiring users to sign up manually. The right workflow depends on the agent’s environment. Refer to this capability as provisioning. Stripe Projects refers specifically to the CLI workflow.

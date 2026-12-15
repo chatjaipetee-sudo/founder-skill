@@ -839,6 +839,18 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   mois, puis 6 à 99 $/mois. Google Analytics : gratuit en version standard.
   Google Ads et Meta : l'API est à vérifier, la publicité est payante au budget.
   Lot F en attente d'une permission d'outil MCP (réponse du fondateur attendue).
+- 15/12 (suite) : lot A mis à jour. `conseil-des-cinq` remplace LLM Council et
+  Council Skill : cinq conseillers et un président, joués par des sous-agents
+  Claude seuls, sans autre fournisseur d'IA ni clé ni appel réseau. Identifiant
+  d'affiliation Amazon de Wondel retiré des 12 SKILL.md. Coûts Stripe (2,9 % et
+  0,30 $ par paiement réussi, abonnements à partir de 620 $ par mois) et
+  Metronome (0,8 % du volume plus 0,04 $ par 1 000 événements). Points gardés
+  par défaut, sauf décision contraire du fondateur : `conseil-des-cinq`, les 49
+  skills ventes, finance et support, et les équivalents écrits par nous.
+  Attention : `subagent-driven-development` contient une consigne de
+  suppression (`rm -rf`) dans sa documentation, non exécutée.
+- 15/12 : en attente d'une permission d'outil MCP : lot B (G-045 à G-054) et
+  lot F (G-085 à G-094). Les lots D et E travaillent encore.
 
 ---
 

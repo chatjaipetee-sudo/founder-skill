@@ -10,3 +10,4 @@
 - Date : 2026-12-15
 - Fichiers copiés : aucun
 - Éléments non copiés : aucun (pas de hook, pas de configuration, pas de script)
+- Coût : gratuit (aucun service tiers).

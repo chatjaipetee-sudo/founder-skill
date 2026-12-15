@@ -11,6 +11,8 @@ description: >-
 
 ---
 
+> **Coût (note Gorosei)** : étape payante : ce tableau de bord lit un compte Stripe réel, dont les frais de transaction s'appliquent à l'activité (https://stripe.com/pricing). Le skill ne vise que la saison 2026, selon sa description. L'installation ne connecte aucun compte.
+
 ## Stripe BFCM Dashboard
 
 Build the “Stripe BFCM Dashboard” from a fixed layout and a fixed set of queries. It’s a starting point: the user can follow up to add metrics or change the style. The dashboard shows recurring revenue, growth, and payments for a time window, with an optional comparison, using [Analytics API](https://docs.stripe.com/data/metrics.md) metrics and [Query Runs API](https://docs.stripe.com/data/api/queries.md) SQL through the Stripe MCP server or connector.

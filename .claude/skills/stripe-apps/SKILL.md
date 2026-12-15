@@ -10,6 +10,8 @@ description: >-
 
 ---
 
+> **Coût (note Gorosei)** : étape payante : seul un vrai paiement traité par l'app déclenche des frais Stripe (page https://stripe.com/pricing, en dollars américains : 2,9 % + 0,30 $ par transaction réussie pour les cartes nationales). Cette installation ne publie rien et ne connecte aucun compte.
+
 ## Stripe Apps
 
 Select and read the existing guidance for the user’s task. Product documentation describes what an extension can do; implementation guides describe how to build it. Before recommending an extension or writing code, load the applicable bundled reference files as well as the relevant product documentation. A link or filename in this skill isn’t a substitute for reading its contents.

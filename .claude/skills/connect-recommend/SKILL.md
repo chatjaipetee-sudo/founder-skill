@@ -15,6 +15,8 @@ description: >-
 
 ---
 
+> **Coût (note Gorosei)** : lire la recommandation est gratuit. Étape payante : activer Connect pour de vrais comptes connectés (vendeurs, prestataires). Les frais Connect ne figurent pas sur la page https://stripe.com/pricing consultée (région US, section paiements) : à vérifier auprès de Stripe avant tout engagement.
+
 ## Connect recommend
 
 Recommend the right Stripe Connect integration configuration. The user only needs to provide a company URL or describe their business — the skill figures out the rest.

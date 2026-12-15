@@ -10,6 +10,8 @@ description: >-
 
 ---
 
+> **Coût (note Gorosei)** : lire les exigences de vérification est gratuit. Étape payante : ouvrir de vrais comptes connectés avec Connect. Les frais Connect ne sont pas détaillés sur https://stripe.com/pricing consultée : à vérifier auprès de Stripe avant tout engagement.
+
 ## Instructions
 
 The human-accessible version of this documentation allows the user to select connected account fields and regions using a form, and then makes API requests to fetch and display the requirements a connected account with the selected configuration and region must provide. Follow these instructions to fetch the same information.

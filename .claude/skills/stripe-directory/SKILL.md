@@ -19,6 +19,8 @@ allowed-tools:
 
 ---
 
+> **Coût (note Gorosei)** : chercher et comparer est gratuit. Étape payante : payer un prestataire ou souscrire à un service trouvé dans l'annuaire. Chaque paiement est une dépense réelle : accord explicite du fondateur obligatoire (registre, G-042 : argent réel, accord explicite seulement).
+
 ## Stripe Directory
 
 Stripe Directory is the discovery and engagement layer for agents that need an external business, merchant, nonprofit, provider, platform, API, or software service to complete a user’s task.

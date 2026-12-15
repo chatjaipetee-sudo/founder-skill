@@ -13,6 +13,8 @@ allowed-tools:
 
 ---
 
+> **Coût (note Gorosei)** : gratuit. La lecture de la documentation Stripe ne demande ni compte ni paiement. Aucune étape payante n'est activée par ce skill.
+
 Use `stripe docs` instead of fetching [docs.stripe.com](https://docs.stripe.com/.md) content directly with `curl` or `WebFetch`. If you don’t have the CLI installed, [install the Stripe CLI](https://docs.stripe.com/cli/install).
 
 Always use the latest CLI version. If the current CLI version is less than v1.50.9, you must [upgrade](https://docs.stripe.com/cli/install) to access gated documentation.

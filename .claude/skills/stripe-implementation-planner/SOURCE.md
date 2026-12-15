@@ -11,3 +11,5 @@
 - Éléments non copiés : providers/claude/plugin/hooks/hooks.json (hooks Node du plugin : retours Stripe et aide CLI ; aucune commande manuelle nécessaire), providers/claude/plugin/.mcp.json (serveur MCP distant https://mcp.stripe.com, OAuth sur un compte Stripe : non configuré), plugin.json, skills/README.md, dossiers scripts.
 - Mise en garde : aucun compte, aucune clé et aucun connecteur Stripe ne sont configurés. Tout paiement ou toute facturation réelle relève d'un accord explicite du fondateur (PASSATION, règle 8).
 - 
+- Modification : une note « Coût (note Gorosei) » a été insérée juste après le frontmatter de SKILL.md. Le reste du texte est inchangé.
+- Coût : lecture gratuite ; frais Stripe par transaction réussie (https://stripe.com/pricing, en dollars américains : 2,9 % + 0,30 $ pour les cartes nationales), sans frais d'installation.

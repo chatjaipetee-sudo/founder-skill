@@ -11,3 +11,4 @@
 - Fichiers copiés : SKILL.md
 - Éléments non copiés : .mcp.json (connecteurs demandant un compte, non configurés), .claude-plugin/plugin.json, CONNECTORS.md, README.md, LICENSE. Aucun hook dans ce plugin. Aucun script.
 - Aucun connecteur configuré : le skill travaille sur fichiers collés. Ne rien écrire dans un logiciel comptable sans accord explicite du fondateur.
+- Coût : gratuit limité. Gratuit tant qu'aucun connecteur n'est branché. Étape payante : brancher un outil à compte payant (CRM, messagerie, agenda, outil d'appels) ; ses tarifs ne sont pas donnés par les sources consultées. Aucun connecteur n'est branché.

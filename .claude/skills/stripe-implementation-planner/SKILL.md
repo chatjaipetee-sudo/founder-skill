@@ -18,6 +18,8 @@ allowed-tools:
 
 ---
 
+> **Coût (note Gorosei)** : planifier est gratuit. Étape payante : l'intégration réelle, c'est-à-dire le premier vrai paiement encaissé (frais par transaction, page https://stripe.com/pricing, en dollars américains : 2,9 % + 0,30 $ pour les cartes nationales). Accord explicite du fondateur avant toute mise en production.
+
 # Stripe Implementation Planner
 
 Use the `stripe tools plan` CLI command to obtain personalized product and implementation guidance based on the user’s business model, requirements, and constraints. Use it before writing integration code when possible.

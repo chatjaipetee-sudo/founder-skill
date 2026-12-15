@@ -16,6 +16,8 @@ description: >-
 
 ---
 
+> **Coût (note Gorosei)** : étape payante : Metronome facture l'usage. Forfait Starter, prix public en dollars : 0,8 % du volume facturé et 0,04 $ par 1 000 événements d'ingestion (https://metronome.com/pricing). Forfait Custom sur devis. Aucun frais mensuel n'est affiché et aucune période d'essai gratuite n'est indiquée sur cette page.
+
 Metronome API base: `https://api.metronome.com`. Authenticate with a Bearer token in the `Authorization` header. Always use Contracts (not legacy Plans) for new integrations.
 
 ## Integration routing
