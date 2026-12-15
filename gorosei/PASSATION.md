@@ -815,6 +815,14 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   `stripe-pay` sert à envoyer de l'argent et `draft-outreach` à lancer des
   séquences d'envoi : interdits d'usage sans votre accord (règle 1 et paiements).
   `SOURCE.md` (origine, licence) en cours d'écriture par les équipes.
+- 15/12 (suite) : 85 dossiers de skills dans `.claude/skills/`, avec leur
+  `SOURCE.md` pour la plupart. Lot C terminé : ElevenLabs (licence MIT, clé
+  requise, formulaire refusé par le fondateur et non redemandé), Google Ads et
+  Google Analytics (Apache-2.0, sans connexion), Remotion (pas de licence sur
+  le dépôt officiel : version écrite par nous), Postiz et Viral Content
+  installés sans connexion et sans copie (le registre les marquait « rejeté » :
+  décision du fondateur, je les garde). Le coût de chaque outil sera dans le
+  tableau final.
 
 ---
 
