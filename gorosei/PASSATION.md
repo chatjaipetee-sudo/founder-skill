@@ -1,6 +1,6 @@
 # Passation du projet Maison Vitura (Gorosei)
 
-À jour au **30 octobre 2026**. Ce fichier est la mémoire du
+À jour au **15 décembre 2026**. Ce fichier est la mémoire du
 projet. Une nouvelle session doit le lire en entier avant de répondre au
 fondateur. Les heures sont en UTC, sauf mention contraire.
 
@@ -57,7 +57,7 @@ suivre le texte.
 
 1. `CLAUDE.md` (règles et façon de parler).
 2. `gorosei/PASSATION.md` (ce fichier, en entier).
-3. `gorosei/registre.md` (31 entrées, G-001 à G-031).
+3. `gorosei/registre.md` (94 entrées, G-001 à G-094).
 4. `gorosei/outbox/2026-10-19-boite.md` (les 6 messages prêts).
 5. `.claude/skills/dg/SKILL.md` et `.claude/skills/harvey/SKILL.md`.
 6. Lancer `bash gorosei/outils/verifier-environnement.sh`.
@@ -262,9 +262,10 @@ dans `gorosei/harvey/`. **N'envoie jamais rien.**
   J+7 (moins de 40 mots, poli, donne la sortie), DM Instagram (40 à 60 mots).
   Objet de 2 à 5 mots en minuscules. Pas de lien de démo dans le premier
   message. Pas de puces, gras, tiret long ni point d'exclamation.
-- Signature actuelle (commit `29b53a9`) : « Je suis Alice, de Maison Vitura »
-  dans le texte, puis « Alice » et « Commerciale senior, Maison Vitura ». Pas
-  de téléphone pour l'instant.
+- Signature (décision du 31/10, option 2) : « L'équipe de Maison Vitura »,
+  avec support.maisonvitura@gmail.com. Le texte dit « Nous sommes l'équipe de
+  Maison Vitura ». Pas de prénom ni de titre inventés. Pas de téléphone pour
+  l'instant (ligne mobile autorisée le 31/10, numéro à donner).
 - Passe chaque message dans la porte `gorosei/harvey/harvey/gate.py`
   (commande en section 10). Un message BLOQUÉ est réécrit, jamais forcé.
 - Range tout dans `gorosei/outbox/AAAA-MM-JJ-boite.md`, statut « À ENVOYER
@@ -370,8 +371,8 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 27 entrées G-001 à G-027 (section 6).
-- `fiches/` : vide (le greffier de l'analyse du 16/10 n'a rien écrit).
+- `registre.md` : 94 entrées G-001 à G-094 (section 6.6).
+- `fiches/` : 3 fiches (cold call, Elementor, 60 outils du 15/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
 - `demos/drip.html`, `demos/kronos.html`, `demos/corolle.html` : sources des
@@ -464,7 +465,7 @@ Aquarelle, Florajet, Bergamotte, Happy, Le Jardin des Fleurs.
 
 ### 6.2 La boîte de Harvey (`gorosei/outbox/2026-10-19-boite.md`)
 
-**Rien n'a été envoyé.** Signée Alice, commerciale senior, Maison Vitura.
+**Rien n'a été envoyé.** Signée Alice, commerciale senior, jusqu'au 31/10 ; depuis, « L'équipe de Maison Vitura ».
 Les textes complets J0, J+3 et J+7 sont dans la boîte.
 
 | Jour | Boutique | Tier | Canal | Contact | Objet du J0 | Contrôle |
@@ -501,10 +502,9 @@ Boîte : support.maisonvitura@gmail.com, dossier Brouillons. **Non envoyés.**
 | Ateliers Flash Fleurs | admin@ateliersflashfleurs.com | votre atelier de la rue Bausset | r-7427664230500294137 | 1a160605f8d6bd4d |
 
 **Vérifié le 21/10 à 21:44** : les 4 brouillons ont été mis à jour
-(`update_draft`) puis relus (`list_drafts`). Ils disent « Je suis Alice, de
-Maison Vitura » et sont signés « Alice / Commerciale senior, Maison Vitura »,
-sans ligne de téléphone, avec la ligne « stop ». Plus aucun crochet. Les
-messageId ont changé avec la mise à jour (les draft id restent les mêmes).
+(`update_draft`) puis relus (`list_drafts`). Depuis le 31/10 (option 2), ils disent « Nous sommes l'équipe de Maison Vitura »
+et sont signés « L'équipe de Maison Vitura », avec support.maisonvitura@gmail.com.
+Ils ne contiennent plus « rue Maublanc ». Les draft id n'ont pas changé.
 
 **Mais ne pas les envoyer pour l'instant** : le 21/10 au soir, le fondateur a
 jugé ces emails pas assez convaincants (section 9, priorité 1). Ils seront
@@ -531,7 +531,7 @@ photos du client, ou modèles 3D plus tard).
 | Démo DRIP | https://claude.ai/artifact/MrqsH7iwPgcMZH6s4cyAiu | v1 (15/10) |
 | Démo KRONOS | https://claude.ai/artifact/LUbFiq8zn8EpDf7CfWCSGU | v1 (15/10) |
 | Fleuristes Paris (liste vérifiée) | https://claude.ai/artifact/STi57CYCFqRrTKaaMuAi6k | v3 (17/10 22:05). Ses messages ont encore les placeholders [Prénom], [Nom de l'agence], [Téléphone] |
-| Boîte de Harvey | https://claude.ai/artifact/4meprars2Jk91iYLNZ6p9W | v3 (21/10 21:45, signée Alice, publication confirmée) |
+| Boîte de Harvey | https://claude.ai/artifact/4meprars2Jk91iYLNZ6p9W | v4 (31/10, signature de l'équipe) |
 
 Pour mettre à jour une page depuis une autre session : outil Artifact, action
 `read` avec l'URL, puis `publish` avec `url`. L'abonnement de réveil sur la
@@ -542,7 +542,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 27 entrées)
+### 6.6 Le registre (`gorosei/registre.md`, 94 entrées, G-001 à G-094)
 
 | Statut | Entrées |
 |---|---|
@@ -605,7 +605,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 | Créer la boîte mail de l'agence | Fait : support.maisonvitura@gmail.com |
 | Brancher le connecteur Gmail | Fait le 21/10 |
 | Nom de l'agence | Donné le 21/10 : Maison Vitura |
-| Prénom et téléphone pour la signature | Jamais donnés. Le dépôt signe « Alice, Commerciale senior » sans téléphone (21/10) |
+| Prénom et téléphone pour la signature | Prénom : toujours attendu (pour le téléphone). Téléphone : ligne mobile autorisée le 31/10, numéro pas encore donné |
 | Rendre publiques les démos DRIP et KRONOS (menu Share) | Pas de confirmation (à vérifier) |
 | Vérifier le prix de l'abonnement Higgsfield | Pas fait |
 | Choisir les 3 projets du portfolio | Pas fait |
@@ -784,9 +784,39 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Email Akiko Usami écrit (`gorosei/commercial/piques/akiko-usami.md`,
   J0 74 mots, porte OK). Ne part pas avant que sa maquette existe.
 
+**09/12/2026**
+- Question : « Tu es hébergé en ligne ? ». Réponse : oui, dans un conteneur
+  cloud de Claude Code sur le web. Il est recyclé après un temps d'inactivité :
+  seul ce qui est sur GitHub est conservé.
+- Question : « Tu n'es pas un PC, et sur GitHub tu mets quoi ? ». Réponse : la
+  liste du contenu du dépôt, et le fait que le dépôt est public. Proposition,
+  non décidée : un dépôt privé pour les données clients, les messages, les
+  audits et les maquettes.
+- Contrôle du dépôt : aucun secret réel, aucune adresse personnelle repérée.
+  Le numéro de l'atelier d'Akiko Usami est celui publié sur son site.
+
+**15/12/2026**
+- Vidéo « 60 things you need to install in Claude right now » : analysée image
+  par image, 60 outils lus et inscrits au registre (G-035 à G-094). Rien n'est
+  installé. 6 rejetés, 20 doublons, 34 nouveaux à évaluer. Fiche
+  `gorosei/fiches/2026-12-15-reel-60-outils.md`. Priorités proposées : Taste
+  Skill, Impeccable, UI UX Pro Max, Humanizer, Context7, Playwright MCP.
+- Hook de passation : cette passation est mise à jour (date, journal, état,
+  carte, registre).
+
 ---
 
 ## 9. Travail en cours et prochaines étapes
+
+**État du 15/12 : en attente de vos décisions.** Rien n'est envoyé.
+1. Relancer les travaux interrompus le 31/10 : audits de Debeaulieu, Lachaume
+   et Désirée ; prospection des 19 autres fleuristes ; maquette et email de
+   Boule de Neige. Coûteux en jetons : seulement sur votre feu vert.
+2. Quels outils des 60 du Reel examiner en premier (G-035 à G-094) ? Conseil :
+   Taste Skill, Impeccable, UI UX Pro Max, Humanizer, Context7, Playwright MCP.
+3. Votre prénom, et le numéro de la ligne mobile quand vous l'aurez.
+4. Dépôt privé pour les données clients et les maquettes : à décider (voir le
+   journal du 09/12).
 
 **Priorité 1 : la puissance commerciale (ordre du fondateur, 21/10 soir)**
 1. Fait le 30/10 : analyse milliseconde par milliseconde des 2 appels et
@@ -810,8 +840,8 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   fusionner la branche dans `main` (PR #4).
 
 **Priorité 3 : premiers envois (le fondateur envoie)**
-1. Les 4 brouillons Gmail actuels sont signés Alice (section 6.3) mais en
-   attente de la version « puissance ».
+1. Les 4 brouillons Gmail sont signés « L'équipe de Maison Vitura » (31/10).
+   Le fondateur les relit et les envoie lui-même.
 2. J1 : Debeaulieu et Lachaume. J2 : Désirée et Ateliers Flash Fleurs. J3 :
    Akiko Usami et Boule de Neige par formulaire, en copiant depuis
    https://claude.ai/artifact/4meprars2Jk91iYLNZ6p9W ou depuis la boîte.
@@ -833,11 +863,12 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   prompts Higgsfield si besoin).
 
 **À demander au fondateur**
-- Alice est-elle une vraie personne de l'équipe ? Si c'est un nom
-  d'emprunt, retirer « commerciale senior » (rien d'inventé). Quel prénom
-  mettre dans `harvey.yaml` (`meeting_owner`) ?
-- Un numéro professionnel, quand l'agence en aura un (il ira dans le dépôt
-  public, donc jamais un numéro personnel).
+- Votre prénom, pour le script d'appel et le téléphone (« je suis [prénom],
+  de l'équipe de Maison Vitura »). Quel prénom mettre dans `harvey.yaml`
+  (`meeting_owner`) ?
+- Le numéro de la ligne mobile (autorisée le 31/10). Une carte SIM au nom du
+  fondateur est probablement un numéro personnel : il ne va pas dans la
+  signature publique du dépôt, sauf accord écrit.
 - Veut-il un domaine propre (exemple : contact@maisonvitura.fr) ?
 - Les démos DRIP et KRONOS sont-elles publiques (menu Share) ?
 - Quels 3 projets pour le portfolio (« avec une autre équipe ») ?
@@ -849,7 +880,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Générer les fiches de `gorosei/fiches/` à partir de
   `gorosei/donnees/analyse-3-videos-2026-10-16.json`, et inscrire au registre
   ce qui manque (Motion Theory, démo Corolle), à partir de G-028.
-- Corriger G-025 (signature Alice), l'en-tête de
+- Vérifier G-025 (brouillons réécrits le 31/10), l'en-tête de
   `.claude/agency-catalog/INDEX.md` (267 actifs) et le passage « réserve de
   282 agents » de `.claude/skills/dg/SKILL.md`.
 - Corriger la fiche Vallauri (données de Yann-H2o copiées par erreur).
@@ -972,7 +1003,7 @@ bash gorosei/outils/verifier-environnement.sh
 6. Écrire `seo-expert`, vendre Matt Pocock (27).
 7. Vendre Harvey dans `gorosei/harvey/` (exclu du test des tirets longs),
    écrire `harvey.yaml` sans envoi et la skill `harvey`.
-8. Recréer `gorosei/` : registre de 27 entrées, démos, données des
+8. Recréer `gorosei/` : registre de 94 entrées, démos, données des
    fleuristes, boîte du 19/10, puis `replication`, `CLAUDE.md` et cette
    passation.
 9. Tests : `python3 -m unittest discover -s tests` (29 OK).
