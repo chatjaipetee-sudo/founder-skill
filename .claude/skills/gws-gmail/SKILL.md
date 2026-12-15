@@ -11,6 +11,8 @@ metadata:
     cliHelp: "gws gmail --help"
 ---
 
+> **Gorosei : cette skill ne doit jamais envoyer de message, d'invitation ni de publication.** Règle 1 du CLAUDE.md : le fondateur envoie lui-même. Pour l'e-mail, seul un brouillon est permis. Ce paragraphe est ajouté par Gorosei ; le reste de la skill est inchangé.
+
 # gmail (v1)
 
 > **PREREQUISITE:** Read `../gws-shared/SKILL.md` for auth, global flags, and security rules. If missing, run `gws generate-skills` to create it.

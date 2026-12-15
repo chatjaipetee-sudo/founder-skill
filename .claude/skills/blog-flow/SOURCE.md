@@ -1,0 +1,13 @@
+# SOURCE
+
+- Dépôt : https://github.com/AgriciDaniel/claude-blog
+- Dépôt officiel : oui (vérifié : agricidaniel.com présente claude-blog comme projet phare et renvoie vers ce dépôt)
+- Commit : c513e548d083446c50807536ca6bdf907c127ce1
+- Licence : MIT (fichier LICENSE du dépôt)
+- Registre : G-072
+- Statut : (4) connexion non activée par règle : 26 skills sur 33 lancent des scripts Python non copiés ; 7 demandent une clé ou un compte (blog-audio, blog-cannibalization, blog-discourse, blog-google, blog-image, blog-taxonomy, brain)
+- Coût : gratuit pour le texte (MIT) ; services à clé ou payants selon le skill (tarifs non vérifiés)
+- Date : 2026-12-15
+- Chemin d'origine : skills/blog-flow/
+- Fichiers copiés : SKILL.md, references/bibliography.md, references/flow-framework.md, references/prompts/README.md, references/prompts/find/content-planning-for-topical-relevance-prompt.md, references/prompts/find/content-prioritization-prompt.md, references/prompts/find/keyword-research-prompt.md, references/prompts/find/keyword-variations-for-topical-relevance-prompt.md, references/prompts/find/prompt-audience-avatar.md, references/prompts/leverage/backlink-competition-prompt.md, references/prompts/optimize/ai-detector-test-follow-up-prompt.md, references/prompts/optimize/ai-supporting-pages-rewrite-prompt.md, references/prompts/optimize/basic-prompt.md, references/prompts/optimize/blog-post-outline-prompt.md, references/prompts/optimize/blog-post-writing-prompt.md, references/prompts/optimize/claude-prompt-1.md, references/prompts/optimize/claude-prompt-2.md, references/prompts/optimize/ctr-audit-prompt.md, references/prompts/optimize/follow-up-prompt-1.md, references/prompts/optimize/follow-up-prompt-2.md, references/prompts/optimize/follow-up-prompt.md, references/prompts/optimize/paa-question-rewording-prompt.md, references/prompts/optimize/prompt-core-30-content-audit.md, references/prompts/optimize/property-content-with-authority-audit-prompt.md, references/prompts/optimize/reddit-claude-prompt.md, references/prompts/optimize/schema-prompt-1.md, references/prompts/optimize/step-1-the-chatgpt-discovery-prompt.md, references/prompts/optimize/step-2-the-follow-up-qualifying-prompt.md, references/prompts/optimize/technical-audit-prompt.md, references/prompts/optimize/visibility-follow-up-prompt.md, references/prompts/optimize/visibility-prompt.md, references/prompts/win/bofu-page-brief-generator.md, references/prompts/win/conversion-audit-prompt.md, references/prompts/win/dual-surface-content-scorecard.md
+- Éléments non copiés : scripts/ (Python), install.sh, install.ps1, uninstall.*, brain/install.sh, pyproject.toml, requirements*.txt, uv.lock, tests/, data/, docs/, agents/, assets/, branding/, manifestes .claude-plugin/

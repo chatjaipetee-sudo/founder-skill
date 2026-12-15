@@ -51,6 +51,8 @@ parallèle.
 | à évaluer | Repéré, pas encore vérifié |
 | recommandé | Vérifié, l'Arsenal ou le département conseille de l'adopter |
 | installé | En place dans le dépôt, disponible dans chaque session |
+| installé (non connecté) | En place, mais sans compte ni clé : rien ne tourne tant qu'une connexion n'est pas faite par le fondateur |
+| installé (équivalent écrit par nous) | Texte écrit pour ce dépôt, inspiré d'un outil du Reel ; l'original n'est pas copié |
 | adopté | Technique ou idée retenue, appliquée par le département |
 | en attente | Bonne idée, mais pas maintenant (coût, priorité, besoin d'un ordinateur) |
 | rejeté | Déconseillé, la raison est notée |

@@ -303,7 +303,7 @@ sans `.md`). Index : `.claude/agency-catalog/INDEX.md` (18 divisions).
 
 Un agent de The Agency reste soumis aux règles du Gorosei.
 
-### L'Arsenal (62 skills dans `.claude/skills/`)
+### L'Arsenal (436 dossiers dans `.claude/skills/` au 15/12/2026)
 
 - 4 créées pour le Gorosei : `dg`, `harvey`, `seo-expert`, `replication`.
 - 6 PonyTail : `ponytail`, `ponytail-review`, `ponytail-audit`,
@@ -851,6 +851,34 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   suppression (`rm -rf`) dans sa documentation, non exécutée.
 - 15/12 : en attente d'une permission d'outil MCP : lot B (G-045 à G-054) et
   lot F (G-085 à G-094). Les lots D et E travaillent encore.
+- 15/12 (fin) : lots D et E terminés. Lot D : 154 dossiers (Marketing Skills 53,
+  Claude SEO 38, Claude Blog 33, PostHog 12, Open SEO 8, Resend 5, et 5
+  équivalents écrits par nous). Lot E : 134 dossiers (Google Workspace 95,
+  Caveman 15, Superpowers 14, docx, pdf, pptx et xlsx 4, Agent Reach, Claude-Mem,
+  ponytail-task-to-pr, et 3 équivalents). Rien n'est connecté, aucune clé
+  demandée, rien payé.
+- 15/12 (fin) : licences lues dans les dépôts amont : Apache-2.0 pour docx, pdf,
+  pptx, xlsx, googleworkspace-cli et claude-mem ; MIT pour agent-reach, superpowers,
+  ponytail et open-seo. Postiz est en AGPL-3.0 selon postiz.com : rien n'est copié.
+- 15/12 (fin) : les 58 dossiers anciens (25 d'Addy Osmani, 6 de Ponytail, 27 de
+  Matt Pocock, ajoutés les 15 et 16/10) n'avaient pas de SOURCE.md. Fiches écrites
+  à partir de l'historique git et des fichiers LICENSE présents. Commit amont non
+  noté : à relever si le dépôt est relu. Restent 4 dossiers écrits par nous (dg,
+  harvey, replication, seo-expert), sans fiche nécessaire.
+- 15/12 (fin) : garde-fous. Les 9 skills Caveman de style et using-superpowers ne
+  s'activent qu'à la commande (`disable-model-invocation`). 11 skills capables
+  d'envoyer portent maintenant la règle 1 (aucun envoi). blog-image : la clé ne va
+  jamais dans `~/.claude/settings.json`.
+- 15/12 (fin) : contrôle de sécurité relancé sur tous les dossiers avec SOURCE.md :
+  aucun hook ni réglage. Trois scripts shell d'anciens dossiers (diagnosing-bugs,
+  idea-refine, wizard) sont présents, sans appel réseau ni clé, non exécutés :
+  à retirer sur accord du fondateur. Aucun caractère caché.
+- 15/12 (fin) : registre mis à jour pour G-035 à G-084. Statuts : « installé »,
+  « installé (non connecté) », « installé (équivalent écrit par nous) ». G-036 est
+  installé sous le nom `conseil-des-cinq`. Lots B et F : toujours « à évaluer ».
+- 15/12 (fin) : les agents des lots B et F attendent toujours la réponse du
+  fondateur à une demande d'autorisation d'outil (dans l'interface, pas dans le
+  chat).
 
 ---
 
@@ -860,8 +888,11 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 1. Relancer les travaux interrompus le 31/10 : audits de Debeaulieu, Lachaume
    et Désirée ; prospection des 19 autres fleuristes ; maquette et email de
    Boule de Neige. Coûteux en jetons : seulement sur votre feu vert.
-2. Quels outils des 60 du Reel examiner en premier (G-035 à G-094) ? Conseil :
-   Taste Skill, Impeccable, UI UX Pro Max, Humanizer, Context7, Playwright MCP.
+2. Les 60 outils du Reel sont installés (G-035 à G-094), sauf les lots B (G-045 à G-054) et F
+   (G-085 à G-094) qui attendent une autorisation d'outil. Décisions à prendre : garder les
+   436 dossiers ou retirer un groupe (chaque session charge leurs descriptions) ; aucune
+   connexion (Resend, PostHog, Stripe, Google, Meta, ElevenLabs) sans accord et sans clé
+   dans le formulaire sécurisé. Caveman répond en anglais : il reste à activer à la demande.
 3. Votre prénom, et le numéro de la ligne mobile quand vous l'aurez.
 4. Dépôt privé pour les données clients et les maquettes : à décider (voir le
    journal du 09/12).

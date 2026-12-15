@@ -11,3 +11,4 @@
 - Éléments non copiés (dossier du skill) : aucun fichier
 - Éléments non copiés (racine du dépôt) : hooks/hooks.json (hook de demarrage, non installe), .claude-plugin/, manifestes des autres plateformes, .git ; test-driven-development non copie (nom deja pris par une autre skill du depot)
 - Note ajoutée en tête du texte : aucune
+- Modification (15/12/2026) : `disable-model-invocation: true` ajouté au frontmatter. Ce skill ne s'active qu'à la demande, jamais seul (Gorosei).

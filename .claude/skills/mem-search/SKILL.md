@@ -3,7 +3,7 @@ name: mem-search
 description: Smart search (default). Search claude-mem's persistent cross-session memory database in three steps — search, timeline, then selected get_observations. Use when user asks "did we already solve this?", "how did we do X last time?", or needs work from previous sessions.
 ---
 
-Ce skill interroge la mémoire du processus de fond claude-mem. Ce processus, ses hooks et la synchro cloud (cmem.ai) ne sont pas installés : le skill reste inactif. La continuité entre sessions passe par gorosei/PASSATION.md et le skill replication.
+Ce skill interroge la mémoire du processus de fond claude-mem. Ce processus, ses hooks et la synchro cloud (cmem.ai) ne sont pas installés : le skill reste inactif. La continuité entre sessions passe par gorosei/PASSATION.md et le skill replication. Étape payante : la synchro cloud cmem.ai est gratuite pendant 30 jours, puis payante (prix non lu sur le README).
 
 
 # Smart Search (Default)

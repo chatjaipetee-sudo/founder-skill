@@ -16,6 +16,8 @@ metadata:
         - gws-slides
 ---
 
+> **Gorosei : cette skill ne doit jamais envoyer de message, d'invitation ni de publication.** Règle 1 du CLAUDE.md : le fondateur envoie lui-même. Pour l'e-mail, seul un brouillon est permis. Ce paragraphe est ajouté par Gorosei ; le reste de la skill est inchangé.
+
 # Content Creator
 
 > **PREREQUISITE:** Load the following utility skills to operate as this persona: `gws-docs`, `gws-drive`, `gws-gmail`, `gws-chat`, `gws-slides`

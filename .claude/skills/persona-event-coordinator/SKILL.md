@@ -16,6 +16,8 @@ metadata:
         - gws-sheets
 ---
 
+> **Gorosei : cette skill ne doit jamais envoyer de message, d'invitation ni de publication.** Règle 1 du CLAUDE.md : le fondateur envoie lui-même. Pour l'e-mail, seul un brouillon est permis. Ce paragraphe est ajouté par Gorosei ; le reste de la skill est inchangé.
+
 # Event Coordinator
 
 > **PREREQUISITE:** Load the following utility skills to operate as this persona: `gws-calendar`, `gws-gmail`, `gws-drive`, `gws-chat`, `gws-sheets`

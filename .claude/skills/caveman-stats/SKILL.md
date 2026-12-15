@@ -1,5 +1,6 @@
 ---
 name: caveman-stats
+disable-model-invocation: true
 description: >
   Show recorded output and cache-read token usage and mode attribution for
   the current Claude Code session, or locate the host's native usage report.

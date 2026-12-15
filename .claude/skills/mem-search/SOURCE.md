@@ -10,4 +10,4 @@
 - Fichiers copiés : SKILL.md
 - Éléments non copiés (dossier du skill) : aucun fichier
 - Éléments non copiés (racine du dépôt) : hooks/, .mcp.json, manifestes de plugin, processus de fond (worker), autres plateformes, autres skills du plugin, .git
-- Note ajoutée en tête du texte : Ce skill interroge la mémoire du processus de fond claude-mem. Ce processus, ses hooks et la synchro cloud (cmem.ai) ne sont pas installés : le skill reste inactif. La continuité entre sessions passe par gorosei/PASSATION.md et le skill replication.
+- Note ajoutée en tête du texte : Ce skill interroge la mémoire du processus de fond claude-mem. Ce processus, ses hooks et la synchro cloud (cmem.ai) ne sont pas installés : le skill reste inactif. La continuité entre sessions passe par gorosei/PASSATION.md et le skill replication. Étape payante : la synchro cloud cmem.ai est gratuite pendant 30 jours, puis payante (prix non lu sur le README).

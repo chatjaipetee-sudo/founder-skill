@@ -11,3 +11,4 @@
 - Éléments non copiés (dossier du skill) : package.json tests/skill-file.test.mjs
 - Éléments non copiés (racine du dépôt) : hooks (.codex/hooks.json), manifestes de plugin, README et INSTALL.md, dossiers packages/ et engine/ (CLI et serveurs, non installés), .git ; 7 skills exclus : caveman-compress et caveman-learn (réécrivent des fichiers de mémoire), caveman-setup (clés et passerelle), caveman-discover, caveman-manage, caveman-optimize, caveman-evidence-review (Caveman Cloud : clés, traces, prix non lu)
 - Note ajoutée en tête du texte : aucune
+- Modification (15/12/2026) : `disable-model-invocation: true` ajouté au frontmatter. Ce skill ne s'active qu'à la demande, jamais seul (Gorosei).

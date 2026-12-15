@@ -11,3 +11,4 @@
 - Éléments non copiés (dossier du skill) : aucun fichier
 - Éléments non copiés (racine du dépôt) : .claude/settings.json, binaire gws (non installé), .git
 - Note ajoutée en tête du texte : aucune
+- Modification (15/12/2026) : note Gorosei (règle 1, aucun envoi) ajoutée après le frontmatter.

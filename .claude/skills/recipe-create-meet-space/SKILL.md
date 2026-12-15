@@ -14,6 +14,8 @@ metadata:
         - gws-gmail
 ---
 
+> **Gorosei : cette skill ne doit jamais envoyer de message, d'invitation ni de publication.** Règle 1 du CLAUDE.md : le fondateur envoie lui-même. Pour l'e-mail, seul un brouillon est permis. Ce paragraphe est ajouté par Gorosei ; le reste de la skill est inchangé.
+
 # Create a Google Meet Conference
 
 > **PREREQUISITE:** Load the following skills to execute this recipe: `gws-meet`, `gws-gmail`
