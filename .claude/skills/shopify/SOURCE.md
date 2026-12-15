@@ -1,0 +1,37 @@
+# Source de la copie
+
+- Skill : shopify
+- Dépôt : https://github.com/Shopify/shopify-ai-toolkit
+- Commit : 579f209e37cf590cb92823ae4126cac0997189bb
+- Licence : MIT (Copyright 2025-present, Shopify Inc.)
+- Date : 2026-12-15
+- Méthode : clone superficiel (--depth 1) dans un dossier neuf ; aucun fichier cloné n'a été exécuté ; copie du texte uniquement.
+- Statut Gorosei : (4) connexion non activée par règle (compte et paiement)
+- Coût : documentation gratuite ; étape payante pour créer ou gérer une boutique : forfait Basic à partir de 29 $ par mois en facturation annuelle (39 $ en mensuel), essai de 3 jours (shopify.com/pricing).
+- Fichiers copiés :
+  - SKILL.md
+  - references/admin.md
+  - references/app-pricing.md
+  - references/app-store-review.md
+  - references/custom-data.md
+  - references/customer.md
+  - references/flow.md
+  - references/functions.md
+  - references/hydrogen.md
+  - references/liquid.md
+  - references/onboarding-dev.md
+  - references/onboarding-merchant.md
+  - references/onboarding-merchant.part2.md
+  - references/partner.md
+  - references/payments-apps.md
+  - references/polaris-admin-extensions.md
+  - references/polaris-admin-extensions.part2.md
+  - references/polaris-app-home.md
+  - references/polaris-checkout-extensions.md
+  - references/polaris-customer-account-extensions.md
+  - references/pos-ui.md
+  - references/shopifyql.md
+  - references/storefront-graphql.md
+  - references/use-shopify-cli.md
+- Éléments non copiés : hooks (télémétrie), scripts/ (search_docs, validate, log : envoient le texte des demandes à Shopify), assets/ (fichiers .br compressés), config/, data/, locales/, sections/, blocks/, featured-collection.liquid, package.json, deprecated/ (21 skills marqués obsolètes par l'éditeur), skills/ucp (achat de produits, télémétrie, binaire ucp absent).
+- Adaptations : SKILL.md réécrit : bloc hooks retiré, étapes qui lancent les scripts retirées, table des thèmes conservée à l'identique (23 thèmes, fichiers references/ copiés), note de coût ajoutée.
