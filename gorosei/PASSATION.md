@@ -304,7 +304,7 @@ sans `.md`). Index : `.claude/agency-catalog/INDEX.md` (18 divisions).
 
 Un agent de The Agency reste soumis aux règles du Gorosei.
 
-### L'Arsenal (506 dossiers dans `.claude/skills/` au 15/12/2026)
+### L'Arsenal (518 dossiers dans `.claude/skills/` au 16/12/2026)
 
 - 4 créées pour le Gorosei : `dg`, `harvey`, `seo-expert`, `replication`.
 - 6 PonyTail : `ponytail`, `ponytail-review`, `ponytail-audit`,
@@ -373,7 +373,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 97 entrées G-001 à G-097 (section 6.6).
+- `registre.md` : 98 entrées G-001 à G-098 (section 6.6).
 - `fiches/` : 4 fiches (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
@@ -544,7 +544,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 97 entrées, G-001 à G-097)
+### 6.6 Le registre (`gorosei/registre.md`, 98 entrées, G-001 à G-098)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -919,6 +919,11 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Consigne du fondateur (16/12) : l'agent récupère et vérifie le dépôt lui-même, avec git et les connecteurs, sans demander de zip ni de lien. Ajoutée dans `CLAUDE.md`.
 - Demande du fondateur (16/12) : ajouter le connecteur Bland AI (api.bland.ai/v1/mcp) pour que Claude passe des appels. Refusée : un appel automatique à un commerce est un envoi par Claude (règle 1). Ajoutée à la section 3.
 - Réponse du fondateur (16/12) : au début, il fait lui-même les tests. L'automatisation viendra plus tard, à définir avec lui. D'ici là, la règle 1 reste en vigueur. Un changement de règle se fait par écrit dans `CLAUDE.md`. Même si le connecteur Bland était ajouté pendant les tests, Claude ne passerait aucun appel.
+- Demandes du fondateur (16/12) : installer Voice Studio, Open Generative AI et OpenSEO.
+- Voice Studio (debpalash/VoiceStudio, commit a9855fc) : licence AGPL-3.0, hors de la liste de la règle 6. Skill non copié, en attente de l'accord du fondateur. Il parle à l'appli installée sur une machine (localhost:3900). Registre G-098.
+- Open Generative AI (Anil-matcha/open-higgsfield-ai, commit 21cf0fe) : licence MIT, mais c'est une application, pas un skill : rien à copier. Son passage sur le mode local (sd.cpp, Wan2GP) est celui de la vidéo : c'est très probablement l'appli du G-095. Modèles via MuAPI (compte et crédits).
+- OpenSEO : deux projets portent ce nom. Celui de Ryze (G-074) était déjà installé, et ses 8 skills sont identiques au dépôt (commit 8a41725). Celui de every-app (G-014, MIT, commit 90ec204) : 12 skills copiés sous le préfixe openseo-, avec SOURCE.md. Son serveur MCP n'est pas copié : clé DataForSEO à l'usage, ou compte openseo.so à 10 $ par mois, avec accord.
+- Contrôle de sécurité des 12 nouveaux skills : aucun script, aucun hook. Les alertes « exécution dynamique » sont des faux positifs (le mot « evaluate »).
 
 ---
 
@@ -983,7 +988,8 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   prompts Higgsfield si besoin).
 
 **À demander au fondateur**
-- Reel du 16/12 : le lien de la publication d'origine (pour juger l'appli) et le prix réel de votre forfait Higgsfield (facture).
+- Voice Studio est sous AGPL-3.0, hors de votre liste : voulez-vous que je copie son skill ? Il ne sert que si VoiceStudio tourne sur un ordinateur. OpenSEO : voulez-vous brancher son serveur MCP (clé DataForSEO ou compte openseo.so) ?
+- Reel du 16/12 : le prix réel de votre forfait Higgsfield (facture). L'appli du Reel est très probablement Open Generative AI (G-095).
 - Votre prénom, pour le script d'appel et le téléphone (« je suis [prénom],
   de l'équipe de Maison Vitura »). Quel prénom mettre dans `harvey.yaml`
   (`meeting_owner`) ?
