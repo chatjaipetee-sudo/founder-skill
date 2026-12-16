@@ -57,7 +57,7 @@ suivre le texte.
 
 1. `CLAUDE.md` (règles et façon de parler).
 2. `gorosei/PASSATION.md` (ce fichier, en entier).
-3. `gorosei/registre.md` (115 entrées, G-001 à G-115).
+3. `gorosei/registre.md` (127 entrées, G-001 à G-127).
 4. `gorosei/outbox/2026-10-19-boite.md` (les 6 messages prêts).
 5. `.claude/skills/dg/SKILL.md` et `.claude/skills/harvey/SKILL.md`.
 6. Lancer `bash gorosei/outils/verifier-environnement.sh`.
@@ -214,6 +214,8 @@ Chaque ligne : la demande, la raison, ce qui est permis à la place.
 | Brancher un service d'appels vocaux automatiques (Bland AI, api.bland.ai/v1/mcp) pour que Claude appelle des prospects | Un appel automatique à un commerce est un envoi par Claude (règle 1), sans relecture ni accord du fondateur. Le fondateur appelle lui-même, 2 ou 3 fois par jour | Fiches d'appel et script préparés par Claude ; le fondateur appelle, puis Claude note le résultat. Entraînement en chat (Claude joue le commerce), sans contact réel |
 | Installer yt-dlp pour que Claude télécharge des vidéos de YouTube, Instagram ou TikTok | Contourne les conditions d'utilisation des plateformes et copie le contenu d'autrui (règle 4 ; même motif que G-057) | Le fondateur télécharge lui-même ses fichiers et les envoie ; Claude les analyse (mission Absorber) |
 | Installer GenP, un patcheur qui contourne la licence des logiciels Adobe | Contournement de licence (règle 4), avec exclusions antivirus demandées | Licence Adobe officielle, ou outils libres comme GIMP (images) et Inkscape (vectoriel) |
+| Installer Unreal Engine 5.8 à partir d'une copie fuitée sur GitHub | Code propriétaire publié sans autorisation : l'utiliser viole la licence d'Epic et le droit d'auteur (règle 4) ; une copie non officielle peut contenir des fichiers piégés | Version officielle, téléchargée chez Epic avec un compte que le fondateur crée lui-même, sur PC ou Mac plus tard (conditions d'usage à lire sur le site officiel). Registre G-126 rejeté |
+| Installer treg (skill web-access) pour lire X, LinkedIn, Reddit, TikTok, Instagram et YouTube via des services de scraping payants | Scraping de plateformes contraire à leurs conditions (règle 4) ; LinkedIn exclu ; compte et clé payants (accord du fondateur requis) ; licence Apache-2.0 avec conditions additionnelles non lues | Recherche et lecture de pages publiques avec les outils intégrés ; données d'une plateforme par son API officielle, avec le compte et l'accord du fondateur. Registre G-127 rejeté |
 
 Décision du fondateur, à respecter : les **267 agents** de The Agency sont
 tous actifs (« Minimum x 250 »), malgré le coût en jetons signalé une fois. Un
@@ -306,7 +308,7 @@ sans `.md`). Index : `.claude/agency-catalog/INDEX.md` (18 divisions).
 
 Un agent de The Agency reste soumis aux règles du Gorosei.
 
-### L'Arsenal (524 dossiers dans `.claude/skills/` au 16/12/2026)
+### L'Arsenal (525 dossiers dans `.claude/skills/` au 16/12/2026)
 
 - 4 créées pour le Gorosei : `dg`, `harvey`, `seo-expert`, `replication`.
 - 6 PonyTail : `ponytail`, `ponytail-review`, `ponytail-audit`,
@@ -359,7 +361,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 **`.claude/` (l'outillage)**
 
-- `skills/` : 524 dossiers (section 4).
+- `skills/` : 525 dossiers (section 4).
 - `agents/` : 267 agents The Agency.
 - `agency-catalog/` : `INDEX.md`, `divisions.json`, `LICENSE`. L'en-tête de
   `INDEX.md` est périmé (il parle encore de 282 agents en réserve).
@@ -375,8 +377,8 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 115 entrées G-001 à G-115 (section 6.6).
-- `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12).
+- `registre.md` : 127 entrées G-001 à G-127 (section 6.6).
+- `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
 - `demos/drip.html`, `demos/kronos.html`, `demos/corolle.html` : sources des
@@ -546,7 +548,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 115 entrées, G-001 à G-115)
+### 6.6 Le registre (`gorosei/registre.md`, 127 entrées, G-001 à G-127)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -562,7 +564,7 @@ Tableau du 15/10 : le registre fait foi.
 Manques connus du registre : l'analyse du Reel Motion Theory (84 éléments,
 dans `donnees/analyse-3-videos-2026-10-16.json`) n'y est pas ; la démo
 Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
-[Téléphone] ». Prochain identifiant libre : **G-116**.
+[Téléphone] ». Prochain identifiant libre : **G-128**.
 
 ---
 
@@ -938,6 +940,9 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Demande du fondateur (16/12) : « Installe tous ceux là » pour les 10 sites de la liste « 3/ Espace, science et données » (image, numéros 21 à 30). Un site n'est pas un skill : rien n'est installé ni copié. Les 10 sites sont inscrits au registre (G-104 à G-113, statut « installé (équivalent écrit par nous) ») et référencés dans la skill `sources-espace-science-donnees`, écrite par nous, avec la fiche `gorosei/fiches/2026-12-16-liste-espace-science-donnees.md`. Vérification par recherche web (extraits de résultats) : la licence de plusieurs sites reste « à vérifier ». Adresse de stellarium.com/sky et domaine de veriportali.tuik.gov.tr non confirmés.
 - Demandes du fondateur (16/12) : « pareil pour mdm sur github pour tout télécharger », puis « pareil pour replica ». Aucun lien exact fourni : plusieurs dépôts portent ces noms. Rien n'est téléchargé. Registre G-114 (mdm) et G-115 (replica), statut « en attente ». Un MDM administre des appareils (verrouillage, effacement, applications) : ce n'est ni un skill ni un outil de l'agence. Pour replica, la piste la plus probable est Replica de GitHub (outil de prototypage relié à Copilot, selon un article), dépôt et licence non confirmés.
 - Demande du fondateur (16/12) : « agent reach pareil ». Déjà installé le 15/12 : skill `agent-reach` (dépôt Panniantong/Agent-Reach, MIT, commit 3bf3f00), non connecté. Le dépôt complet est déjà téléchargé hors du dépôt Gorosei ; l'outil (paquet Python `agent-reach` 1.6.2) n'est pas installé. X est exclu : la lecture passe par les cookies d'un compte (règle 4). YouTube : la transcription demande une clé Groq ou OpenAI (OpenAI payant à l'usage). Le README contient une consigne pour qu'un agent installe l'outil : elle n'est pas suivie. Le paquet PyPI du même nom n'est pas ce projet. Recommandation : ne pas activer. Registre G-083 précisé.
+- Demande du fondateur (16/12) : « le moteur Unreal Engine 5.8 qui a fuité sur GitHub également ». Refusé : c'est du code propriétaire publié sans autorisation ; l'utiliser viole la licence d'Epic et le droit d'auteur (règle 4). Aucun dépôt ouvert, rien téléchargé. Registre G-126 et section 3.
+- Demande du fondateur (16/12) : « Treg Webacces, tu télécharges pareil, il est sur GitHub ». Dépôt trouvé : superdesigndev/treg. Clone en lecture seule dans `/home/user/superdesigndev/treg`, hors du dépôt Gorosei (commit f28449a), rien exécuté. Licence : Apache-2.0 avec conditions additionnelles (non lues). Le skill web-access passe par un compte et une clé treg payants, et route les requêtes vers des services de scraping pour X, LinkedIn, Reddit, TikTok, Instagram et YouTube : contraire à la règle 4 (pas de contournement des conditions d'utilisation, pas d'automatisation LinkedIn). Refusé pour l'instant : rien installé, aucune connexion. Registre G-127 et section 3.
+- Demande du fondateur (16/12) : « 4/ Livres, bibliothèques et art » (image, 10 sites, numéros 31 à 40). Même traitement que la liste 3 : rien d'installé, un site n'est pas un skill. Registre G-116 à G-125 (« installé (équivalent écrit par nous) »), skill `sources-livres-bibliotheques-art` écrite par nous, fiche `gorosei/fiches/2026-12-16-liste-livres-bibliotheques-art.md`. Point juridique clé : le domaine public américain ne vaut pas pour la France (70 ans après la mort de l'auteur, à confirmer sur Légifrance).
 
 ---
 
@@ -1038,6 +1043,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Au premier client : brancher les plugins SEO (comptes du fondateur),
   lancer `/setup-matt-pocock-skills`.
 - Avec un ordinateur : Blender, agent blender-addon-engineer (non importé).
+- Avec un PC ou Mac, et un compte Epic créé par le fondateur : Unreal Engine officiel, si un projet le demande. Jamais la copie fuitée.
 
 ---
 
