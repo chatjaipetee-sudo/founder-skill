@@ -212,6 +212,8 @@ Chaque ligne : la demande, la raison, ce qui est permis à la place.
 | Installer les 38 skills de Matt Pocock | 11 sont marquées inachevées ou gelées par l'auteur ; `code-review` entrait en conflit de nom | 27 skills stables, `code-review` renommé `matt-code-review` |
 | Demander à chaque fois d'installer un skill officiel | Le fondateur ne veut plus être sollicité pour cela (15/12) | Installation permanente des skills de dépôts officiels sous licence libre, selon le protocole de la règle 6 de `CLAUDE.md`. Comptes, clés, paiements, envois, publications, serveurs MCP et hooks : accord au cas par cas |
 | Brancher un service d'appels vocaux automatiques (Bland AI, api.bland.ai/v1/mcp) pour que Claude appelle des prospects | Un appel automatique à un commerce est un envoi par Claude (règle 1), sans relecture ni accord du fondateur. Le fondateur appelle lui-même, 2 ou 3 fois par jour | Fiches d'appel et script préparés par Claude ; le fondateur appelle, puis Claude note le résultat. Entraînement en chat (Claude joue le commerce), sans contact réel |
+| Installer yt-dlp pour que Claude télécharge des vidéos de YouTube, Instagram ou TikTok | Contourne les conditions d'utilisation des plateformes et copie le contenu d'autrui (règle 4 ; même motif que G-057) | Le fondateur télécharge lui-même ses fichiers et les envoie ; Claude les analyse (mission Absorber) |
+| Installer GenP, un patcheur qui contourne la licence des logiciels Adobe | Contournement de licence (règle 4), avec exclusions antivirus demandées | Licence Adobe officielle, ou outils libres comme GIMP (images) et Inkscape (vectoriel) |
 
 Décision du fondateur, à respecter : les **267 agents** de The Agency sont
 tous actifs (« Minimum x 250 »), malgré le coût en jetons signalé une fois. Un
@@ -373,7 +375,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 98 entrées G-001 à G-098 (section 6.6).
+- `registre.md` : 101 entrées G-001 à G-101 (section 6.6).
 - `fiches/` : 4 fiches (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
@@ -544,7 +546,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 98 entrées, G-001 à G-098)
+### 6.6 Le registre (`gorosei/registre.md`, 101 entrées, G-001 à G-101)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -924,6 +926,11 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Open Generative AI (Anil-matcha/open-higgsfield-ai, commit 21cf0fe) : licence MIT, mais c'est une application, pas un skill : rien à copier. Son passage sur le mode local (sd.cpp, Wan2GP) est celui de la vidéo : c'est très probablement l'appli du G-095. Modèles via MuAPI (compte et crédits).
 - OpenSEO : deux projets portent ce nom. Celui de Ryze (G-074) était déjà installé, et ses 8 skills sont identiques au dépôt (commit 8a41725). Celui de every-app (G-014, MIT, commit 90ec204) : 12 skills copiés sous le préfixe openseo-, avec SOURCE.md. Son serveur MCP n'est pas copié : clé DataForSEO à l'usage, ou compte openseo.so à 10 $ par mois, avec accord.
 - Contrôle de sécurité des 12 nouveaux skills : aucun script, aucun hook. Les alertes « exécution dynamique » sont des faux positifs (le mot « evaluate »).
+- Demandes du fondateur (16/12) : xtool (iPhone), yt-dlp, TS forge, GenP.
+- xtool (xtool-org/xtool, MIT, commit 27c3022) : pas de SKILL.md, rien à copier. Il faut un compte Apple Developer pour signer une app, et un ordinateur Linux, WSL ou macOS. Registre G-099. Le dépôt geekonion/xtool, presque identique, n'est pas utilisé.
+- yt-dlp : refusé (règle 4 : téléchargement depuis les plateformes). Registre G-100, section 3. Le fondateur envoie ses fichiers, Claude les analyse.
+- GenP : refusé. Les dépôts GenP décrits publiquement (Codeberg, GitHub) sont des patcheurs Adobe qui contournent la licence. Registre G-101, section 3. Rien n'a été téléchargé. Si vous parlez d'un autre GenP (gestionnaire de mots de passe), dites-le-moi.
+- TS forge : aucun dépôt GitHub ne porte exactement ce nom. Lien demandé au fondateur.
 
 ---
 
@@ -988,6 +995,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   prompts Higgsfield si besoin).
 
 **À demander au fondateur**
+- TS forge : le lien GitHub exact (propriétaire et nom du dépôt). Aucun dépôt ne porte ce nom exactement.
 - Voice Studio est sous AGPL-3.0, hors de votre liste : voulez-vous que je copie son skill ? Il ne sert que si VoiceStudio tourne sur un ordinateur. OpenSEO : voulez-vous brancher son serveur MCP (clé DataForSEO ou compte openseo.so) ?
 - Reel du 16/12 : le prix réel de votre forfait Higgsfield (facture). L'appli du Reel est très probablement Open Generative AI (G-095).
 - Votre prénom, pour le script d'appel et le téléphone (« je suis [prénom],
