@@ -306,7 +306,7 @@ sans `.md`). Index : `.claude/agency-catalog/INDEX.md` (18 divisions).
 
 Un agent de The Agency reste soumis aux règles du Gorosei.
 
-### L'Arsenal (518 dossiers dans `.claude/skills/` au 16/12/2026)
+### L'Arsenal (523 dossiers dans `.claude/skills/` au 16/12/2026)
 
 - 4 créées pour le Gorosei : `dg`, `harvey`, `seo-expert`, `replication`.
 - 6 PonyTail : `ponytail`, `ponytail-review`, `ponytail-audit`,
@@ -375,7 +375,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 101 entrées G-001 à G-101 (section 6.6).
+- `registre.md` : 103 entrées G-001 à G-103 (section 6.6).
 - `fiches/` : 4 fiches (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
@@ -546,7 +546,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 101 entrées, G-001 à G-101)
+### 6.6 Le registre (`gorosei/registre.md`, 103 entrées, G-001 à G-103)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -931,6 +931,10 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - yt-dlp : refusé (règle 4 : téléchargement depuis les plateformes). Registre G-100, section 3. Le fondateur envoie ses fichiers, Claude les analyse.
 - GenP : refusé. Les dépôts GenP décrits publiquement (Codeberg, GitHub) sont des patcheurs Adobe qui contournent la licence. Registre G-101, section 3. Rien n'a été téléchargé. Si vous parlez d'un autre GenP (gestionnaire de mots de passe), dites-le-moi.
 - TS forge : aucun dépôt GitHub ne porte exactement ce nom. Lien demandé au fondateur.
+- Demandes du fondateur (16/12) : Stirling-PDF, Win11Debloat.
+- Stirling-PDF (stirling-tools/stirling-pdf, MIT à la racine, commit 1df35be) : 5 skills de développement du dépôt installés, préfixés stirling- (pr-quiz, ui-walkthrough, feature-walkthrough, ui-before-after, comment-review). Champ allowed-tools retiré. Scripts copiés, jamais lancés. Utilité pour l'agence faible. Le logiciel PDF n'est pas installé (serveur Docker requis). Registre G-102.
+- Win11Debloat (Raphire/Win11Debloat, MIT, commit 4e9da4c) : pas un skill, mais un script PowerShell pour PC Windows 11 en administrateur. Non installé. Registre G-103.
+- Contrôle de sécurité des 5 skills Stirling : aucun hook ni réglage. Les alertes sont des faux positifs (variables d'environnement, exemples curl dans la documentation). Un script (comment-review) importe child_process pour lire git : non lancé.
 
 ---
 
