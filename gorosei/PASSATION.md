@@ -1,6 +1,6 @@
 # Passation du projet Maison Vitura (Gorosei)
 
-À jour au **15 décembre 2026**. Ce fichier est la mémoire du
+À jour au **16 décembre 2026**. Ce fichier est la mémoire du
 projet. Une nouvelle session doit le lire en entier avant de répondre au
 fondateur. Les heures sont en UTC, sauf mention contraire.
 
@@ -57,7 +57,7 @@ suivre le texte.
 
 1. `CLAUDE.md` (règles et façon de parler).
 2. `gorosei/PASSATION.md` (ce fichier, en entier).
-3. `gorosei/registre.md` (94 entrées, G-001 à G-094).
+3. `gorosei/registre.md` (115 entrées, G-001 à G-115).
 4. `gorosei/outbox/2026-10-19-boite.md` (les 6 messages prêts).
 5. `.claude/skills/dg/SKILL.md` et `.claude/skills/harvey/SKILL.md`.
 6. Lancer `bash gorosei/outils/verifier-environnement.sh`.
@@ -306,7 +306,7 @@ sans `.md`). Index : `.claude/agency-catalog/INDEX.md` (18 divisions).
 
 Un agent de The Agency reste soumis aux règles du Gorosei.
 
-### L'Arsenal (523 dossiers dans `.claude/skills/` au 16/12/2026)
+### L'Arsenal (524 dossiers dans `.claude/skills/` au 16/12/2026)
 
 - 4 créées pour le Gorosei : `dg`, `harvey`, `seo-expert`, `replication`.
 - 6 PonyTail : `ponytail`, `ponytail-review`, `ponytail-audit`,
@@ -359,7 +359,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 **`.claude/` (l'outillage)**
 
-- `skills/` : 62 skills (section 4).
+- `skills/` : 524 dossiers (section 4).
 - `agents/` : 267 agents The Agency.
 - `agency-catalog/` : `INDEX.md`, `divisions.json`, `LICENSE`. L'en-tête de
   `INDEX.md` est périmé (il parle encore de 282 agents en réserve).
@@ -375,8 +375,8 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 103 entrées G-001 à G-103 (section 6.6).
-- `fiches/` : 4 fiches (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12).
+- `registre.md` : 115 entrées G-001 à G-115 (section 6.6).
+- `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
 - `demos/drip.html`, `demos/kronos.html`, `demos/corolle.html` : sources des
@@ -546,7 +546,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 103 entrées, G-001 à G-103)
+### 6.6 Le registre (`gorosei/registre.md`, 115 entrées, G-001 à G-115)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -562,7 +562,7 @@ Tableau du 15/10 : le registre fait foi.
 Manques connus du registre : l'analyse du Reel Motion Theory (84 éléments,
 dans `donnees/analyse-3-videos-2026-10-16.json`) n'y est pas ; la démo
 Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
-[Téléphone] ». Prochain identifiant libre : **G-028**.
+[Téléphone] ». Prochain identifiant libre : **G-116**.
 
 ---
 
@@ -935,6 +935,8 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Stirling-PDF (stirling-tools/stirling-pdf, MIT à la racine, commit 1df35be) : 5 skills de développement du dépôt installés, préfixés stirling- (pr-quiz, ui-walkthrough, feature-walkthrough, ui-before-after, comment-review). Champ allowed-tools retiré. Scripts copiés, jamais lancés. Utilité pour l'agence faible. Le logiciel PDF n'est pas installé (serveur Docker requis). Registre G-102.
 - Win11Debloat (Raphire/Win11Debloat, MIT, commit 4e9da4c) : pas un skill, mais un script PowerShell pour PC Windows 11 en administrateur. Non installé. Registre G-103.
 - Contrôle de sécurité des 5 skills Stirling : aucun hook ni réglage. Les alertes sont des faux positifs (variables d'environnement, exemples curl dans la documentation). Un script (comment-review) importe child_process pour lire git : non lancé.
+- Demande du fondateur (16/12) : « Installe tous ceux là » pour les 10 sites de la liste « 3/ Espace, science et données » (image, numéros 21 à 30). Un site n'est pas un skill : rien n'est installé ni copié. Les 10 sites sont inscrits au registre (G-104 à G-113, statut « installé (équivalent écrit par nous) ») et référencés dans la skill `sources-espace-science-donnees`, écrite par nous, avec la fiche `gorosei/fiches/2026-12-16-liste-espace-science-donnees.md`. Vérification par recherche web (extraits de résultats) : la licence de plusieurs sites reste « à vérifier ». Adresse de stellarium.com/sky et domaine de veriportali.tuik.gov.tr non confirmés.
+- Demandes du fondateur (16/12) : « pareil pour mdm sur github pour tout télécharger », puis « pareil pour replica ». Aucun lien exact fourni : plusieurs dépôts portent ces noms. Rien n'est téléchargé. Registre G-114 (mdm) et G-115 (replica), statut « en attente ». Un MDM administre des appareils (verrouillage, effacement, applications) : ce n'est ni un skill ni un outil de l'agence. Pour replica, la piste la plus probable est Replica de GitHub (outil de prototypage relié à Copilot, selon un article), dépôt et licence non confirmés.
 
 ---
 
@@ -1000,6 +1002,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 
 **À demander au fondateur**
 - TS forge : le lien GitHub exact (propriétaire et nom du dépôt). Aucun dépôt ne porte ce nom exactement.
+- mdm et replica : le lien GitHub exact de chacun (propriétaire et nom du dépôt). Pour mdm, dites aussi à quoi il doit servir : un MDM administre des appareils, hors du métier de l'agence.
 - Voice Studio est sous AGPL-3.0, hors de votre liste : voulez-vous que je copie son skill ? Il ne sert que si VoiceStudio tourne sur un ordinateur. OpenSEO : voulez-vous brancher son serveur MCP (clé DataForSEO ou compte openseo.so) ?
 - Reel du 16/12 : le prix réel de votre forfait Higgsfield (facture). L'appli du Reel est très probablement Open Generative AI (G-095).
 - Votre prénom, pour le script d'appel et le téléphone (« je suis [prénom],
