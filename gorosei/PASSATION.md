@@ -372,8 +372,8 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 94 entrées G-001 à G-094 (section 6.6).
-- `fiches/` : 3 fiches (cold call, Elementor, 60 outils du 15/12).
+- `registre.md` : 97 entrées G-001 à G-097 (section 6.6).
+- `fiches/` : 4 fiches (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
 - `demos/drip.html`, `demos/kronos.html`, `demos/corolle.html` : sources des
@@ -543,7 +543,9 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 94 entrées, G-001 à G-094)
+### 6.6 Le registre (`gorosei/registre.md`, 97 entrées, G-001 à G-097)
+
+Tableau du 15/10 : le registre fait foi.
 
 | Statut | Entrées |
 |---|---|
@@ -906,6 +908,12 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   Contrôle de sécurité relancé sur les 502 dossiers avec SOURCE.md : aucun hook, aucun réglage ;
   restent les 3 scripts anciens signalés plus haut.
 
+**16/12/2026**
+- Reel reçu sans texte (« Annulé ton abonnement vidéo », 34 s) : analysé image par image en 5 planches. La bande son n'a pas été transcrite (aucun outil de transcription installé). Fiche `gorosei/fiches/2026-12-16-reel-higgsfield-alternative.md`.
+- Registre : G-095 (appli « 800+ modèles », non pour l'instant), G-096 (technique d'accroche et d'objection, à évaluer), G-097 (DM automatique « commente un mot », rejeté). G-020 complété : prix Higgsfield à confirmer.
+- Vérifications : le nom de l'appli n'est pas identifié (aucun dépôt public ne correspond exactement). Le prix de Higgsfield Plus est contradictoire (59 $ ou 49 $ par mois). « Zéro crédit » n'est vrai qu'en local, donc avec un ordinateur.
+- Rien n'est installé, résilié ni envoyé. Aucun compte n'est touché.
+
 ---
 
 ## 9. Travail en cours et prochaines étapes
@@ -969,6 +977,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   prompts Higgsfield si besoin).
 
 **À demander au fondateur**
+- Reel du 16/12 : le lien de la publication d'origine (pour juger l'appli) et le prix réel de votre forfait Higgsfield (facture).
 - Votre prénom, pour le script d'appel et le téléphone (« je suis [prénom],
   de l'équipe de Maison Vitura »). Quel prénom mettre dans `harvey.yaml`
   (`meeting_owner`) ?
