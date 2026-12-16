@@ -211,6 +211,7 @@ Chaque ligne : la demande, la raison, ce qui est permis à la place.
 | Les 3 plugins SEO opérationnels tout de suite | GSC demande le compte Search Console du site ; OpenSEO des données payantes ; aucun site client encore | Skill `seo-expert` (méthode à la main). G-013 à G-015 en attente du premier client |
 | Installer les 38 skills de Matt Pocock | 11 sont marquées inachevées ou gelées par l'auteur ; `code-review` entrait en conflit de nom | 27 skills stables, `code-review` renommé `matt-code-review` |
 | Demander à chaque fois d'installer un skill officiel | Le fondateur ne veut plus être sollicité pour cela (15/12) | Installation permanente des skills de dépôts officiels sous licence libre, selon le protocole de la règle 6 de `CLAUDE.md`. Comptes, clés, paiements, envois, publications, serveurs MCP et hooks : accord au cas par cas |
+| Brancher un service d'appels vocaux automatiques (Bland AI, api.bland.ai/v1/mcp) pour que Claude appelle des prospects | Un appel automatique à un commerce est un envoi par Claude (règle 1), sans relecture ni accord du fondateur. Le fondateur appelle lui-même, 2 ou 3 fois par jour | Fiches d'appel et script préparés par Claude ; le fondateur appelle, puis Claude note le résultat. Entraînement en chat (Claude joue le commerce), sans contact réel |
 
 Décision du fondateur, à respecter : les **267 agents** de The Agency sont
 tous actifs (« Minimum x 250 »), malgré le coût en jetons signalé une fois. Un
@@ -913,6 +914,10 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Registre : G-095 (appli « 800+ modèles », non pour l'instant), G-096 (technique d'accroche et d'objection, à évaluer), G-097 (DM automatique « commente un mot », rejeté). G-020 complété : prix Higgsfield à confirmer.
 - Vérifications : le nom de l'appli n'est pas identifié (aucun dépôt public ne correspond exactement). Le prix de Higgsfield Plus est contradictoire (59 $ ou 49 $ par mois). « Zéro crédit » n'est vrai qu'en local, donc avec un ordinateur.
 - Rien n'est installé, résilié ni envoyé. Aucun compte n'est touché.
+- Contrôle de réplication (`gorosei/outils/verifier-environnement.sh`) : RÉSULTAT environnement identique. Gmail : 4 brouillons J0 présents, aucun envoyé. Drive : connecteur répondant. Pages claude.ai : 4 sur 4 retrouvées (DRIP, KRONOS, Fleuristes, Boîte de Harvey).
+- Correction : le script exige un minimum de 62 skills, et non 62 exactement. 506 skills passent.
+- Consigne du fondateur (16/12) : l'agent récupère et vérifie le dépôt lui-même, avec git et les connecteurs, sans demander de zip ni de lien. Ajoutée dans `CLAUDE.md`.
+- Demande du fondateur (16/12) : ajouter le connecteur Bland AI (api.bland.ai/v1/mcp) pour que Claude passe des appels. Refusée : un appel automatique à un commerce est un envoi par Claude (règle 1). Ajoutée à la section 3.
 
 ---
 

@@ -72,6 +72,10 @@ Gorosei. Son chef est le DG (skill `/dg`).
 - Messages aux prospects : `/harvey`, porte de contrôle
   `gorosei/harvey/harvey/gate.py`.
 - Reprise ou changement de session : skill `replication`.
+- Dépôt : quand le fondateur demande de le récupérer ou de le mettre à jour,
+  l'agent le fait lui-même avec git (fetch puis checkout de la branche de
+  travail, puis tests). Il n'envoie ni zip ni lien, et ne demande pas de
+  permission pour cette vérification.
 - Confirmer avant tout travail long et coûteux en jetons.
 
 ## Le projet founder-skill d'origine
