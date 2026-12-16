@@ -57,7 +57,7 @@ suivre le texte.
 
 1. `CLAUDE.md` (règles et façon de parler).
 2. `gorosei/PASSATION.md` (ce fichier, en entier).
-3. `gorosei/registre.md` (140 entrées, G-001 à G-140).
+3. `gorosei/registre.md` (144 entrées, G-001 à G-144).
 4. `gorosei/outbox/2026-10-19-boite.md` (les 6 messages prêts).
 5. `.claude/skills/dg/SKILL.md` et `.claude/skills/harvey/SKILL.md`.
 6. Lancer `bash gorosei/outils/verifier-environnement.sh`.
@@ -377,7 +377,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 140 entrées G-001 à G-140 (section 6.6).
+- `registre.md` : 144 entrées G-001 à G-144 (section 6.6).
 - `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12, liste culture, musique et savoirs du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
@@ -548,7 +548,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 140 entrées, G-001 à G-140)
+### 6.6 Le registre (`gorosei/registre.md`, 144 entrées, G-001 à G-144)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -564,7 +564,7 @@ Tableau du 15/10 : le registre fait foi.
 Manques connus du registre : l'analyse du Reel Motion Theory (84 éléments,
 dans `donnees/analyse-3-videos-2026-10-16.json`) n'y est pas ; la démo
 Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
-[Téléphone] ». Prochain identifiant libre : **G-141**.
+[Téléphone] ». Prochain identifiant libre : **G-145**.
 
 ---
 
@@ -945,6 +945,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Demande du fondateur (16/12) : « 4/ Livres, bibliothèques et art » (image, 10 sites, numéros 31 à 40). Même traitement que la liste 3 : rien d'installé, un site n'est pas un skill. Registre G-116 à G-125 (« installé (équivalent écrit par nous) »), skill `sources-livres-bibliotheques-art` écrite par nous, fiche `gorosei/fiches/2026-12-16-liste-livres-bibliotheques-art.md`. Point juridique clé : le domaine public américain ne vaut pas pour la France (70 ans après la mort de l'auteur, à confirmer sur Légifrance).
 - Demande du fondateur (16/12) : « 5/ Culture, musique et savoirs » (image, 10 sites, numéros 41 à 50) et « télécharge les 7 repos ». Même traitement que les listes précédentes : rien d'installé. Registre G-128 à G-137, skill `sources-culture-musique-savoirs` écrite par nous, fiche `gorosei/fiches/2026-12-16-liste-culture-musique-savoirs.md`. Les sites n'affichent aucun dépôt. Trois dépôts officiels liés aux sites sont téléchargés en lecture seule (metmuseum/openaccess, hatnote/listen-to-wikipedia, observablehq/framework ; G-138 à G-140) : aucun SKILL.md, aucune configuration d'agent, rien exécuté. Le CSV principal du Met n'est qu'un pointeur Git LFS (341 Mo, non téléchargé). Pour atteindre « 7 », le fondateur doit choisir les autres dépôts (organisation arXiv ou dépôts Observable).
 - Demande du fondateur (16/12) : « pareil pour REA ». Déjà refusé le 16/10 (G-011, section 3) : non rouvert, car la règle est de ne le reprendre que pour un besoin précis et légitime. Rien téléchargé.
+- Demande du fondateur (16/12) : « pareil » (même capture 5, pour « les 7 repos »). Sept dépôts téléchargés en lecture seule, hors du dépôt Gorosei : metmuseum/openaccess, hatnote/listen-to-wikipedia, observablehq/framework, observablehq/plot, et les trois dépôts épinglés d'arXiv (arxiv-base, arxiv-browse, arxiv-docs). arXiv/arxiv-search : accès refusé par l'outil, non réessayé. Aucun SKILL.md ; rien installé ni exécuté. arxiv-docs contient un CLAUDE.md et un dossier hooks : contenu de tiers, jamais copié ni suivi. Registre G-141 à G-144.
 
 ---
 
@@ -1011,7 +1012,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 **À demander au fondateur**
 - TS forge : le lien GitHub exact (propriétaire et nom du dépôt). Aucun dépôt ne porte ce nom exactement.
 - mdm et replica : le lien GitHub exact de chacun (propriétaire et nom du dépôt). Pour mdm, dites aussi à quoi il doit servir : un MDM administre des appareils, hors du métier de l'agence.
-- « Les 7 repos » (capture 5) : trois dépôts sont téléchargés (Met, Hatnote, Observable). Lesquels ajouter pour atteindre sept ? Candidats : dépôts de l'organisation arXiv ou dépôts Observable. Envoyez les liens exacts.
+- « Les 7 repos » (capture 5) : sept dépôts sont téléchargés en lecture seule (Met, Hatnote, Observable framework et plot, arXiv base, browse et docs). arXiv/arxiv-search n'est pas accessible à la lecture. Rien à décider, sauf si vous voulez un autre dépôt : envoyez le lien.
 - Voice Studio est sous AGPL-3.0, hors de votre liste : voulez-vous que je copie son skill ? Il ne sert que si VoiceStudio tourne sur un ordinateur. OpenSEO : voulez-vous brancher son serveur MCP (clé DataForSEO ou compte openseo.so) ?
 - Reel du 16/12 : le prix réel de votre forfait Higgsfield (facture). L'appli du Reel est très probablement Open Generative AI (G-095).
 - Votre prénom, pour le script d'appel et le téléphone (« je suis [prénom],

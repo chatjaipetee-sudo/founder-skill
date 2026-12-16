@@ -7,11 +7,15 @@ Source : image envoyée par le fondateur, dix sites numérotés de 41 à 50. Dem
 - **Rien n'est installé.** Un site n'est pas un skill, et aucun dépôt téléchargé ne contient de skill.
 - **Les dix sites sont inscrits au registre**, G-128 à G-137, statut « installé (équivalent écrit par nous) ».
 - **Une référence est écrite par nous** : `.claude/skills/sources-culture-musique-savoirs/` (règles de reprise et tableau).
-- **Trois dépôts officiels téléchargés en lecture seule**, G-138 à G-140, statut « à évaluer » :
+- **Sept dépôts officiels téléchargés en lecture seule**, G-138 à G-144, statut « à évaluer » :
   - `metmuseum/openaccess` (commit db75f33) : licence CC0 1.0. Le fichier principal `MetObjects.csv` n'est qu'un pointeur Git LFS : le vrai fichier pèse 341 Mo et n'a pas été téléchargé.
   - `hatnote/listen-to-wikipedia` (commit e846056) : licence de type BSD (texte lu).
   - `observablehq/framework` (commit 85e843e) : licence ISC (texte lu).
-- Aucun `SKILL.md` et aucune configuration d'agent (`.mcp.json`, hooks, réglages) dans ces trois dépôts. Rien n'a été exécuté.
+  - `arXiv/arxiv-base` (commit 935871b) : licence MIT (texte lu).
+  - `arXiv/arxiv-browse` (commit 53ca6dd) : licence MIT (texte lu).
+  - `arXiv/arxiv-docs` (commit cec7952) : licence MIT (texte lu). Le dépôt contient un `CLAUDE.md` et un dossier `hooks` : contenu de tiers, jamais copié ni suivi.
+  - `observablehq/plot` (commit fddb8ce) : licence ISC (texte lu).
+- Aucun `SKILL.md` et aucune configuration d'agent (`.mcp.json`, hooks, réglages) dans ces sept dépôts. Rien n'a été exécuté.
 
 ## « Les 7 repos » : ce qui a été trouvé
 
@@ -19,7 +23,7 @@ Source : image envoyée par le fondateur, dix sites numérotés de 41 à 50. Dem
 - Trois sont clairs (ci-dessus).
 - Autres dépôts officiels possibles : l'organisation GitHub arXiv (plus de 50 dépôts ; les épinglés sont arxiv-base, arxiv-search, arxiv-browse et arxiv-docs) et les dépôts Observable autour de framework.
 - Aucun dépôt officiel trouvé pour Open Culture, Musicmap, Radiooooo, Time and Date et ScienceDaily : les résultats ne montrent que des projets tiers. Pas de dépôt du site trouvé pour Wikipédia non plus.
-- Pour atteindre sept, il faut choisir les dépôts : liste à confirmer par le fondateur.
+- Sept dépôts sont téléchargés : trois clairs, et quatre dépôts épinglés (arXiv/arxiv-base, arXiv/arxiv-browse, arXiv/arxiv-docs, observablehq/plot). arXiv/arxiv-search : accès refusé par l'outil, non réessayé.
 
 ## Méthode et limites
 
@@ -56,4 +60,4 @@ Source : image envoyée par le fondateur, dix sites numérotés de 41 à 50. Dem
 
 ## Suite
 
-Rien à décider pour l'instant, sauf le choix des dépôts pour atteindre sept.
+Rien à décider pour l'instant.
