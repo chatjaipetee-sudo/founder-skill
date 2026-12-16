@@ -918,6 +918,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Correction : le script exige un minimum de 62 skills, et non 62 exactement. 506 skills passent.
 - Consigne du fondateur (16/12) : l'agent récupère et vérifie le dépôt lui-même, avec git et les connecteurs, sans demander de zip ni de lien. Ajoutée dans `CLAUDE.md`.
 - Demande du fondateur (16/12) : ajouter le connecteur Bland AI (api.bland.ai/v1/mcp) pour que Claude passe des appels. Refusée : un appel automatique à un commerce est un envoi par Claude (règle 1). Ajoutée à la section 3.
+- Réponse du fondateur (16/12) : au début, il fait lui-même les tests. L'automatisation viendra plus tard, à définir avec lui. D'ici là, la règle 1 reste en vigueur. Un changement de règle se fait par écrit dans `CLAUDE.md`. Même si le connecteur Bland était ajouté pendant les tests, Claude ne passerait aucun appel.
 
 ---
 
