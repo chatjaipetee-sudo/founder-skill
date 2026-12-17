@@ -8,6 +8,7 @@ Mis à jour le 17/12/2026 à partir de `gorosei/registre.md` (155 lignes). Ce fi
 - Un outil « installé (non connecté) » ne tourne pas : sa connexion (compte, clé, serveur MCP) est une décision du fondateur.
 - Un doublon n'est pas réinstallé : on garde un outil par besoin.
 - Le fondateur envoie et publie lui-même ; les outils préparent.
+- Au besoin, on utilise en premier les outils installés et répartis dans ce document (statut « installé »). Un outil « installé (non connecté) » attend d'abord la connexion du fondateur ; un outil « à évaluer » ou « en attente » ne sert pas sans décision.
 
 ## Doublons à arbitrer (19)
 

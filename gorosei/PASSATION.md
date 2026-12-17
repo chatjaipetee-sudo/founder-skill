@@ -962,6 +962,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Demande du fondateur (17/12) : « pareil pour Open Generative AI ». Dépôt vérifié et téléchargé en lecture seule (Anil-matcha/open-higgsfield-ai, commit 21cf0fe, MIT). Application, pas un skill : rien d'installé. Accord requis (mode local : carte graphique ; mode en ligne : compte MuAPI payant). Registre G-095 mis à jour.
 - Décision du fondateur (17/12) : « non pas ici ». Pas d'installation de Open Generative AI ni de Lemo Opuscar dans cet environnement. Les dépôts restent seulement téléchargés en lecture seule, hors du dépôt Gorosei. Rien n'est exécuté ni effacé.
 - Précision du fondateur (17/12) : les outils sont donnés pour que le Gorosei s'organise avec l'équipe. Mise en place : `gorosei/organisation.md` (agents, outils, règles et décisions en attente par département, doublons), lu par le DG avant chaque répartition. Rien d'installé ni d'activé de plus.
+- Consigne du fondateur (17/12) : au besoin, utiliser à portée de main les outils déjà répartis dans l'équipe (`gorosei/organisation.md`). Les outils « non connectés » attendent la connexion du fondateur ; les « à évaluer » ne servent pas sans décision.
 
 ---
 
