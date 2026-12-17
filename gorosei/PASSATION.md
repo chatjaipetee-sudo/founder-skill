@@ -951,12 +951,13 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Demande du fondateur (17/12) : supprimer la règle 4 de `CLAUDE.md` (« je veux plus la voir »). Non faite pour l'instant : conséquences expliquées (refus déjà pris, risque pour les comptes, aucune permission nouvelle pour contourner une licence). Deux options proposées : A, une seule ligne ; B, suppression sur confirmation écrite. La règle reste en vigueur. Le fondateur ne veut plus voir la règle citée dans les refus : formuler les refus sans la citer.
 - Confirmation écrite du fondateur (17/12) : « je confirme la suppression de la règle 4 ». Règle 4 supprimée de `CLAUDE.md` et de la section 3. Les règles suivantes sont renumérotées (la 5 devient la 4, etc.). Les références des skills, des fiches, du registre et de la section 3 sont mises à jour ; les anciennes entrées du journal gardent leur numérotation d'origine. Les refus déjà pris restent refusés (règle 7 de `CLAUDE.md`). Refuser de contourner une licence ne dépend pas de ce texte : cela tient à la loi et aux conditions des éditeurs.
 - Demande urgente du fondateur (17/12) : un script PowerShell pour installer Office et Adobe gratuitement. Toujours refusé. Alternatives : Word, Excel et PowerPoint sur le web (compte Microsoft gratuit) ; LibreOffice et Acrobat Reader installés par winget, avec les identifiants officiels vérifiés (TheDocumentFoundation.LibreOffice, Adobe.Acrobat.Reader.64-bit).
+- 17/12 (fin) : correction d'une phrase cassée laissée par la suppression de la règle 4 (note `ui-ux-pro-max`, commit `dc3f1b5`). Aucun changement de règle. Tests : 29 OK. Pour la reprise, rien de nouveau : la règle 4 reste supprimée, et les règles 4 à 8 sont celles de `CLAUDE.md`.
 
 ---
 
 ## 9. Travail en cours et prochaines étapes
 
-**État du 15/12 : en attente de vos décisions.** Rien n'est envoyé.
+**État du 17/12 : en attente de vos décisions.** Rien n'est envoyé ni publié.
 1. Relancer les travaux interrompus le 31/10 : audits de Debeaulieu, Lachaume
    et Désirée ; prospection des 19 autres fleuristes ; maquette et email de
    Boule de Neige. Coûteux en jetons : seulement sur votre feu vert.
