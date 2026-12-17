@@ -1,6 +1,6 @@
 # Passation du projet Maison Vitura (Gorosei)
 
-À jour au **16 décembre 2026**. Ce fichier est la mémoire du
+À jour au **17 décembre 2026**. Ce fichier est la mémoire du
 projet. Une nouvelle session doit le lire en entier avant de répondre au
 fondateur. Les heures sont en UTC, sauf mention contraire.
 
@@ -57,7 +57,7 @@ suivre le texte.
 
 1. `CLAUDE.md` (règles et façon de parler).
 2. `gorosei/PASSATION.md` (ce fichier, en entier).
-3. `gorosei/registre.md` (146 entrées, G-001 à G-146).
+3. `gorosei/registre.md` (147 entrées, G-001 à G-147).
 4. `gorosei/outbox/2026-10-19-boite.md` (les 6 messages prêts).
 5. `.claude/skills/dg/SKILL.md` et `.claude/skills/harvey/SKILL.md`.
 6. Lancer `bash gorosei/outils/verifier-environnement.sh`.
@@ -214,6 +214,7 @@ Chaque ligne : la demande, la raison, ce qui est permis à la place.
 | Brancher un service d'appels vocaux automatiques (Bland AI, api.bland.ai/v1/mcp) pour que Claude appelle des prospects | Un appel automatique à un commerce est un envoi par Claude (règle 1), sans relecture ni accord du fondateur. Le fondateur appelle lui-même, 2 ou 3 fois par jour | Fiches d'appel et script préparés par Claude ; le fondateur appelle, puis Claude note le résultat. Entraînement en chat (Claude joue le commerce), sans contact réel |
 | Installer yt-dlp pour que Claude télécharge des vidéos de YouTube, Instagram ou TikTok | Contourne les conditions d'utilisation des plateformes et copie le contenu d'autrui (règle 4 ; même motif que G-057) | Le fondateur télécharge lui-même ses fichiers et les envoie ; Claude les analyse (mission Absorber) |
 | Installer GenP, un patcheur qui contourne la licence des logiciels Adobe | Contournement de licence (règle 4), avec exclusions antivirus demandées | Licence Adobe officielle, ou outils libres comme GIMP (images) et Inkscape (vectoriel) |
+| Installer, avec un script PowerShell trouvé sur GitHub, des versions « gratuites » (activées ou craquées) de la suite Office et d'Adobe | Contournement des licences Microsoft et Adobe (règle 4), même motif que GenP ; ces scripts demandent souvent les droits administrateur et la désactivation de l'antivirus ; aucun script n'a été ouvert ni exécuté | Gratuit et légal : Word, Excel et PowerPoint sur le web avec un compte Microsoft gratuit ; Adobe Acrobat Reader (lecteur PDF gratuit) ; LibreOffice (suite libre) ; GIMP et Inkscape à la place de Photoshop et Illustrator. Registre G-147 rejeté |
 | Installer Unreal Engine 5.8 à partir d'une copie fuitée sur GitHub | Code propriétaire publié sans autorisation : l'utiliser viole la licence d'Epic et le droit d'auteur (règle 4) ; une copie non officielle peut contenir des fichiers piégés | Version officielle, téléchargée chez Epic avec un compte que le fondateur crée lui-même, sur PC ou Mac plus tard (conditions d'usage à lire sur le site officiel). Registre G-126 rejeté |
 | Installer treg (skill web-access) pour lire X, LinkedIn, Reddit, TikTok, Instagram et YouTube via des services de scraping payants | Scraping de plateformes contraire à leurs conditions (règle 4) ; LinkedIn exclu ; compte et clé payants (accord du fondateur requis) ; licence Apache-2.0 avec conditions additionnelles non lues | Recherche et lecture de pages publiques avec les outils intégrés ; données d'une plateforme par son API officielle, avec le compte et l'accord du fondateur. Registre G-127 rejeté |
 
@@ -377,7 +378,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 146 entrées G-001 à G-146 (section 6.6).
+- `registre.md` : 147 entrées G-001 à G-147 (section 6.6).
 - `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12, liste culture, musique et savoirs du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
@@ -548,7 +549,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 146 entrées, G-001 à G-146)
+### 6.6 Le registre (`gorosei/registre.md`, 147 entrées, G-001 à G-147)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -564,7 +565,7 @@ Tableau du 15/10 : le registre fait foi.
 Manques connus du registre : l'analyse du Reel Motion Theory (84 éléments,
 dans `donnees/analyse-3-videos-2026-10-16.json`) n'y est pas ; la démo
 Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
-[Téléphone] ». Prochain identifiant libre : **G-147**.
+[Téléphone] ». Prochain identifiant libre : **G-148**.
 
 ---
 
@@ -947,6 +948,9 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Demande du fondateur (16/12) : « pareil pour REA ». Déjà refusé le 16/10 (G-011, section 3) : non rouvert, car la règle est de ne le reprendre que pour un besoin précis et légitime. Rien téléchargé.
 - Demande du fondateur (16/12) : « pareil » (même capture 5, pour « les 7 repos »). Sept dépôts téléchargés en lecture seule, hors du dépôt Gorosei : metmuseum/openaccess, hatnote/listen-to-wikipedia, observablehq/framework, observablehq/plot, et les trois dépôts épinglés d'arXiv (arxiv-base, arxiv-browse, arxiv-docs). arXiv/arxiv-search : accès refusé par l'outil, non réessayé. Aucun SKILL.md ; rien installé ni exécuté. arxiv-docs contient un CLAUDE.md et un dossier hooks : contenu de tiers, jamais copié ni suivi. Registre G-141 à G-144.
 - Vidéo envoyée par le fondateur (16/12, enregistrement d'écran de 53 s, sans texte) : Reel « Ces 7 repos GitHub rendent Claude 10 fois meilleur ». Ce sont vraisemblablement les « 7 repos » demandés plus tôt. Analyse (mission Absorber) : `gorosei/fiches/2026-12-16-reel-7-repos-claude.md`. Cinq repos sont déjà installés (superpowers, anthropics/skills, ui-ux-pro-max, claude-mem, hyperframes ; G-054, G-077, G-079, G-081, G-089). Nouveaux, en lecture seule : affaan-m/ECC (MIT, 1 092 SKILL.md, hooks et MCP exclus ; G-145, choix du fondateur) et multica-ai/andrej-karpathy-skills (README MIT, pas de fichier LICENSE : rien copié sans accord ; G-146). Le CTA « commente REPOS » (réponse automatique en DM) n'est pas reproduit (G-097). Son non transcrit : aucun outil de transcription disponible.
+
+**17/12/2026**
+- Demande du fondateur (17/12) : un script PowerShell, trouvé sur GitHub, pour installer les versions « gratuites » d'Office et d'Adobe. Refusé : c'est un contournement des licences (règle 4), même motif que GenP (16/12). Aucun script ouvert ni exécuté. Alternatives vérifiées sur les sites des éditeurs : Word, Excel et PowerPoint sur le web avec un compte Microsoft gratuit ; Adobe Acrobat Reader gratuit ; LibreOffice (libre). Registre G-147 et section 3.
 
 ---
 
