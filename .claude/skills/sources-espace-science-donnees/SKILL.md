@@ -14,9 +14,9 @@ Skill écrit par Gorosei. Un site n'est pas un skill : on consulte cette référ
 3. Chiffre cité : source, année et lien. Sans source publique, il est retiré ou marqué « à vérifier » (règle 3 de CLAUDE.md).
 4. Personne reconnaissable sur une image : accord écrit pour un usage commercial.
 5. Logos et emblèmes d'organismes, dont la NASA : jamais dans une maquette, un site client ou une publicité.
-6. Pour un client : aucune reprise sans accord écrit du client et, si la licence l'exige, de l'auteur. Les visuels du client passent d'abord (règle 7 de la passation : réalisme d'abord).
+6. Pour un client : aucune reprise sans accord écrit du client et, si la licence l'exige, de l'auteur. Les visuels du client passent d'abord (règle 6 de CLAUDE.md : réalisme d'abord).
 7. On s'inspire d'un site, on ne copie ni son code ni ses visuels 3D.
-8. Publication ou envoi : jamais sans l'accord du fondateur (règles 1 et 6 de CLAUDE.md).
+8. Publication ou envoi : jamais sans l'accord du fondateur (règles 1 et 5 de CLAUDE.md).
 
 ## Les 10 sites (numéros de la liste du fondateur)
 

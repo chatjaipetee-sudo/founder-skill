@@ -10,4 +10,4 @@
 - Fichiers copiés : SKILL.md
 - Éléments non copiés (dossier du skill) : aucun fichier
 - Éléments non copiés (racine du dépôt) : .claude-plugin/, plugin.json, .openclaw/ (autre plateforme), .git
-- Note ajoutée en tête du texte : Ce skill publie du code (push, pull request) et utilise GitHub (commande gh, compte requis). Ne rien pousser ni ouvrir de pull request sans l'accord explicite du fondateur (CLAUDE.md, règle 6). Non activé tant que le compte GitHub n'est pas branché.
+- Note ajoutée en tête du texte : Ce skill publie du code (push, pull request) et utilise GitHub (commande gh, compte requis). Ne rien pousser ni ouvrir de pull request sans l'accord explicite du fondateur (CLAUDE.md, règle 5). Non activé tant que le compte GitHub n'est pas branché.

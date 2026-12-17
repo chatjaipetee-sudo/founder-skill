@@ -36,7 +36,7 @@ Le titre promet « 10 fois meilleur ». Aucun chiffre ne le démontre dans la vi
 ## Ce qui n'est pas repris
 
 - Le mécanisme « commente REPOS, reçois la liste en DM » : c'est une réponse automatique en messages privés. Même motif que G-097, rejeté.
-- Les commandes d'installation (`npx`, `/plugin install`) : rien n'est lancé. L'installation passe par le protocole de la règle 6 de CLAUDE.md.
+- Les commandes d'installation (`npx`, `/plugin install`) : rien n'est lancé. L'installation passe par le protocole de la règle 5 de CLAUDE.md.
 
 ## Limites
 

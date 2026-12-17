@@ -8,7 +8,7 @@ description: Décider si Claude peut agir dans une application tierce (Gmail, Sl
 Skill écrit par Gorosei.
 
 ## Principe
-- Connecter un compte à un service tiers demande un accord explicite, au cas par cas (règle 4 de CLAUDE.md, décision de la passation, section 3).
+- Connecter un compte à un service tiers demande un accord explicite, au cas par cas (décision de la passation, section 3).
 - Envoyer un message, publier, payer ou supprimer reste au fondateur, à la main.
 
 ## Procédure

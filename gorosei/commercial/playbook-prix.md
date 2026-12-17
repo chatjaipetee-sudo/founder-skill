@@ -61,7 +61,7 @@ Le niveau visé est **Mieux**. **Meilleur** sert aussi de repère : à côté de
    elle existe déjà.
 4. Bases du référencement local (titre, description, adresse).
 5. Mise en ligne sur le nom de domaine du fleuriste. Une série de retouches.
-6. Aucun objet 3D fabriqué en code (règle 7 de `CLAUDE.md`).
+6. Aucun objet 3D fabriqué en code (règle 6 de `CLAUDE.md`).
 
 **Mieux : Boutique animée (3 490 €)**
 

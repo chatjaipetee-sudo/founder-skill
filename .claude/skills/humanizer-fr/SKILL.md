@@ -12,7 +12,7 @@ Objectif : réécrire pour qu'un lecteur ne reconnaisse pas une rédaction autom
 - Les espaces réservés comme [Prénom] ou [Téléphone] : on les garde tels quels.
 - La ligne de désinscription, mot pour mot : « Pour ne plus recevoir de message de ma part, répondez simplement « stop ». » (règle 2 du CLAUDE.md).
 - L'identité de l'expéditeur.
-- Aucun point d'exclamation dans un message de prospection (PASSATION, règle 12).
+- Aucun point d'exclamation dans un message de prospection (PASSATION, règle 11).
 
 ## Marques à repérer et corriger
 1. Ouvertures creuses : « J'espère que ce message vous trouve bien », « Je me permets de », « En tant que passionné de ».
@@ -28,7 +28,7 @@ Objectif : réécrire pour qu'un lecteur ne reconnaisse pas une rédaction autom
 ## Méthode
 1. Lire le texte en entier et noter les marques trouvées (citation ou ligne).
 2. Réécrire phrase par phrase : phrases courtes, un verbe concret, un seul message par paragraphe.
-3. Vérifier chaque fait. Sans source publique indiquée : « à vérifier » ou retirer (règle 5 du CLAUDE.md).
+3. Vérifier chaque fait. Sans source publique indiquée : « à vérifier » ou retirer (règle 3 du CLAUDE.md).
 4. Relire à voix haute. Une phrase qu'une personne ne dirait pas est à reprendre.
 
 ## Format de réponse

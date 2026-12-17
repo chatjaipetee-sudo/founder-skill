@@ -17,7 +17,7 @@ description: >
 
 ---
 
-> **Coût (note Gorosei)** : étape payante : provisionner un service tiers (base de données, hébergement, fournisseur de modèles, etc.) crée une facturation chez ce fournisseur, dont les tarifs ne sont pas donnés ici. Aucun service n'est provisionné par l'installation. Accord explicite du fondateur avant chaque création, et aucune clé collée dans le chat (CLAUDE.md, règles 5 et 6).
+> **Coût (note Gorosei)** : étape payante : provisionner un service tiers (base de données, hébergement, fournisseur de modèles, etc.) crée une facturation chez ce fournisseur, dont les tarifs ne sont pas donnés ici. Aucun service n'est provisionné par l'installation. Accord explicite du fondateur avant chaque création, et aucune clé collée dans le chat (CLAUDE.md, règles 4 et 5).
 
 ## Choose a workflow
 

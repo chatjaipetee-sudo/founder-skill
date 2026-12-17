@@ -93,7 +93,7 @@ Audit et kit de marque (JSON) :
 ${A}
 
 Exigences :
-- Réalisme d abord (règle 7 de CLAUDE.md) : les VRAIES photos de la boutique (URLs de l audit) animées au défilement : zoom lent, parallaxe de profondeur en 2 ou 3 plans, fondus, révélations, lumière. Aucune fleur, aucun bouquet ni aucun produit fabriqué en 3D par du code : la démo Corolle a été jugée bon marché le 17/10. Un effet WebGL n est permis que pour la lumière ou le grain, jamais pour un objet.
+- Réalisme d abord (règle 6 de CLAUDE.md) : les VRAIES photos de la boutique (URLs de l audit) animées au défilement : zoom lent, parallaxe de profondeur en 2 ou 3 plans, fondus, révélations, lumière. Aucune fleur, aucun bouquet ni aucun produit fabriqué en 3D par du code : la démo Corolle a été jugée bon marché le 17/10. Un effet WebGL n est permis que pour la lumière ou le grain, jamais pour un objet.
 - Identité : couleurs et typographies de la marque, leurs phrases réelles, leurs produits signature, leurs infos pratiques réelles. Aucune invention : pas d avis client, pas de prix, pas de récompense, pas de chiffre qui ne vienne de l audit.
 - Mobile d abord (390 px), marge latérale de 16 px, aucun défilement horizontal, texte lisible, prefers-reduced-motion respecté, fluide.
 - Un seul fichier HTML. Scripts uniquement depuis cdnjs.cloudflare.com avec une version exacte (par exemple three.js r128, gsap 3.12.5) ; polices Google Fonts ; aucune autre ressource externe, sauf les photos de la boutique, toutes déclarées dans une constante en tête du script : const PHOTOS = [ ... ] (elles seront intégrées au moment de la publication privée) et utilisées seulement via cette constante.

@@ -8,7 +8,7 @@ description: Préparer en brouillon les publications de Maison Vitura pour Linke
 Skill écrit par Gorosei.
 
 ## Entrées
-Le sujet, le public visé, l'objectif, et les visuels fournis par le fondateur (photos ou vidéos du client, rendus Higgsfield). Pas de produit 3D fabriqué en code (règle 10 de la passation).
+Le sujet, le public visé, l'objectif, et les visuels fournis par le fondateur (photos ou vidéos du client, rendus Higgsfield). Pas de produit 3D fabriqué en code (règle 9 de la passation).
 
 ## Sorties
 - Trois idées courtes, chacune avec son angle.
@@ -19,7 +19,7 @@ Le sujet, le public visé, l'objectif, et les visuels fournis par le fondateur (
 ## Règles
 1. Aucun chiffre, client, avis ou résultat n'est inventé. Un fait sans source publique est marqué « à vérifier ».
 2. Aucune phrase reprise d'un créateur, aucun contenu copié d'un concurrent.
-3. Aucune publication automatique, aucune automatisation LinkedIn, Instagram ou WhatsApp (règle 4 de CLAUDE.md). Le fondateur publie lui-même.
+3. Aucune publication automatique, aucune automatisation LinkedIn, Instagram ou WhatsApp. Le fondateur publie lui-même.
 4. Les mesures (abonnés, vues) sont notées à la main par le fondateur : Claude n'accède à aucun compte.
 
 ## Coût

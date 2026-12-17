@@ -27,7 +27,7 @@ Ne jamais demander de mot de passe, d'identifiant ni de clé. Si le fondateur en
 
 - Aucun chiffre hors de l'export. Aucune prévision présentée comme certaine.
 - Aucune donnée personnelle de visiteur : Search Console n'en fournit pas, mais retirer toute adresse qui apparaîtrait.
-- Rien n'est modifié sur le site ni publié sans accord du fondateur (CLAUDE.md, règle 6).
+- Rien n'est modifié sur le site ni publié sans accord du fondateur (CLAUDE.md, règle 5).
 - Coût : gratuit. Aucune étape payante.
 
 ## Limites

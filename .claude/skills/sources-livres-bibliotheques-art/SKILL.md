@@ -15,8 +15,8 @@ Skill écrit par Gorosei. Un site n'est pas un skill : on consulte cette référ
 4. Pas de collecte en masse ni automatique (scraping) : plusieurs de ces sites l'interdisent. On consulte, on cite, on télécharge un objet à la fois, à la main.
 5. Une clé d'API ne se demande pas et ne se colle jamais dans le chat : elle se donne dans le formulaire sécurisé, et seulement avec l'accord du fondateur.
 6. Personne reconnaissable (portrait, photo d'archive) : accord écrit pour un usage commercial.
-7. Pour un client : aucune reprise sans accord écrit du client et, si la licence l'exige, de l'institution ou de l'auteur. Les visuels du client passent d'abord (règle 7 de la passation : réalisme d'abord).
-8. Publication ou envoi : jamais sans l'accord du fondateur (règles 1 et 6 de CLAUDE.md).
+7. Pour un client : aucune reprise sans accord écrit du client et, si la licence l'exige, de l'institution ou de l'auteur. Les visuels du client passent d'abord (règle 6 de CLAUDE.md : réalisme d'abord).
+8. Publication ou envoi : jamais sans l'accord du fondateur (règles 1 et 5 de CLAUDE.md).
 9. Fait ou chiffre cité : source et lien. Sans source publique, il est retiré ou marqué « à vérifier » (règle 3 de CLAUDE.md).
 
 ## Les 10 sites (numéros de la liste du fondateur)

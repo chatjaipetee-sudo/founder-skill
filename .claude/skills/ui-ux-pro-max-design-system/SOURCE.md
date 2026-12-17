@@ -8,5 +8,5 @@
 - **Coût** : gratuit (MIT, aucun prix affiché)
 - **Date** : 2026-12-15
 - **Fichiers copiés** : 25 fichiers, tous ceux du dossier source sauf ceux listés ci-dessous
-- **Éléments non copiés** : scripts/fetch-background.py (scraping Pexels, règle 4 du CLAUDE.md) ; tests
+- **Éléments non copiés** : scripts/fetch-background.py (scraping Pexels) ; tests
 - **Contrôles faits** : relecture automatique (URL, commandes, clés, caractères invisibles), frontmatter vérifié, aucun fichier du dépôt exécuté.

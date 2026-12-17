@@ -9,7 +9,7 @@
 - Date : 2026-12-15
 - Fichiers copiés : SKILL.md
 - Éléments non copiés : providers/claude/plugin/hooks/hooks.json (hooks Node du plugin : retours Stripe et aide CLI ; aucune commande manuelle nécessaire), providers/claude/plugin/.mcp.json (serveur MCP distant https://mcp.stripe.com, OAuth sur un compte Stripe : non configuré), plugin.json, skills/README.md, dossiers scripts.
-- Mise en garde : aucun compte, aucune clé et aucun connecteur Stripe ne sont configurés. Tout paiement ou toute facturation réelle relève d'un accord explicite du fondateur (PASSATION, règle 8).
+- Mise en garde : aucun compte, aucune clé et aucun connecteur Stripe ne sont configurés. Tout paiement ou toute facturation réelle relève d'un accord explicite du fondateur (PASSATION, règle 7).
 - Usage réel soumis à un compte Metronome (api.metronome.com), non configuré.
 - Modification : une note « Coût (note Gorosei) » a été insérée juste après le frontmatter de SKILL.md. Le reste du texte est inchangé.
 - Coût : payant à l'usage. Forfait Starter public : 0,8 % du volume facturé et 0,04 $ pour 1 000 événements d'ingestion ; forfait Custom sur devis. Source : https://metronome.com/pricing

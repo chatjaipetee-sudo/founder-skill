@@ -10,4 +10,4 @@
 - Fichiers copiés : SKILL.md SKILL_en.md references/capabilities.md references/maintenance.md references/sessions.md
 - Éléments non copiés (dossier du skill) : aucun fichier
 - Éléments non copiés (racine du dépôt) : outil en ligne de commande (agent_reach/ hors skill), docs/ et tests/, .git
-- Note ajoutée en tête du texte : Non activé. (1) Lire X passe par les cookies d'un compte X : interdit par nos règles (CLAUDE.md, règle 4) et par les conditions d'utilisation d'X. (2) La transcription YouTube et des podcasts demande une clé Groq ou OpenAI : OpenAI est payant à l'usage, Groq demande un compte. (3) L'outil en ligne de commande n'est pas installé. Ne rien configurer sans l'accord du fondateur.
+- Note ajoutée en tête du texte : Non activé. (1) Lire X passe par les cookies d'un compte X : interdit par les conditions d'utilisation d'X. (2) La transcription YouTube et des podcasts demande une clé Groq ou OpenAI : OpenAI est payant à l'usage, Groq demande un compte. (3) L'outil en ligne de commande n'est pas installé. Ne rien configurer sans l'accord du fondateur.

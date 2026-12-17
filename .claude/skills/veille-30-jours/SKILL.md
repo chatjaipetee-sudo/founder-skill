@@ -13,7 +13,7 @@ Version écrite par Maison Vitura, sans reprendre le texte d'un autre auteur. In
 
 1. Demander le sujet, puis la ville ou le marché si besoin. Une seule question à la fois.
 2. Chercher avec la recherche web des pages publiées dans les 30 derniers jours, en filtrant par date quand l'outil le permet.
-3. Ne pas se connecter à X, Reddit, Instagram, LinkedIn ou un autre réseau, et ne pas contourner leurs limites (CLAUDE.md, règle 4). Si une source n'est accessible qu'avec un compte, le dire et passer.
+3. Ne pas se connecter à X, Reddit, Instagram, LinkedIn ou un autre réseau, et ne pas contourner leurs limites. Si une source n'est accessible qu'avec un compte, le dire et passer.
 4. Pour chaque source retenue : date, titre, lien, et un résumé d'une phrase dans nos mots.
 5. Dégager les 3 à 5 thèmes qui reviennent, puis proposer au plus 3 idées de contenu, chacune reliée à une source.
 6. Marquer « à vérifier » tout chiffre, date ou affirmation que la page ne confirme pas.

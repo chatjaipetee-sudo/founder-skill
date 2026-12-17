@@ -62,7 +62,7 @@ l'écran de prix affiche « Prix officiel Higgsfield, offre Plus au mois · 12/1
     condition (ici : seulement en local).
 - **Style** : mascottes 3D cartoon. Ce n'est pas notre règle de réalisme pour les
   clients : rien à reprendre.
-- **Higgsfield reste la source du réalisme sur le téléphone** (règle 10 de la
+- **Higgsfield reste la source du réalisme sur le téléphone** (règle 9 de la
   passation). Gorosei ne résilie aucun abonnement et ne touche à aucun compte : le
   fondateur décide, après avoir vu sa facture.
 

@@ -8,5 +8,5 @@
 - **Coût** : gratuit (MIT, aucun prix affiché sur https://uupm.cc)
 - **Date** : 2026-12-15
 - **Fichiers copiés** : 49 fichiers, tous ceux du dossier source sauf ceux listés ci-dessous
-- **Éléments non copiés** : tests ; polices binaires (ui-styling/canvas-fonts) ; scripts/fetch-background.py non copié (scraping de pages de recherche Pexels : contraire à la règle 4 du CLAUDE.md)
+- **Éléments non copiés** : tests ; polices binaires (ui-styling/canvas-fonts) ; scripts/fetch-background.py non copié (scraping de pages de recherche Pexels : contraire à la)
 - **Contrôles faits** : relecture automatique (URL, commandes, clés, caractères invisibles), frontmatter vérifié, aucun fichier du dépôt exécuté.
