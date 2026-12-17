@@ -243,6 +243,8 @@ Chef du Gorosei. Son seul patron est le fondateur. Avant d'agir, il lit
   `gorosei/fiches/`. Outil : workflow `gorosei-analyse`, sinon ffmpeg à la
   main. Si le fondateur envoie un objectif et un contenu : Mission 2 d'abord.
 
+Organisation détaillée (agents, outils et règles par département) : `gorosei/organisation.md`.
+
 ### Les huit départements
 
 | Département | Rôle |
@@ -378,6 +380,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
 - `registre.md` : 155 entrées G-001 à G-155 (section 6.6).
+- `organisation.md` : qui fait quoi dans l'équipe (agents, outils et règles par département, doublons, décisions en attente), à jour le 17/12/2026.
 - `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12, liste culture, musique et savoirs du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
@@ -958,6 +961,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Demande du fondateur (17/12) : « Installe tout » pour le Reel « Les 5 plugins à installer dans Claude Code » (vidéo de 43 s, sans texte). Fiche : `gorosei/fiches/2026-12-17-reel-5-plugins-installer.md`. Installé : SkillSpector (skill skill-inspector, Apache-2.0, G-152). Déjà présent : Ponytail (G-003). Refusés : FreeLLMAPI (même motif qu'OmniRoute, G-154) et PlugKit (publication automatique sur les réseaux, G-155). À évaluer, non copié : Lemo Opuscar (licences réparties par fichier, documentation en CC BY-NC, G-153).
 - Demande du fondateur (17/12) : « pareil pour Open Generative AI ». Dépôt vérifié et téléchargé en lecture seule (Anil-matcha/open-higgsfield-ai, commit 21cf0fe, MIT). Application, pas un skill : rien d'installé. Accord requis (mode local : carte graphique ; mode en ligne : compte MuAPI payant). Registre G-095 mis à jour.
 - Décision du fondateur (17/12) : « non pas ici ». Pas d'installation de Open Generative AI ni de Lemo Opuscar dans cet environnement. Les dépôts restent seulement téléchargés en lecture seule, hors du dépôt Gorosei. Rien n'est exécuté ni effacé.
+- Précision du fondateur (17/12) : les outils sont donnés pour que le Gorosei s'organise avec l'équipe. Mise en place : `gorosei/organisation.md` (agents, outils, règles et décisions en attente par département, doublons), lu par le DG avant chaque répartition. Rien d'installé ni d'activé de plus.
 
 ---
 
@@ -1027,6 +1031,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - « Les 7 repos » du Reel (vidéo du 16/12) : cinq sont déjà installés. Deux décisions : (1) ECC (1 092 skills, hooks et MCP exclus) : quel sous-ensemble installer, ou rien ? (2) Karpathy (pas de fichier LICENSE) : accord pour une version écrite par nous des règles, ou rien ? Les sept dépôts de la capture 5 (Met, Hatnote, Observable, arXiv) avaient été téléchargés sur ma lecture de la capture, en lecture seule : à évaluer, sans suite.
 - Plugins « Security Guidance » et « Playwright » (image « Les 5 plugins ») : voulez-vous les installer ? Ils ajoutent des hooks (contrôle à chaque modification) et un serveur MCP (navigateur). Security Guidance envoie aussi vos fichiers modifiés à un service de modèle pour analyse. Dites-moi oui ou non, et si vous voulez l'un sans l'autre.
 - Open Generative AI et Lemo Opuscar : décision du fondateur (17/12), « non pas ici ». Pas d'installation dans cet environnement ; les dépôts restent seulement téléchargés en lecture seule. Rien à faire sauf nouvelle demande.
+- Premier objectif confié à l'équipe organisée : lequel lancer ? (par exemple une démo pour une concession auto, ou une liste de prospects).
 - Voice Studio est sous AGPL-3.0, hors de votre liste : voulez-vous que je copie son skill ? Il ne sert que si VoiceStudio tourne sur un ordinateur. OpenSEO : voulez-vous brancher son serveur MCP (clé DataForSEO ou compte openseo.so) ?
 - Reel du 16/12 : le prix réel de votre forfait Higgsfield (facture). L'appli du Reel est très probablement Open Generative AI (G-095).
 - Votre prénom, pour le script d'appel et le téléphone (« je suis [prénom],

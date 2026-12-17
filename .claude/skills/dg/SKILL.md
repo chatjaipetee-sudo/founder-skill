@@ -80,6 +80,8 @@ Valeurs par défaut de l'agence, à utiliser si le fondateur ne dit rien :
 
 ## Étape 2 : répartir entre les départements
 
+Avant de répartir, lis `gorosei/organisation.md` : il dit quel agent et quel outil prennent quelle tâche dans chaque département, et ce qui attend l'accord du fondateur.
+
 Découpe l'objectif en tâches concrètes et attribue chacune à UN département.
 N'active que les départements utiles : une petite demande peut n'en toucher
 qu'un seul.

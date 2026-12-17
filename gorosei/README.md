@@ -42,6 +42,7 @@ parallèle.
   sa priorité, son statut et l'action proposée.
 - `gorosei/fiches/` : une fiche par contenu analysé (ce qu'on y voit, tout ce
   qui a été extrait, ce qui a été vérifié).
+- `gorosei/organisation.md` : qui fait quoi dans l'équipe (agents, outils et règles par département, doublons, décisions en attente).
 - `.claude/workflows/gorosei-analyse.js` : la chaîne d'analyse automatique.
 
 ## Les statuts du registre
