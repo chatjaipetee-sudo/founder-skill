@@ -57,7 +57,7 @@ suivre le texte.
 
 1. `CLAUDE.md` (règles et façon de parler).
 2. `gorosei/PASSATION.md` (ce fichier, en entier).
-3. `gorosei/registre.md` (147 entrées, G-001 à G-147).
+3. `gorosei/registre.md` (151 entrées, G-001 à G-151).
 4. `gorosei/outbox/2026-10-19-boite.md` (les 6 messages prêts).
 5. `.claude/skills/dg/SKILL.md` et `.claude/skills/harvey/SKILL.md`.
 6. Lancer `bash gorosei/outils/verifier-environnement.sh`.
@@ -306,7 +306,7 @@ sans `.md`). Index : `.claude/agency-catalog/INDEX.md` (18 divisions).
 
 Un agent de The Agency reste soumis aux règles du Gorosei.
 
-### L'Arsenal (526 dossiers dans `.claude/skills/` au 16/12/2026)
+### L'Arsenal (528 dossiers dans `.claude/skills/` au 17/12/2026)
 
 - 4 créées pour le Gorosei : `dg`, `harvey`, `seo-expert`, `replication`.
 - 6 PonyTail : `ponytail`, `ponytail-review`, `ponytail-audit`,
@@ -359,7 +359,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 **`.claude/` (l'outillage)**
 
-- `skills/` : 526 dossiers (section 4).
+- `skills/` : 528 dossiers (section 4).
 - `agents/` : 267 agents The Agency.
 - `agency-catalog/` : `INDEX.md`, `divisions.json`, `LICENSE`. L'en-tête de
   `INDEX.md` est périmé (il parle encore de 282 agents en réserve).
@@ -375,7 +375,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 147 entrées G-001 à G-147 (section 6.6).
+- `registre.md` : 151 entrées G-001 à G-151 (section 6.6).
 - `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12, liste culture, musique et savoirs du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
@@ -546,7 +546,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 147 entrées, G-001 à G-147)
+### 6.6 Le registre (`gorosei/registre.md`, 151 entrées, G-001 à G-151)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -562,7 +562,7 @@ Tableau du 15/10 : le registre fait foi.
 Manques connus du registre : l'analyse du Reel Motion Theory (84 éléments,
 dans `donnees/analyse-3-videos-2026-10-16.json`) n'y est pas ; la démo
 Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
-[Téléphone] ». Prochain identifiant libre : **G-148**.
+[Téléphone] ». Prochain identifiant libre : **G-152**.
 
 ---
 
@@ -952,6 +952,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Confirmation écrite du fondateur (17/12) : « je confirme la suppression de la règle 4 ». Règle 4 supprimée de `CLAUDE.md` et de la section 3. Les règles suivantes sont renumérotées (la 5 devient la 4, etc.). Les références des skills, des fiches, du registre et de la section 3 sont mises à jour ; les anciennes entrées du journal gardent leur numérotation d'origine. Les refus déjà pris restent refusés (règle 7 de `CLAUDE.md`). Refuser de contourner une licence ne dépend pas de ce texte : cela tient à la loi et aux conditions des éditeurs.
 - Demande urgente du fondateur (17/12) : un script PowerShell pour installer Office et Adobe gratuitement. Toujours refusé. Alternatives : Word, Excel et PowerPoint sur le web (compte Microsoft gratuit) ; LibreOffice et Acrobat Reader installés par winget, avec les identifiants officiels vérifiés (TheDocumentFoundation.LibreOffice, Adobe.Acrobat.Reader.64-bit).
 - 17/12 (fin) : correction d'une phrase cassée laissée par la suppression de la règle 4 (note `ui-ux-pro-max`, commit `dc3f1b5`). Aucun changement de règle. Tests : 29 OK. Pour la reprise, rien de nouveau : la règle 4 reste supprimée, et les règles 4 à 8 sont celles de `CLAUDE.md`.
+- Demande du fondateur (17/12) : « Je veux ces plugins » (image « Les 5 plugins »). Installés, sans hook ni serveur MCP : Claude Code Setup (skill claude-automation-recommender) et Frontend Design (skill frontend-design), tous deux Apache-2.0, dépôt officiel anthropics/claude-plugins-official, commit 03ee161. Superpowers : déjà installé (G-077, skills). Non installés, votre accord requis : Security Guidance (hooks Python ; envoi des diffs à un service de modèle) et Playwright (serveur MCP). Registre G-148 à G-151.
 
 ---
 
@@ -1019,6 +1020,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - TS forge : le lien GitHub exact (propriétaire et nom du dépôt). Aucun dépôt ne porte ce nom exactement.
 - mdm et replica : le lien GitHub exact de chacun (propriétaire et nom du dépôt). Pour mdm, dites aussi à quoi il doit servir : un MDM administre des appareils, hors du métier de l'agence.
 - « Les 7 repos » du Reel (vidéo du 16/12) : cinq sont déjà installés. Deux décisions : (1) ECC (1 092 skills, hooks et MCP exclus) : quel sous-ensemble installer, ou rien ? (2) Karpathy (pas de fichier LICENSE) : accord pour une version écrite par nous des règles, ou rien ? Les sept dépôts de la capture 5 (Met, Hatnote, Observable, arXiv) avaient été téléchargés sur ma lecture de la capture, en lecture seule : à évaluer, sans suite.
+- Plugins « Security Guidance » et « Playwright » (image « Les 5 plugins ») : voulez-vous les installer ? Ils ajoutent des hooks (contrôle à chaque modification) et un serveur MCP (navigateur). Security Guidance envoie aussi vos fichiers modifiés à un service de modèle pour analyse. Dites-moi oui ou non, et si vous voulez l'un sans l'autre.
 - Voice Studio est sous AGPL-3.0, hors de votre liste : voulez-vous que je copie son skill ? Il ne sert que si VoiceStudio tourne sur un ordinateur. OpenSEO : voulez-vous brancher son serveur MCP (clé DataForSEO ou compte openseo.so) ?
 - Reel du 16/12 : le prix réel de votre forfait Higgsfield (facture). L'appli du Reel est très probablement Open Generative AI (G-095).
 - Votre prénom, pour le script d'appel et le téléphone (« je suis [prénom],
