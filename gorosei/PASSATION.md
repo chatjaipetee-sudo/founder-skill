@@ -57,7 +57,7 @@ suivre le texte.
 
 1. `CLAUDE.md` (règles et façon de parler).
 2. `gorosei/PASSATION.md` (ce fichier, en entier).
-3. `gorosei/registre.md` (151 entrées, G-001 à G-151).
+3. `gorosei/registre.md` (155 entrées, G-001 à G-155).
 4. `gorosei/outbox/2026-10-19-boite.md` (les 6 messages prêts).
 5. `.claude/skills/dg/SKILL.md` et `.claude/skills/harvey/SKILL.md`.
 6. Lancer `bash gorosei/outils/verifier-environnement.sh`.
@@ -212,6 +212,8 @@ Chaque ligne : la demande, la raison, ce qui est permis à la place.
 | Installer yt-dlp pour que Claude télécharge des vidéos de YouTube, Instagram ou TikTok | Contourne les conditions d'utilisation des plateformes et copie le contenu d'autrui (même motif que G-057) | Le fondateur télécharge lui-même ses fichiers et les envoie ; Claude les analyse (mission Absorber) |
 | Installer GenP, un patcheur qui contourne la licence des logiciels Adobe | Contournement de licence, avec exclusions antivirus demandées | Licence Adobe officielle, ou outils libres comme GIMP (images) et Inkscape (vectoriel) |
 | Installer, avec un script PowerShell trouvé sur GitHub, des versions « gratuites » (activées ou craquées) de la suite Office et d'Adobe | Contournement des licences Microsoft et Adobe, même motif que GenP ; ces scripts demandent souvent les droits administrateur et la désactivation de l'antivirus ; aucun script n'a été ouvert ni exécuté | Gratuit et légal : Word, Excel et PowerPoint sur le web avec un compte Microsoft gratuit ; Adobe Acrobat Reader (lecteur PDF gratuit) ; LibreOffice (suite libre) ; GIMP et Inkscape à la place de Photoshop et Illustrator. Registre G-147 rejeté |
+| Installer FreeLLMAPI (relais vers 34 fournisseurs d'IA gratuits, avec bascule automatique entre eux) | Même motif qu'OmniRoute : bascule vers d'autres IA quand la limite tombe, donc contournement des limites d'usage | Économiser des jetons avec /ponytail (déjà installé) et des réponses courtes ; attendre le renouvellement du forfait ; un abonnement supérieur. Registre G-154 rejeté |
+| Installer PlugKit (publication et réponses automatiques sur les réseaux sociaux) | Publier et répondre sans relecture humaine est un envoi par Claude (règle 1) ; demande des comptes et des clés | Vous publiez et répondez vous-même ; Claude rédige les textes en brouillon. Registre G-155 rejeté |
 | Installer Unreal Engine 5.8 à partir d'une copie fuitée sur GitHub | Code propriétaire publié sans autorisation : l'utiliser viole la licence d'Epic et le droit d'auteur ; une copie non officielle peut contenir des fichiers piégés | Version officielle, téléchargée chez Epic avec un compte que le fondateur crée lui-même, sur PC ou Mac plus tard (conditions d'usage à lire sur le site officiel). Registre G-126 rejeté |
 | Installer treg (skill web-access) pour lire X, LinkedIn, Reddit, TikTok, Instagram et YouTube via des services de scraping payants | Scraping de plateformes contraire à leurs conditions ; LinkedIn exclu ; compte et clé payants (accord du fondateur requis) ; licence Apache-2.0 avec conditions additionnelles non lues | Recherche et lecture de pages publiques avec les outils intégrés ; données d'une plateforme par son API officielle, avec le compte et l'accord du fondateur. Registre G-127 rejeté |
 
@@ -306,7 +308,7 @@ sans `.md`). Index : `.claude/agency-catalog/INDEX.md` (18 divisions).
 
 Un agent de The Agency reste soumis aux règles du Gorosei.
 
-### L'Arsenal (528 dossiers dans `.claude/skills/` au 17/12/2026)
+### L'Arsenal (529 dossiers dans `.claude/skills/` au 17/12/2026)
 
 - 4 créées pour le Gorosei : `dg`, `harvey`, `seo-expert`, `replication`.
 - 6 PonyTail : `ponytail`, `ponytail-review`, `ponytail-audit`,
@@ -359,7 +361,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 **`.claude/` (l'outillage)**
 
-- `skills/` : 528 dossiers (section 4).
+- `skills/` : 529 dossiers (section 4).
 - `agents/` : 267 agents The Agency.
 - `agency-catalog/` : `INDEX.md`, `divisions.json`, `LICENSE`. L'en-tête de
   `INDEX.md` est périmé (il parle encore de 282 agents en réserve).
@@ -375,7 +377,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 151 entrées G-001 à G-151 (section 6.6).
+- `registre.md` : 155 entrées G-001 à G-155 (section 6.6).
 - `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12, liste culture, musique et savoirs du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
@@ -546,7 +548,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 151 entrées, G-001 à G-151)
+### 6.6 Le registre (`gorosei/registre.md`, 155 entrées, G-001 à G-155)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -562,7 +564,7 @@ Tableau du 15/10 : le registre fait foi.
 Manques connus du registre : l'analyse du Reel Motion Theory (84 éléments,
 dans `donnees/analyse-3-videos-2026-10-16.json`) n'y est pas ; la démo
 Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
-[Téléphone] ». Prochain identifiant libre : **G-152**.
+[Téléphone] ». Prochain identifiant libre : **G-156**.
 
 ---
 
@@ -953,6 +955,8 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Demande urgente du fondateur (17/12) : un script PowerShell pour installer Office et Adobe gratuitement. Toujours refusé. Alternatives : Word, Excel et PowerPoint sur le web (compte Microsoft gratuit) ; LibreOffice et Acrobat Reader installés par winget, avec les identifiants officiels vérifiés (TheDocumentFoundation.LibreOffice, Adobe.Acrobat.Reader.64-bit).
 - 17/12 (fin) : correction d'une phrase cassée laissée par la suppression de la règle 4 (note `ui-ux-pro-max`, commit `dc3f1b5`). Aucun changement de règle. Tests : 29 OK. Pour la reprise, rien de nouveau : la règle 4 reste supprimée, et les règles 4 à 8 sont celles de `CLAUDE.md`.
 - Demande du fondateur (17/12) : « Je veux ces plugins » (image « Les 5 plugins »). Installés, sans hook ni serveur MCP : Claude Code Setup (skill claude-automation-recommender) et Frontend Design (skill frontend-design), tous deux Apache-2.0, dépôt officiel anthropics/claude-plugins-official, commit 03ee161. Superpowers : déjà installé (G-077, skills). Non installés, votre accord requis : Security Guidance (hooks Python ; envoi des diffs à un service de modèle) et Playwright (serveur MCP). Registre G-148 à G-151.
+- Demande du fondateur (17/12) : « Installe tout » pour le Reel « Les 5 plugins à installer dans Claude Code » (vidéo de 43 s, sans texte). Fiche : `gorosei/fiches/2026-12-17-reel-5-plugins-installer.md`. Installé : SkillSpector (skill skill-inspector, Apache-2.0, G-152). Déjà présent : Ponytail (G-003). Refusés : FreeLLMAPI (même motif qu'OmniRoute, G-154) et PlugKit (publication automatique sur les réseaux, G-155). À évaluer, non copié : Lemo Opuscar (licences réparties par fichier, documentation en CC BY-NC, G-153).
+- Demande du fondateur (17/12) : « pareil pour Open Generative AI ». Dépôt vérifié et téléchargé en lecture seule (Anil-matcha/open-higgsfield-ai, commit 21cf0fe, MIT). Application, pas un skill : rien d'installé. Accord requis (mode local : carte graphique ; mode en ligne : compte MuAPI payant). Registre G-095 mis à jour.
 
 ---
 
@@ -1021,6 +1025,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - mdm et replica : le lien GitHub exact de chacun (propriétaire et nom du dépôt). Pour mdm, dites aussi à quoi il doit servir : un MDM administre des appareils, hors du métier de l'agence.
 - « Les 7 repos » du Reel (vidéo du 16/12) : cinq sont déjà installés. Deux décisions : (1) ECC (1 092 skills, hooks et MCP exclus) : quel sous-ensemble installer, ou rien ? (2) Karpathy (pas de fichier LICENSE) : accord pour une version écrite par nous des règles, ou rien ? Les sept dépôts de la capture 5 (Met, Hatnote, Observable, arXiv) avaient été téléchargés sur ma lecture de la capture, en lecture seule : à évaluer, sans suite.
 - Plugins « Security Guidance » et « Playwright » (image « Les 5 plugins ») : voulez-vous les installer ? Ils ajoutent des hooks (contrôle à chaque modification) et un serveur MCP (navigateur). Security Guidance envoie aussi vos fichiers modifiés à un service de modèle pour analyse. Dites-moi oui ou non, et si vous voulez l'un sans l'autre.
+- Open Generative AI : installation locale (ordinateur avec carte graphique) ou seulement le dépôt téléchargé ? Même question pour Lemo Opuscar (documentation en CC BY-NC, usage non commercial).
 - Voice Studio est sous AGPL-3.0, hors de votre liste : voulez-vous que je copie son skill ? Il ne sert que si VoiceStudio tourne sur un ordinateur. OpenSEO : voulez-vous brancher son serveur MCP (clé DataForSEO ou compte openseo.so) ?
 - Reel du 16/12 : le prix réel de votre forfait Higgsfield (facture). L'appli du Reel est très probablement Open Generative AI (G-095).
 - Votre prénom, pour le script d'appel et le téléphone (« je suis [prénom],
