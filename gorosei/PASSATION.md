@@ -610,6 +610,22 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   des commandes ; cause non certaine). Une session lancée directement sur
   cette machine reste possible. Nature de la machine (PC à lui ou serveur loué)
   : à confirmer.
+- **Serveur dédié du fondateur (18/12, soir)** : son ancien PC portable (16 Go de
+  mémoire, SSD avec environ 111 Go libres pour Debian) est passé en double
+  démarrage, avec Windows gardé à côté et Debian 13 « trixie » en ligne de
+  commande, sans bureau. Nom de machine « cloud », compte « pilote ». Installé
+  par le fondateur avec l'aide de ChatGPT (conversation partagée, lue en
+  lecture seule). Fait : Debian, `apt update`, `ntfs-3g`. Prévu : Claude Code
+  par la commande officielle (`curl -fsSL https://claude.ai/install.sh | bash`),
+  connexion à son abonnement Max (code tapé sur le PC, jamais dans la
+  conversation), puis `claude remote-control` pour le piloter depuis
+  l'application Claude de l'iPhone (onglet Code). Le Gorosei s'y récupère par
+  `git clone` du dépôt public, puis la branche de travail, puis la skill
+  `replication` (partie B). Le fondateur ne veut plus que l'équipe accède au
+  dossier Windows « Althunt E » (18/12) : ne pas le demander. Les scripts de
+  ChatGPT (`agent24.sh`, tableau de bord « Vigie », Tailscale) ne sont pas
+  relus par l'équipe : ne pas les lancer avant relecture. Rappel : les
+  limites d'usage de l'abonnement Max s'appliquent aussi au serveur.
 - **Ce qui disparaît** avec le conteneur : `~/.claude/skills/` (copies),
   `/root/.claude/uploads/` (les vidéos envoyées), le scratchpad, `/tmp`, la
   conversation brute (volontairement non archivée dans le dépôt public, pour
@@ -986,6 +1002,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Skill officiel `colab-operator` installé, non connecté (Google, Apache-2.0, commit 8ba63ff), avec garde-fous et lancement à la commande seulement. Registre G-157 à G-162. Générateur `gorosei/outils/generer-organisation.py`.
 - Demande du fondateur (18/12) : utiliser « l'offre des 96 Go de RAM » de Colab ou un serveur ou une VM gratuite. Réponse : la session tourne déjà sur une machine en ligne (4 processeurs, 15 Go) ; le raisonnement de Claude se fait chez Anthropic, plus de mémoire ne le rend pas plus fort ; Colab interdit d'y faire tourner un service. Aucune offre gratuite de 96 Go trouvée. Première vérification : la plus grosse machine gratuite permanente lue est celle d'Oracle (2 processeurs Arm, 12 Go, carte bancaire demandée, régions Paris et Marseille) ; 5 agents sur 6 coupés par la limite d'usage, relancés à 21:47 UTC.
 - Le fondateur : « on va redéfinir tes missions entre temps et le cap », puis « j'ai configuré à ta place ton serveur ». Constat : machine Windows « DESKTOP-1TRIM0G » reliée par Remote Control (dossier « Althunt E »), pas encore utilisable depuis une session cloud (section 7).
+- Le fondateur a installé Debian 13 sur son ancien PC (serveur dédié « cloud ») et demande que tout ce que sait l'équipe y soit ramené, sans accès au dossier Windows « Althunt E ». Méthode retenue : le dépôt GitHub contient toute la mémoire ; le serveur le clone, puis une session Claude Code y reprend avec la skill `replication`.
 
 ---
 

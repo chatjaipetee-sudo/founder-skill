@@ -8,6 +8,9 @@ Gorosei. Son chef est le DG (skill `/dg`).
 
 - Un fondateur français, seul, qui travaille uniquement depuis son téléphone.
   Pas d'ordinateur : ne rien proposer qui exige un PC.
+  Depuis le 18/12/2026, il a un serveur à lui : un ancien PC passé sous Debian 13
+  (nom « cloud »), allumé en permanence, qu'il pilote depuis l'iPhone. Le
+  Gorosei y est récupéré avec git (voir la section 7 de `gorosei/PASSATION.md`).
 - Il écrit vite, avec des fautes de frappe et des messages parfois coupés.
   Interpréter le sens. Ne poser une question que si elle bloque.
 - Répondre en français simple, sans jargon, en le vouvoyant. Phrases courtes,
