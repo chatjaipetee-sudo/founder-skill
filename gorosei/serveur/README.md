@@ -26,6 +26,10 @@ Si la première ligne échoue, taper `lsblk` : la clé est la ligne de sa taille
 
 Ensuite : `cd founder-skill`, puis `claude` pour connecter le compte. Le code de connexion se tape sur le serveur, jamais dans une conversation.
 
+## La Vigie de l'équipe : en réserve
+
+Le fondateur a choisi son kit MonCloud247 (`MISSION-MONCLOUD247.md`). `interface.sh`, `tailscale.sh` et `vigie/` restent en réserve, non corrigés après relecture (`RELECTURE-VIGIE.md`) : ne pas les installer en l'état.
+
 ## À venir (sur accord du fondateur)
 
 Le kit du schéma du 18/12 : orchestrateur, surveillance, tâches programmées, tableau de bord privé par Tailscale, alertes vers l'iPhone, démarrage automatique de `claude remote-control`. La surveillance prévient le fondateur ; elle n'appelle pas Claude toute seule (conditions d'Anthropic).
