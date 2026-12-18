@@ -1,6 +1,6 @@
 # Organisation de l'équipe Gorosei : qui fait quoi
 
-Mis à jour le 17/12/2026 à partir de `gorosei/registre.md` (155 lignes). Ce fichier dit, pour chaque département, quels agents et quels outils travaillent, ce qui attend l'accord du fondateur, et les règles. Le DG le lit avant chaque répartition (`.claude/skills/dg/SKILL.md`, étape 2).
+Mis à jour le 18/12/2026 à partir de `gorosei/registre.md` (156 lignes). Ce fichier dit, pour chaque département, quels agents et quels outils travaillent, ce qui attend l'accord du fondateur, et les règles. Le DG le lit avant chaque répartition (`.claude/skills/dg/SKILL.md`, étape 2).
 
 ## Règles communes
 
@@ -51,7 +51,7 @@ Un doublon est signalé dans le registre. On garde un seul outil par besoin.
 
 - rien
 
-### Commercial (installés 7, à évaluer ou en attente 1, rejetés 2)
+### Commercial (installés 8, à évaluer ou en attente 1, rejetés 2)
 
 - **Responsable** : Harvey (pilotage, brouillons seulement, `gorosei/harvey/`) ; agents `sales-outbound-strategist`, `sales-offer-lead-gen-strategist`, `marketing-email-strategist`
 - **Appui** : signature « L'équipe de Maison Vitura » ; chaque message passe la porte `gorosei/harvey/harvey/gate.py`
@@ -66,6 +66,7 @@ Un doublon est signalé dans le registre. On garde un seul outil par besoin.
 - G-043 Hormozi Audit (installé (équivalent écrit par nous))
 - G-044 Wondel Skills (installé)
 - G-045 Twenty (installé (équivalent écrit par nous))
+- G-156 WhatsApp AgentKit (installé (non connecté))
 
 **À évaluer, en attente ou recommandé**
 

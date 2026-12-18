@@ -1,6 +1,6 @@
 # Passation du projet Maison Vitura (Gorosei)
 
-À jour au **17 décembre 2026**. Ce fichier est la mémoire du
+À jour au **18 décembre 2026**. Ce fichier est la mémoire du
 projet. Une nouvelle session doit le lire en entier avant de répondre au
 fondateur. Les heures sont en UTC, sauf mention contraire.
 
@@ -57,7 +57,7 @@ suivre le texte.
 
 1. `CLAUDE.md` (règles et façon de parler).
 2. `gorosei/PASSATION.md` (ce fichier, en entier).
-3. `gorosei/registre.md` (155 entrées, G-001 à G-155).
+3. `gorosei/registre.md` (156 entrées, G-001 à G-156).
 4. `gorosei/outbox/2026-10-19-boite.md` (les 6 messages prêts).
 5. `.claude/skills/dg/SKILL.md` et `.claude/skills/harvey/SKILL.md`.
 6. Lancer `bash gorosei/outils/verifier-environnement.sh`.
@@ -216,6 +216,7 @@ Chaque ligne : la demande, la raison, ce qui est permis à la place.
 | Installer PlugKit (publication et réponses automatiques sur les réseaux sociaux) | Publier et répondre sans relecture humaine est un envoi par Claude (règle 1) ; demande des comptes et des clés | Vous publiez et répondez vous-même ; Claude rédige les textes en brouillon. Registre G-155 rejeté |
 | Installer Unreal Engine 5.8 à partir d'une copie fuitée sur GitHub | Code propriétaire publié sans autorisation : l'utiliser viole la licence d'Epic et le droit d'auteur ; une copie non officielle peut contenir des fichiers piégés | Version officielle, téléchargée chez Epic avec un compte que le fondateur crée lui-même, sur PC ou Mac plus tard (conditions d'usage à lire sur le site officiel). Registre G-126 rejeté |
 | Installer treg (skill web-access) pour lire X, LinkedIn, Reddit, TikTok, Instagram et YouTube via des services de scraping payants | Scraping de plateformes contraire à leurs conditions ; LinkedIn exclu ; compte et clé payants (accord du fondateur requis) ; licence Apache-2.0 avec conditions additionnelles non lues | Recherche et lecture de pages publiques avec les outils intégrés ; données d'une plateforme par son API officielle, avec le compte et l'accord du fondateur. Registre G-127 rejeté |
+| Faire écrire un agent WhatsApp en premier à des prospects, ou envoyer en masse (rappel des refus du 21/10 et du 31/10 ; le fondateur a confirmé le 18/12 qu'il ne le cherche plus) | WhatsApp exige l'accord préalable de la personne, et un modèle de message approuvé hors de la fenêtre de 24 heures ; un message non relu part au nom du fondateur | Agent qui répond seulement aux personnes qui écrivent en premier : kit AgentKit installé le 18/12, non connecté (G-156). Mise en ligne sur accord écrit du fondateur dans `CLAUDE.md` |
 
 Décision du fondateur, à respecter : les **267 agents** de The Agency sont
 tous actifs (« Minimum x 250 »), malgré le coût en jetons signalé une fois. Un
@@ -310,7 +311,7 @@ sans `.md`). Index : `.claude/agency-catalog/INDEX.md` (18 divisions).
 
 Un agent de The Agency reste soumis aux règles du Gorosei.
 
-### L'Arsenal (529 dossiers dans `.claude/skills/` au 17/12/2026)
+### L'Arsenal (530 dossiers dans `.claude/skills/` au 18/12/2026)
 
 - 4 créées pour le Gorosei : `dg`, `harvey`, `seo-expert`, `replication`.
 - 6 PonyTail : `ponytail`, `ponytail-review`, `ponytail-audit`,
@@ -363,7 +364,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 **`.claude/` (l'outillage)**
 
-- `skills/` : 529 dossiers (section 4).
+- `skills/` : 530 dossiers (section 4).
 - `agents/` : 267 agents The Agency.
 - `agency-catalog/` : `INDEX.md`, `divisions.json`, `LICENSE`. L'en-tête de
   `INDEX.md` est périmé (il parle encore de 282 agents en réserve).
@@ -379,8 +380,8 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 155 entrées G-001 à G-155 (section 6.6).
-- `organisation.md` : qui fait quoi dans l'équipe (agents, outils et règles par département, doublons, décisions en attente), à jour le 17/12/2026.
+- `registre.md` : 156 entrées G-001 à G-156 (section 6.6).
+- `organisation.md` : qui fait quoi dans l'équipe (agents, outils et règles par département, doublons, décisions en attente), à jour le 18/12/2026.
 - `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12, liste culture, musique et savoirs du 16/12).
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
@@ -551,7 +552,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 155 entrées, G-001 à G-155)
+### 6.6 Le registre (`gorosei/registre.md`, 156 entrées, G-001 à G-156)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -567,7 +568,7 @@ Tableau du 15/10 : le registre fait foi.
 Manques connus du registre : l'analyse du Reel Motion Theory (84 éléments,
 dans `donnees/analyse-3-videos-2026-10-16.json`) n'y est pas ; la démo
 Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
-[Téléphone] ». Prochain identifiant libre : **G-156**.
+[Téléphone] ». Prochain identifiant libre : **G-157**.
 
 ---
 
@@ -964,6 +965,12 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Précision du fondateur (17/12) : les outils sont donnés pour que le Gorosei s'organise avec l'équipe. Mise en place : `gorosei/organisation.md` (agents, outils, règles et décisions en attente par département, doublons), lu par le DG avant chaque répartition. Rien d'installé ni d'activé de plus.
 - Consigne du fondateur (17/12) : au besoin, utiliser à portée de main les outils déjà répartis dans l'équipe (`gorosei/organisation.md`). Les outils « non connectés » attendent la connexion du fondateur ; les « à évaluer » ne servent pas sans décision.
 
+**18/12/2026**
+- Nouvelle machine : le conteneur a été remplacé. Le dépôt est intact, car tout était poussé. Les dépôts téléchargés en lecture seule hors du dépôt Gorosei (treg, Met, Hatnote, Observable, arXiv, ECC, Karpathy, plugins officiels, SkillSpector, Lemo Opuscar, Open Generative AI) et le dossier temporaire ont disparu : à retélécharger au besoin.
+- Résumé de l'organisation et des 15 rejetés donné au fondateur (lecture seule, rien modifié).
+- Demande du fondateur (18/12) : installer le kit WhatsApp AgentKit (capture du dépôt Hainrixz/whatsapp-agentkit). Il précise qu'il ne cherche plus à envoyer des messages en masse, et qu'il a fait des essais de son côté. Fait : kit lu en lecture seule (commit 77530bd, MIT), puis installé comme skill `whatsapp-agentkit`, non connecté. L'agent du kit répond seulement aux personnes qui écrivent en premier. Contrôle de sécurité à la main (méthode `skill-inspector`, scanner non installé) : verdict CAUTION. Non copiés : les réglages du kit (pré-autorisation de commandes) et ses scripts. Filigrane invisible de l'auteur dans NOTICE : décodé, c'est l'identifiant visible. Garde-fous écrits dans le skill : aucun message à l'initiative de l'agent, aucune clé dans le chat, rien lancé sans accord, aucune commande git du kit dans ce dépôt. Rien n'est lancé ni mis en ligne. Registre G-156.
+- Reste à décider avant une mise en ligne : l'accord écrit du fondateur (exception à la règle 1, à écrire dans `CLAUDE.md`), ses comptes (clé API Anthropic payante à l'usage, Zernio ou Meta, hébergeur) et le commerce servi par l'agent.
+
 ---
 
 ## 9. Travail en cours et prochaines étapes
@@ -1031,7 +1038,8 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - mdm et replica : le lien GitHub exact de chacun (propriétaire et nom du dépôt). Pour mdm, dites aussi à quoi il doit servir : un MDM administre des appareils, hors du métier de l'agence.
 - « Les 7 repos » du Reel (vidéo du 16/12) : cinq sont déjà installés. Deux décisions : (1) ECC (1 092 skills, hooks et MCP exclus) : quel sous-ensemble installer, ou rien ? (2) Karpathy (pas de fichier LICENSE) : accord pour une version écrite par nous des règles, ou rien ? Les sept dépôts de la capture 5 (Met, Hatnote, Observable, arXiv) avaient été téléchargés sur ma lecture de la capture, en lecture seule : à évaluer, sans suite.
 - Plugins « Security Guidance » et « Playwright » (image « Les 5 plugins ») : voulez-vous les installer ? Ils ajoutent des hooks (contrôle à chaque modification) et un serveur MCP (navigateur). Security Guidance envoie aussi vos fichiers modifiés à un service de modèle pour analyse. Dites-moi oui ou non, et si vous voulez l'un sans l'autre.
-- Open Generative AI et Lemo Opuscar : décision du fondateur (17/12), « non pas ici ». Pas d'installation dans cet environnement ; les dépôts restent seulement téléchargés en lecture seule. Rien à faire sauf nouvelle demande.
+- Agent WhatsApp (G-156, installé le 18/12, non connecté) : pour une mise en ligne, il faut votre accord écrit (exception à la règle 1), puis vos comptes : clé API Anthropic (payante à l'usage), Zernio ou Meta, hébergeur. Pour quel commerce l'agent doit-il répondre ?
+- Open Generative AI et Lemo Opuscar : décision du fondateur (17/12), « non pas ici ». Pas d'installation dans cet environnement. Les téléchargements en lecture seule ont disparu avec le changement de machine du 18/12 : à refaire seulement sur nouvelle demande.
 - Premier objectif confié à l'équipe organisée : lequel lancer ? (par exemple une démo pour une concession auto, ou une liste de prospects).
 - Voice Studio est sous AGPL-3.0, hors de votre liste : voulez-vous que je copie son skill ? Il ne sert que si VoiceStudio tourne sur un ordinateur. OpenSEO : voulez-vous brancher son serveur MCP (clé DataForSEO ou compte openseo.so) ?
 - Reel du 16/12 : le prix réel de votre forfait Higgsfield (facture). L'appli du Reel est très probablement Open Generative AI (G-095).
