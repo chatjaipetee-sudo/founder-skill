@@ -14,7 +14,7 @@ Demande du fondateur : « on se concentre sur Google Colab ». Lecture retenue :
 - Cinq formules : Colab gratuit, achat à l'usage, Colab Pro, Colab Pro+, Colab Enterprise (produit Google Cloud, à part).
 - Prix lus aux États-Unis : Pro 9,99 $ par mois (100 unités de calcul), Pro+ 49,99 $ par mois (600 unités), à l'usage 9,99 $ les 100 unités ou 49,99 $ les 500.
 - Les unités expirent après 90 jours. Elles ne sont ni remboursables ni transférables. Pro+ n'est pas remboursé au prorata.
-- Le coût d'une heure de carte graphique en unités n'est publié nulle part. Il se lit dans le panneau des ressources, une fois connecté.
+- Le coût d'une heure de carte graphique en unités n'est publié nulle part. D'après le code de la page (pas encore vu à l'écran), il s'affiche dans le panneau des ressources, seulement pour un compte payant.
 - France : elle est dans la liste des pays où les formules payantes sont vendues. Mais le code de la page range la France dans une liste où l'achat direct peut être fermé, au profit des forfaits Google AI. À vérifier en ouvrant la page depuis la France.
 - Forfaits Google AI (page française) : ils incluent des unités Colab, de 50 à 2 000 par mois selon le forfait. Prix en euros non lus.
 - Gratuit : aucun moyen de paiement demandé d'après les pages lues. Il faut un compte Google.
@@ -22,10 +22,10 @@ Demande du fondateur : « on se concentre sur Google Colab ». Lecture retenue :
 ## 2. Les limites du gratuit
 
 - Google ne garantit ni la carte graphique, ni son modèle, ni la durée. Les limites ne sont pas publiées.
-- Durée maximale annoncée : 12 heures. Il existe une allocation gratuite par jour, non chiffrée.
+- Durée maximale annoncée : 12 heures. Le code de la page laisse penser qu'il existe une allocation gratuite par jour, non chiffrée (pas encore vu à l'écran).
 - La carte habituelle du gratuit est la T4 (nommée dans des documents officiels, jamais garantie). Sa mémoire réelle sur Colab, 15 ou 16 Go, reste à lire à l'écran.
 - Sans formule payante, le calcul s'interrompt quand l'utilisateur cesse d'interagir, puis la machine et ses fichiers sont supprimés. Le délai n'est pas publié.
-- Le calcul qui continue page fermée existe seulement avec Colab Pro+ (jusqu'à 24 heures) et Google AI Ultra. Pas en gratuit, pas en Pro, pas à l'usage.
+- Le calcul qui continue page fermée existe seulement avec Colab Pro+ (jusqu'à 24 heures, et seulement s'il reste des unités de calcul) et avec le forfait Google AI Ultra (durée non publiée ; rien ne confirme que cet avantage soit ouvert en France). Il ne vaut que pendant qu'une cellule tourne : une machine inactive est quand même supprimée. Pas en gratuit, pas en Pro, pas à l'usage.
 - Google Cloud annonce la fin de prise en charge de la T4 au 1er août 2027. Effet sur Colab : inconnu.
 
 ## 3. Ce qui est interdit
@@ -41,8 +41,9 @@ Interdit pour tous, même en payant :
 Interdit en gratuit, et levé avec une formule payante et un solde d'unités positif :
 
 - pilotage à distance (SSH, bureau à distance) ;
-- usage surtout par une interface web à la place du carnet (cas des interfaces de génération d'images) ;
-- la machine peut alors être coupée sans prévenir.
+- usage surtout par une interface web à la place du carnet (cas des interfaces de génération d'images).
+
+En gratuit, Google peut couper sans prévenir la machine qui fait l'une de ces deux choses. Attention : un abonné qui n'a plus d'unités repasse aux règles du gratuit.
 
 Sanctions écrites : coupure de la machine ; les conditions générales de Google permettent de suspendre ou de supprimer le compte Google entier en cas de violation grave ou répétée.
 
@@ -59,16 +60,16 @@ Conséquence pour l'agence : l'agent WhatsApp (G-156) ne peut pas vivre sur Cola
 ## 5. La méthode depuis un iPhone
 
 - Colab est un site, testé par Google sur Safari. Aucune page officielle ne garantit l'iPhone, et il n'existe pas d'application officielle (celles de l'App Store sont de tiers : ne pas y entrer son compte Google).
-- Des signalements d'utilisateurs restent ouverts : téléchargement impossible dans Safari sur iPhone (2021), coupure pendant l'envoi de fichiers sur mobile (2025, Android).
-- L'affichage des résultats a besoin des cookies tiers. Safari les limite par défaut (réglage « Empêcher le suivi intersite »). Non testé.
+- Des signalements d'utilisateurs restent ouverts : « Colab inutilisable sur iPhone » (2024 ; un compte qui semble lié à Google répond que l'usage sur mobile est difficile), téléchargement impossible dans Safari sur iPhone (2021), coupure pendant l'envoi de fichiers sur mobile (2025, Android). Ce sont des signalements, pas des annonces de Google.
+- L'affichage des résultats a besoin des cookies tiers. Safari les limite par défaut (réglage « Empêcher le suivi intersite »). Le couper baisse la protection de Safari sur tous les sites, pas seulement Colab. Non testé.
 - Un carnet du dépôt public s'ouvre par un simple lien : `https://colab.research.google.com/github/ORG/DEPOT/blob/REF/CHEMIN.ipynb`.
 - La branche de travail contient une barre oblique, ce qui casse ce lien. On met donc l'identifiant complet d'un commit à la place de la branche. Déduit du code de la page, à tester une fois.
 - Un carnet venu de GitHub affiche un avertissement : il faut toucher « Run anyway ».
 - Le lien passe par l'API publique de GitHub, limitée à 60 demandes par heure et par adresse. Sur un réseau mobile partagé, il peut échouer : réessayer plus tard.
 - Fichiers : bouton d'envoi dans le carnet, téléchargement par le navigateur, ou enregistrement dans Drive. Le disque de la machine est temporaire.
-- L'iPhone enregistre en HEIF et HEVC par défaut. Réglage « Le plus compatible » pour revenir à JPEG et H.264.
+- Par défaut, l'iPhone enregistre en HEIF (photos) et HEVC (vidéos). Pour les formats classiques JPEG et H.264 : Réglages, « Appareil photo », « Formats », « Le plus compatible ». Que nos outils lisent bien le HEIF n'est pas établi.
 - Clés : le coffre « Secrets » de Colab garde une clé hors du carnet et du dépôt. Le carnet la lit seulement avec l'accord donné carnet par carnet.
-- Carnet simple à lancer : champs de formulaire, code masqué, bouton « Tout exécuter ».
+- Carnet simple à lancer : champs de formulaire, code masqué, bouton « Run all » (en français peut-être « Tout exécuter » : non vérifié), aussi dans le menu Runtime.
 - Pour que la page reste ouverte : Réglages, « Luminosité et affichage », « Verrouillage automatique ». Rien ne garantit que cela suffise.
 
 ## 6. Un agent peut-il piloter Colab ?
@@ -77,7 +78,7 @@ Conséquence pour l'agence : l'agent WhatsApp (G-156) ne peut pas vivre sur Cola
 - API Colab et serveur MCP hébergé par Google : ils créent une machine et lancent du code sans navigateur. Il faut un projet Google Cloud et une connexion au compte Google du fondateur. Le texte seul revient, pas les images.
 - Outil officiel `google-colab-cli` (Apache-2.0), pensé pour les agents. Son skill `colab-operator` est installé chez nous, non connecté (G-158).
 - Blocage actuel : ces voies demandent un code ou un jeton du compte Google du fondateur, ce que la règle « aucun secret dans la conversation » interdit. Leur ouverture aux comptes gratuits n'est écrite nulle part.
-- Ce qui marche sans rien connecter : le fondateur ouvre le lien et touche « Tout exécuter ».
+- Ce qui marche sans rien connecter : le fondateur ouvre le lien et touche « Run all ».
 
 ## 7. La 3D réaliste
 
@@ -126,18 +127,18 @@ Images, usage commercial permis :
 
 Vidéo :
 
-- Wan 2.1 T2V-1.3B : Apache-2.0, 8,19 Go, environ 4 minutes pour 5 secondes sur une carte bien plus rapide que la T4 ;
-- CogVideoX-2B : Apache-2.0, annoncé par ses auteurs sur T4 gratuite, environ 30 minutes par essai ;
+- Wan 2.1 T2V-1.3B : Apache-2.0, 8,19 Go, environ 4 minutes pour 5 secondes, mesuré sur une RTX 4090 et non sur une T4 (écart de vitesse inconnu) ;
+- CogVideoX : ses auteurs annoncent un fonctionnement sur T4 gratuite, environ 30 minutes par essai, mais ce chiffre concerne la version 5B compressée, qui demande une inscription pour l'usage commercial (non vérifiée). Le 2B est sous Apache-2.0, sans temps mesuré sur T4 ;
 - HunyuanVideo : Union européenne exclue ;
 - Wan 2.2 5B : 24 Go avec le code officiel ;
 - LTX : gratuit sous 10 millions de dollars de chiffre d'affaires ; ne tient pas tel quel dans 16 Go.
 
 Son :
 
-- Whisper et faster-whisper : licence MIT. C'est l'usage que Colab débloque le plus nettement.
+- Whisper et faster-whisper : licence MIT. C'est l'usage que Colab débloque le plus nettement, mais pas tel quel : le paquet Whisper vise un Python plus ancien et faster-whisper une version plus ancienne de CUDA. Voie la plus directe : le modèle whisper-large-v3-turbo avec la bibliothèque transformers, déjà installée sur Colab (celle du carnet). Kokoro ne s'installe pas non plus tel quel sur le Python actuel de Colab.
 - Voix : Kokoro (Apache-2.0, une seule voix française) et Chatterbox (MIT, projet arrêté) permettent l'usage commercial. XTTS-v2 et F5-TTS sont non commerciaux.
 
-Moteurs de l'application « Open Generative AI » (G-095) : sd.cpp (MIT, pas de version Linux prête avec carte graphique) et Wan2GP (licence maison, interface web, Python plus ancien que celui de Colab). L'application elle-même est une application de bureau : elle ne s'ouvre pas depuis un iPhone.
+Moteurs de l'application « Open Generative AI » (G-095) : sd.cpp (MIT ; pas de version Linux prête avec CUDA ; une version Vulkan existe, jamais documentée sur Colab) et Wan2GP (licence maison, interface web, Python plus ancien que celui de Colab). L'application elle-même est une application de bureau : elle ne s'ouvre pas depuis un iPhone.
 
 ## 9. Nos outils en attente : ce que Colab change
 
@@ -153,7 +154,7 @@ Moteurs de l'application « Open Generative AI » (G-095) : sd.cpp (MIT, pas de 
 ## 10. Les risques
 
 - **Compte Google suspendu** en cas d'usage interdit : interface web ou SSH en gratuit, tunnel, service hébergé, plusieurs comptes, accès donné à un tiers.
-- **Dépense mal ciblée** : acheter Pro pour ranger son téléphone serait une erreur, seule Pro+ continue page fermée.
+- **Dépense mal ciblée** : acheter Pro pour pouvoir ranger son téléphone serait une erreur. Seuls Colab Pro+ et le forfait Google AI Ultra continuent le calcul page fermée.
 - **Licences** : plusieurs modèles sont non commerciaux ou exclus en Europe (sections 7 et 8).
 - **Données d'un client chez Google** : accord écrit du client avant tout envoi.
 - **Session coupée sur téléphone** : viser des tâches courtes.
@@ -179,6 +180,8 @@ Un carnet de contrôle, sans donnée de client, sans clé, sans achat : `gorosei
 Il tranche d'un coup : la carte et sa mémoire, le format du lien, l'envoi et le retour de fichiers sur iPhone, la tenue de la session en gratuit.
 
 Usage suivant, seulement si l'essai passe : un objet mat filmé à l'iPhone, transformé en splat par COLMAP puis gsplat. Aucun achat avant que l'essai ait montré ce qui manque vraiment.
+
+Relecture du 18/12/2026 (2 relecteurs, 1 contrôleur) : 20 constats, tous confirmés en tout ou en partie, corrigés ici et dans le carnet.
 
 ## Sources principales
 
