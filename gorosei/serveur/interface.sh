@@ -30,7 +30,13 @@ afficher_lien() {
     echo "Ou visez ce QR code avec l'appareil photo de l'iPhone :"
     qrencode -t ANSIUTF8 -m 2 "$url"
   fi
-  echo "Ce lien contient la clé d'accès : ne l'envoyez à personne, ni dans une conversation."
+  local ts
+  ts="$(python3 "$CIBLE/vigie.py" lien-tailscale)"
+  if [ -n "$ts" ]; then
+    printf '\nLien Tailscale (partout, application Tailscale activée sur l iPhone) :\n%s\n\n' "$ts"
+    command -v qrencode >/dev/null 2>&1 && qrencode -t ANSIUTF8 -m 2 "$ts"
+  fi
+  echo "Ces liens contiennent la clé d'accès : ne les envoyez à personne, ni dans une conversation."
 }
 
 case "${1:-installer}" in

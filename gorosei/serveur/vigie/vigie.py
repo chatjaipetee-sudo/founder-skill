@@ -360,14 +360,24 @@ class Serveur(http.server.ThreadingHTTPServer):
     allow_reuse_address = True
 
 
-def lien():
-    return f"http://{adresse_locale()}:{PORT}/?cle={cle_acces()}"
+def adresse_tailscale():
+    sortie = lire(["tailscale", "ip", "-4"])
+    return sortie.split("\n")[0].strip() if sortie else ""
+
+
+def lien(adresse=None):
+    return f"http://{adresse or adresse_locale()}:{PORT}/?cle={cle_acces()}"
 
 
 def main():
     commande = sys.argv[1] if len(sys.argv) > 1 else ""
     if commande == "lien":
         print(lien())
+        return
+    if commande == "lien-tailscale":
+        ts = adresse_tailscale()
+        if ts:
+            print(lien(ts))
         return
     if commande != "servir":
         sys.exit("Usage : python3 vigie.py servir | lien")
