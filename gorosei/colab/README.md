@@ -35,7 +35,9 @@ https://colab.research.google.com/github/chatjaipetee-sudo/founder-skill/blob/ID
 
 ## Lien du premier essai
 
-LIEN_A_COMPLETER
+https://colab.research.google.com/github/chatjaipetee-sudo/founder-skill/blob/bfdb344d785153884e918bcfa4afc4e976fd8a93/gorosei/colab/01-controle-et-transcription.ipynb
+
+Version du carnet relue le 18/12/2026 (commit bfdb344).
 
 ## Si quelque chose bloque sur l'iPhone
 
