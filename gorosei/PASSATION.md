@@ -383,6 +383,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 - `registre.md` : 162 entrées G-001 à G-162 (section 6.6).
 - `organisation.md` : qui fait quoi dans l'équipe (agents, outils et règles par département, doublons, décisions en attente), à jour le 18/12/2026.
 - `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12, liste culture, musique et savoirs du 16/12, Google Colab et serveurs gratuits du 18/12).
+- `serveur/` : `installer.sh` (prépare le serveur Debian du fondateur en une fois : paquets, Claude Code, dépôt, tests, pas de veille) et `README.md` (passage par une clé USB depuis l'iPhone).
 - `colab/` : carnets Google Colab (`01-controle-et-transcription.ipynb`, enregistré sans résultats) et mode d'emploi `README.md` (lien du carnet avec l'identifiant complet d'un commit).
 - `outils/generer-organisation.py` : refait `organisation.md` à partir du registre (`--date JJ/MM/AAAA`, ou `--verifier` pour contrôler). À lancer après chaque ajout au registre.
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
@@ -1006,6 +1007,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Vérification terminée (relancée après la limite d'usage) : fiche `gorosei/fiches/2026-12-18-serveurs-et-agent-permanent.md`. Aucune offre gratuite de 96 Go ; les « 96 Go » sont la mémoire d'une carte graphique payante. Relecture du carnet et de la fiche Colab : 20 constats, tous confirmés en tout ou en partie, corrigés (taille du fichier envoyé, fenêtre « pas de GPU », bouton « Run all », téléchargement non garanti sur Safari). Le carnet repasse les essais locaux.
 - Serveur du fondateur : Claude Code 2.1.353 installé sur Debian (« cloud »). Prochaines étapes : `git clone` de la branche de travail, connexion à l'abonnement Max, `claude remote-control`. Le fondateur a envoyé son schéma cible (iPhone, Tailscale, interface personnelle, Claude, mémoire persistante, agents, supervision) : la supervision (Tailscale, tableau de bord) est à construire sur son accord.
 - Lien du carnet Colab relu (commit bfdb344) écrit dans `gorosei/colab/README.md`. Essai local complet refait sur un vrai Reel : 53 s de son, 147 mots, toutes les étapes OK. Le fondateur a précisé son organisation cible (orchestrateur Python sur le serveur, aiguillage « intelligence nécessaire ? » entre Claude et exécution locale, mémoire persistante, agents, supervision par Tailscale) ; reformulée et confirmée. Adaptation proposée : la surveillance prévient le fondateur au lieu d'appeler Claude seule (conditions d'Anthropic). En attente : photo du `git clone` sur le serveur, et son oui ou non pour construire le kit du serveur.
+- Le fondateur trouve trop long de taper au clavier du serveur et demande des scripts à mettre sur une clé USB-C. Écrit : `gorosei/serveur/installer.sh`, testé ici avec un compte ordinaire et sudo simulé (deux passages, tests OK). L'étape « installateur officiel de Claude » n'a pas pu être testée ici (Claude est déjà présent dans la session), mais Claude est déjà installé sur le serveur.
 
 ---
 
