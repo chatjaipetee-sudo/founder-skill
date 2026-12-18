@@ -970,12 +970,13 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Résumé de l'organisation et des 15 rejetés donné au fondateur (lecture seule, rien modifié).
 - Demande du fondateur (18/12) : installer le kit WhatsApp AgentKit (capture du dépôt Hainrixz/whatsapp-agentkit). Il précise qu'il ne cherche plus à envoyer des messages en masse, et qu'il a fait des essais de son côté. Fait : kit lu en lecture seule (commit 77530bd, MIT), puis installé comme skill `whatsapp-agentkit`, non connecté. L'agent du kit répond seulement aux personnes qui écrivent en premier. Contrôle de sécurité à la main (méthode `skill-inspector`, scanner non installé) : verdict CAUTION. Non copiés : les réglages du kit (pré-autorisation de commandes) et ses scripts. Filigrane invisible de l'auteur dans NOTICE : décodé, c'est l'identifiant visible. Garde-fous écrits dans le skill : aucun message à l'initiative de l'agent, aucune clé dans le chat, rien lancé sans accord, aucune commande git du kit dans ce dépôt. Rien n'est lancé ni mis en ligne. Registre G-156.
 - Reste à décider avant une mise en ligne : l'accord écrit du fondateur (exception à la règle 1, à écrire dans `CLAUDE.md`), ses comptes (clé API Anthropic payante à l'usage, Zernio ou Meta, hébergeur) et le commerce servi par l'agent.
+- Consigne du fondateur (18/12) : le kit WhatsApp est rangé (Commercial, G-156), et on se concentre maintenant sur Google Colab. Lecture retenue : se servir de Colab comme de la machine avec carte graphique qui manque au fondateur. Recherche vérifiée lancée en arrière-plan (workflow `colab-recherche-vitura`, 9 agents : offre et règles, méthode au téléphone et avec un agent, 3D réaliste, modèles ouverts, chaque angle relu par un contradicteur, puis une critique). Lecture seule : rien n'est installé, aucun compte n'est touché. Le résultat ira dans une fiche de `gorosei/fiches/`.
 
 ---
 
 ## 9. Travail en cours et prochaines étapes
 
-**État du 17/12 : en attente de vos décisions.** Rien n'est envoyé ni publié.
+**État du 18/12 : en attente de vos décisions.** Rien n'est envoyé ni publié.
 1. Relancer les travaux interrompus le 31/10 : audits de Debeaulieu, Lachaume
    et Désirée ; prospection des 19 autres fleuristes ; maquette et email de
    Boule de Neige. Coûteux en jetons : seulement sur votre feu vert.
@@ -988,6 +989,7 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 3. Votre prénom, et le numéro de la ligne mobile quand vous l'aurez.
 4. Dépôt privé pour les données clients et les maquettes : à décider (voir le
    journal du 09/12).
+5. Google Colab : priorité donnée par le fondateur le 18/12. Recherche vérifiée en cours (voir le journal du 18/12) ; la suite dépend de son résultat.
 
 **Priorité 1 : la puissance commerciale (ordre du fondateur, 21/10 soir)**
 1. Fait le 30/10 : analyse milliseconde par milliseconde des 2 appels et
