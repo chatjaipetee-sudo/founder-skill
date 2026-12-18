@@ -66,6 +66,9 @@ parallèle.
   service.
 - Tu n'as pas d'ordinateur : ce qui exige une machine allumée en permanence est
   mis en attente.
-- Pour l'instant, l'audio des vidéos n'est pas transcrit (le réseau de
-  l'environnement bloque les modèles de transcription). L'analyse se fait sur
-  l'image : texte à l'écran, sous-titres incrustés, logos, scènes.
+- Le son des vidéos se transcrit dans la session avec Whisper (registre
+  G-160), en plus de l'image : texte à l'écran, sous-titres incrustés, logos,
+  scènes. Si le modèle ne se télécharge pas, l'analyse se fait sur l'image
+  seule, et la fiche le dit.
+- Google Colab (machine avec carte graphique) : carnets et mode d'emploi dans
+  `gorosei/colab/`.

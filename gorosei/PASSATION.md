@@ -57,7 +57,7 @@ suivre le texte.
 
 1. `CLAUDE.md` (règles et façon de parler).
 2. `gorosei/PASSATION.md` (ce fichier, en entier).
-3. `gorosei/registre.md` (156 entrées, G-001 à G-156).
+3. `gorosei/registre.md` (162 entrées, G-001 à G-162).
 4. `gorosei/outbox/2026-10-19-boite.md` (les 6 messages prêts).
 5. `.claude/skills/dg/SKILL.md` et `.claude/skills/harvey/SKILL.md`.
 6. Lancer `bash gorosei/outils/verifier-environnement.sh`.
@@ -311,7 +311,7 @@ sans `.md`). Index : `.claude/agency-catalog/INDEX.md` (18 divisions).
 
 Un agent de The Agency reste soumis aux règles du Gorosei.
 
-### L'Arsenal (530 dossiers dans `.claude/skills/` au 18/12/2026)
+### L'Arsenal (531 dossiers dans `.claude/skills/` au 18/12/2026)
 
 - 4 créées pour le Gorosei : `dg`, `harvey`, `seo-expert`, `replication`.
 - 6 PonyTail : `ponytail`, `ponytail-review`, `ponytail-audit`,
@@ -364,7 +364,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 **`.claude/` (l'outillage)**
 
-- `skills/` : 530 dossiers (section 4).
+- `skills/` : 531 dossiers (section 4), dont `colab-operator` (Google, non connecté).
 - `agents/` : 267 agents The Agency.
 - `agency-catalog/` : `INDEX.md`, `divisions.json`, `LICENSE`. L'en-tête de
   `INDEX.md` est périmé (il parle encore de 282 agents en réserve).
@@ -380,9 +380,11 @@ Jakeschincariol/founder-skill). Branche de travail :
 
 - `PASSATION.md` : ce fichier.
 - `README.md` : charte du Gorosei (missions, départements, statuts).
-- `registre.md` : 156 entrées G-001 à G-156 (section 6.6).
+- `registre.md` : 162 entrées G-001 à G-162 (section 6.6).
 - `organisation.md` : qui fait quoi dans l'équipe (agents, outils et règles par département, doublons, décisions en attente), à jour le 18/12/2026.
-- `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12, liste culture, musique et savoirs du 16/12).
+- `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12, liste culture, musique et savoirs du 16/12, Google Colab du 18/12).
+- `colab/` : carnets Google Colab (`01-controle-et-transcription.ipynb`, enregistré sans résultats) et mode d'emploi `README.md` (lien du carnet avec l'identifiant complet d'un commit).
+- `outils/generer-organisation.py` : refait `organisation.md` à partir du registre (`--date JJ/MM/AAAA`, ou `--verifier` pour contrôler). À lancer après chaque ajout au registre.
 - `outbox/2026-10-19-boite.md` : la boîte de Harvey (6 séquences).
 - `harvey/` : code Harvey vendu (MIT), `harvey.yaml`, porte `harvey/gate.py`.
 - `demos/drip.html`, `demos/kronos.html`, `demos/corolle.html` : sources des
@@ -552,7 +554,7 @@ Pull requests : https://github.com/chatjaipetee-sudo/founder-skill/pull/2 et
 https://github.com/chatjaipetee-sudo/founder-skill/pull/3 (et la PR #1),
 toutes fusionnées.
 
-### 6.6 Le registre (`gorosei/registre.md`, 156 entrées, G-001 à G-156)
+### 6.6 Le registre (`gorosei/registre.md`, 162 entrées, G-001 à G-162)
 
 Tableau du 15/10 : le registre fait foi.
 
@@ -568,7 +570,7 @@ Tableau du 15/10 : le registre fait foi.
 Manques connus du registre : l'analyse du Reel Motion Theory (84 éléments,
 dans `donnees/analyse-3-videos-2026-10-16.json`) n'y est pas ; la démo
 Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
-[Téléphone] ». Prochain identifiant libre : **G-157**.
+[Téléphone] ». Prochain identifiant libre : **G-163**.
 
 ---
 
@@ -598,8 +600,16 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   Auto bloquait l'import de code tiers.
 - **Machine** : conteneur temporaire, 4 CPU, 15 Go de RAM. ffmpeg et ffprobe,
   Node, Python 3.13, Chromium headless dans `/opt/pw-browsers/`. Pas de
-  pytest, pas de module Python playwright, pas de whisper (son des vidéos non
-  transcrit).
+  pytest, pas de module Python playwright. Transcription du son possible avec
+  Whisper après un `pip install` de transformers et torch (18/12).
+- **Ordinateur relié (18/12, vers 19:23 UTC)** : machine Windows
+  « DESKTOP-1TRIM0G », dossier « Althunt E », configurée par le fondateur avec
+  Remote Control (environnement « bridge »). À 21:46 UTC, elle n'est pas
+  proposée aux sessions cloud (raison donnée par l'outil : appli Claude à
+  mettre à jour sur cette machine, ou sessions cloud non autorisées à y lancer
+  des commandes ; cause non certaine). Une session lancée directement sur
+  cette machine reste possible. Nature de la machine (PC à lui ou serveur loué)
+  : à confirmer.
 - **Ce qui disparaît** avec le conteneur : `~/.claude/skills/` (copies),
   `/root/.claude/uploads/` (les vidéos envoyées), le scratchpad, `/tmp`, la
   conversation brute (volontairement non archivée dans le dépôt public, pour
@@ -971,6 +981,11 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Demande du fondateur (18/12) : installer le kit WhatsApp AgentKit (capture du dépôt Hainrixz/whatsapp-agentkit). Il précise qu'il ne cherche plus à envoyer des messages en masse, et qu'il a fait des essais de son côté. Fait : kit lu en lecture seule (commit 77530bd, MIT), puis installé comme skill `whatsapp-agentkit`, non connecté. L'agent du kit répond seulement aux personnes qui écrivent en premier. Contrôle de sécurité à la main (méthode `skill-inspector`, scanner non installé) : verdict CAUTION. Non copiés : les réglages du kit (pré-autorisation de commandes) et ses scripts. Filigrane invisible de l'auteur dans NOTICE : décodé, c'est l'identifiant visible. Garde-fous écrits dans le skill : aucun message à l'initiative de l'agent, aucune clé dans le chat, rien lancé sans accord, aucune commande git du kit dans ce dépôt. Rien n'est lancé ni mis en ligne. Registre G-156.
 - Reste à décider avant une mise en ligne : l'accord écrit du fondateur (exception à la règle 1, à écrire dans `CLAUDE.md`), ses comptes (clé API Anthropic payante à l'usage, Zernio ou Meta, hébergeur) et le commerce servi par l'agent.
 - Consigne du fondateur (18/12) : le kit WhatsApp est rangé (Commercial, G-156), et on se concentre maintenant sur Google Colab. Lecture retenue : se servir de Colab comme de la machine avec carte graphique qui manque au fondateur. Recherche vérifiée lancée en arrière-plan (workflow `colab-recherche-vitura`, 9 agents : offre et règles, méthode au téléphone et avec un agent, 3D réaliste, modèles ouverts, chaque angle relu par un contradicteur, puis une critique). Lecture seule : rien n'est installé, aucun compte n'est touché. Le résultat ira dans une fiche de `gorosei/fiches/`.
+- Recherche Colab terminée (9 agents, 89 affirmations : 77 confirmées, 12 corrigées en partie, aucune réfutée). Fiche `gorosei/fiches/2026-12-18-google-colab.md`. Points clés : gratuit sans garantie de carte ni de durée ; serveur, tunnel et plusieurs comptes interdits pour tous ; pilotage à distance et interface web interdits en gratuit ; calcul page fermée seulement avec Pro+ ; prix lus aux États-Unis (Pro 9,99 $, Pro+ 49,99 $ par mois), prix en euros non lus.
+- Carnet `gorosei/colab/01-controle-et-transcription.ipynb` : machine prêtée, envoi d'une courte vidéo, transcription Whisper, téléchargement du texte, bilan. Testé dans la session sans carte graphique, dans 5 situations (normal, pas de fichier, envoi en échec, son illisible, modèle en échec) : tout passe. Jamais lancé sur Colab.
+- Skill officiel `colab-operator` installé, non connecté (Google, Apache-2.0, commit 8ba63ff), avec garde-fous et lancement à la commande seulement. Registre G-157 à G-162. Générateur `gorosei/outils/generer-organisation.py`.
+- Demande du fondateur (18/12) : utiliser « l'offre des 96 Go de RAM » de Colab ou un serveur ou une VM gratuite. Réponse : la session tourne déjà sur une machine en ligne (4 processeurs, 15 Go) ; le raisonnement de Claude se fait chez Anthropic, plus de mémoire ne le rend pas plus fort ; Colab interdit d'y faire tourner un service. Aucune offre gratuite de 96 Go trouvée. Première vérification : la plus grosse machine gratuite permanente lue est celle d'Oracle (2 processeurs Arm, 12 Go, carte bancaire demandée, régions Paris et Marseille) ; 5 agents sur 6 coupés par la limite d'usage, relancés à 21:47 UTC.
+- Le fondateur : « on va redéfinir tes missions entre temps et le cap », puis « j'ai configuré à ta place ton serveur ». Constat : machine Windows « DESKTOP-1TRIM0G » reliée par Remote Control (dossier « Althunt E »), pas encore utilisable depuis une session cloud (section 7).
 
 ---
 
@@ -989,7 +1004,8 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 3. Votre prénom, et le numéro de la ligne mobile quand vous l'aurez.
 4. Dépôt privé pour les données clients et les maquettes : à décider (voir le
    journal du 09/12).
-5. Google Colab : priorité donnée par le fondateur le 18/12. Recherche vérifiée en cours (voir le journal du 18/12) ; la suite dépend de son résultat.
+5. Google Colab : recherche faite (fiche du 18/12), carnet d'essai prêt et testé hors Colab. Le fondateur lance le carnet par le lien de `gorosei/colab/README.md` et renvoie le bloc « BILAN COLAB ». Relecture du carnet et vérification des serveurs gratuits relancées le 18/12 à 21:47 UTC.
+6. Le fondateur a annoncé (18/12) qu'il va redéfinir les missions et le cap : attendre ses consignes avant tout nouveau gros chantier.
 
 **Priorité 1 : la puissance commerciale (ordre du fondateur, 21/10 soir)**
 1. Fait le 30/10 : analyse milliseconde par milliseconde des 2 appels et
@@ -1143,6 +1159,14 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
   par le navigateur.
 - Les Reels vendent souvent des promesses trompeuses : toujours vérifier sur
   le web et dire le vrai coût ou la vraie limite.
+- **Colab** : le lien d'un carnet du dépôt prend l'identifiant complet d'un
+  commit, pas le nom de la branche (la barre oblique casse le lien). Les
+  carnets sont enregistrés sans résultats (dépôt public). Hugging Face limite
+  les téléchargements anonymes depuis une adresse partagée : un modèle peut
+  refuser de se charger, réessayer plus tard.
+- **Limite d'usage** : le 18/12 à 21:30 UTC, 5 agents sur 6 d'un workflow ont
+  échoué (« 5-hour limit ») ; relancé avec `resumeFromRunId`, le résultat
+  déjà obtenu est repris du cache.
 
 ---
 

@@ -290,10 +290,13 @@ vidéo avec `ffmpeg` (une image par seconde, assemblées en planches),
 regarde-les toutes, liste les éléments, vérifie les outils sur le web, puis
 écris la fiche et les lignes du registre.
 
-L'audio n'est pas transcrit tant que le réseau de l'environnement bloque les
-modèles de transcription : appuie-toi sur le texte à l'écran et les
-sous-titres incrustés, et signale dans la fiche quand une vidéo parle sans
-sous-titres.
+Le son se transcrit dans la session (registre G-160) : installe
+`transformers` et `torch` par pip (perdus à chaque nouveau conteneur), puis
+utilise le modèle Whisper « small » sur le processeur (43 secondes de son en
+35 secondes, essai du 18/12/2026). Si le téléchargement du modèle échoue
+(quota de Hugging Face), appuie-toi sur le texte à l'écran et les
+sous-titres incrustés, et signale dans la fiche que le son n'est pas
+transcrit.
 
 ### Le rapport au fondateur après une analyse
 

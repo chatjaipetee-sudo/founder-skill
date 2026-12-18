@@ -1,6 +1,6 @@
 # Organisation de l'équipe Gorosei : qui fait quoi
 
-Mis à jour le 18/12/2026 à partir de `gorosei/registre.md` (156 lignes). Ce fichier dit, pour chaque département, quels agents et quels outils travaillent, ce qui attend l'accord du fondateur, et les règles. Le DG le lit avant chaque répartition (`.claude/skills/dg/SKILL.md`, étape 2).
+Mis à jour le 18/12/2026 à partir de `gorosei/registre.md` (162 lignes). Ce fichier dit, pour chaque département, quels agents et quels outils travaillent, ce qui attend l'accord du fondateur, et les règles. Le DG le lit avant chaque répartition (`.claude/skills/dg/SKILL.md`, étape 2).
 
 ## Règles communes
 
@@ -72,7 +72,7 @@ Un doublon est signalé dans le registre. On garde un seul outil par besoin.
 
 - G-025 Boîte de brouillons Harvey, 19 octobre 2026 (à évaluer)
 
-### Studio 3D (installés 17, à évaluer ou en attente 9, rejetés 2)
+### Studio 3D (installés 17, à évaluer ou en attente 11, rejetés 3)
 
 - **Responsable** : `engineering-frontend-developer` (démos, Three.js), `design-ui-designer`, `design-ux-architect`, `design-visual-storyteller`
 - **Appui** : `engineering-data-visualization-engineer`, `engineering-webassembly-engineer`
@@ -109,6 +109,8 @@ Un doublon est signalé dans le registre. On garde un seul outil par besoin.
 - G-144 observablehq/plot (à évaluer)
 - G-151 Playwright (à évaluer)
 - G-153 Lemo Opuscar (à évaluer)
+- G-159 Chaîne 3D réaliste COLMAP, gsplat et Spark (à évaluer)
+- G-161 Modèles ouverts d'image et de vidéo à usage commercial permis (FLUX.1 schnell, FLUX.2 k... (à évaluer)
 
 ### Marketing et contenu (installés 43, à évaluer ou en attente 7, rejetés 3)
 
@@ -208,7 +210,7 @@ Un doublon est signalé dans le registre. On garde un seul outil par besoin.
 
 - rien
 
-### L'Oeil (installés 3, à évaluer ou en attente 1, rejetés 1)
+### L'Oeil (installés 4, à évaluer ou en attente 1, rejetés 1)
 
 - **Responsable** : le DG et la réserve (recherche, stratégie) ; skill `veille-30-jours`
 - **Appui** : fiches dans `gorosei/fiches/`
@@ -219,12 +221,13 @@ Un doublon est signalé dans le registre. On garde un seul outil par besoin.
 - G-083 Agent Reach (installé (non connecté))
 - G-084 Last 30 Days (installé (équivalent écrit par nous))
 - G-136 arxiv.org (installé (équivalent écrit par nous))
+- G-160 Transcription du son des vidéos avec Whisper (licence MIT) (adopté)
 
 **À évaluer, en attente ou recommandé**
 
 - G-010 RuView / WiFi DensePose (en attente)
 
-### Arsenal (installés 30, à évaluer ou en attente 10, rejetés 7)
+### Arsenal (installés 31, à évaluer ou en attente 11, rejetés 7)
 
 - **Responsable** : le DG, avec un agent d'évaluation de la réserve (voir `.claude/agency-catalog/INDEX.md`)
 - **Appui** : les skills officiels installés selon le protocole (licence libre, sans hook ni serveur MCP)
@@ -262,6 +265,7 @@ Un doublon est signalé dans le registre. On garde un seul outil par besoin.
 - G-094 Diagram Design (installé)
 - G-148 Claude Code Setup (installé)
 - G-152 SkillSpector (installé)
+- G-158 colab-operator (installé (non connecté))
 
 **À évaluer, en attente ou recommandé**
 
@@ -275,4 +279,5 @@ Un doublon est signalé dans le registre. On garde un seul outil par besoin.
 - G-145 ECC (Everything Claude Code) (à évaluer)
 - G-146 andrej-karpathy-skills (à évaluer)
 - G-150 Security Guidance (à évaluer)
+- G-157 Google Colab (à évaluer)
 
