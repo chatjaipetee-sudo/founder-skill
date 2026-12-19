@@ -1,6 +1,6 @@
 # Passation du projet Maison Vitura (Gorosei)
 
-À jour au **18 décembre 2026**. Ce fichier est la mémoire du
+À jour au **19 décembre 2026**. Ce fichier est la mémoire du
 projet. Une nouvelle session doit le lire en entier avant de répondre au
 fondateur. Les heures sont en UTC, sauf mention contraire.
 
@@ -383,6 +383,7 @@ Jakeschincariol/founder-skill). Branche de travail :
 - `registre.md` : 162 entrées G-001 à G-162 (section 6.6).
 - `organisation.md` : qui fait quoi dans l'équipe (agents, outils et règles par département, doublons, décisions en attente), à jour le 18/12/2026.
 - `fiches/` : les fiches d'analyse (cold call, Elementor, 60 outils du 15/12, Higgsfield du 16/12, liste espace, science et données du 16/12, listes livres, bibliothèques et art du 16/12, liste culture, musique et savoirs du 16/12, Google Colab et serveurs gratuits du 18/12).
+- `missions/` : une mission par dossier `<date>-<nom>/`, avec `ETAT.md` (statut lisible par la Vigie) et les livrables numérotés. Première : `2026-12-19-demo-concession-auto/`.
 - `serveur/` : `interface.sh` et `vigie/vigie.py` (tableau de bord privé du serveur) ; `installer.sh` (prépare le serveur Debian du fondateur en une fois : paquets, Claude Code, dépôt, tests, pas de veille) et `README.md` (passage par une clé USB depuis l'iPhone).
 - `colab/` : carnets Google Colab (`01-controle-et-transcription.ipynb`, enregistré sans résultats) et mode d'emploi `README.md` (lien du carnet avec l'identifiant complet d'un commit).
 - `outils/generer-organisation.py` : refait `organisation.md` à partir du registre (`--date JJ/MM/AAAA`, ou `--verifier` pour contrôler). À lancer après chaque ajout au registre.
@@ -1013,6 +1014,9 @@ Corolle n'y est pas ; G-025 dit encore « remplacer [Prénom] et
 - Demande du fondateur : « puis l'espace Tailscale ». Écrit : `gorosei/serveur/tailscale.sh` (installateur officiel de Tailscale, `tailscale up --hostname=cloud`, le fondateur se connecte à son propre compte par le lien affiché). La Vigie affiche aussi un lien et un QR code par l'adresse Tailscale (le cookie dépend de l'adresse : une ouverture avec clé par adresse). Non testé ici (pas de Tailscale dans la session).
 - Le fondateur a donné la mission « MonCloud247 / Agent24 » (recopiée dans `gorosei/serveur/MISSION-MONCLOUD247.md`) : priorité à son kit préparé sous Windows avec ChatGPT (`suite.sh`, `MonCloud247.py`, `SHA256SUMS` sur `/dev/sda3`). Récupération en lecture seule guidée pas à pas ; la relecture du kit se fera par le Claude du serveur, qui voit les vrais fichiers. Ne pas installer la Vigie de l'équipe en plus (même port 8765).
 - Relecture de la Vigie de l'équipe terminée (14 constats confirmés, dont un défaut bloquant du contrôle final d'`interface.sh`). La Vigie de l'équipe est mise en réserve, non corrigée ; les leçons servent de liste de contrôle pour relire le kit MonCloud247 sur le serveur : `gorosei/serveur/RELECTURE-VIGIE.md`. En cours : copie du kit depuis `/dev/sda3` (lecture seule) vers `~/mon-agent-24/kit`, puis `sha256sum -c`.
+
+**19/12/2026**
+- Mission du fondateur « Organisation et optimisation du Gorosei » (document collé). Fait par un workflow de 7 agents : audit (267 agents confirmés, registre 162 lignes dont 40 outils utilisables sans condition), plan Vigie, dossier de préproduction d'une démo de 15 s pour concessions automobiles (Studio 3D, Marketing, Harvey, Finance et Opérations), contrôle qualité (5 corrections). Dossier : `gorosei/missions/2026-12-19-demo-concession-auto/` avec `00-RAPPORT.md` et le premier `ETAT.md`. Statut : bloquée, 6 choix du fondateur à trancher. Rien de généré, envoyé, publié ni acheté.
 
 ---
 
